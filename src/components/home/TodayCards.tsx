@@ -6,13 +6,16 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { apiGet } from "@/lib/api";
 import { BASE_PATH, type GameSlug } from "@/lib/site";
+import { formatDateNo, osloDateKey } from "@/lib/dates";
+import { isWeihnachtsOpen } from "@/lib/weihnachts-special";
+import { SeasonEyebrow, SeasonHeroDecor, useWeihnachtsSeason } from "@/components/layout/WeihnachtsSeason";
 import { loadRecords } from "@/lib/storage";
 import { computeStreak } from "@/lib/streaks";
 import { TopPlayers } from "./TopPlayers";
 import { AccountNudge } from "./AccountNudge";
 import s from "./StadiumHome.module.css";
 
-type DailySlug = GameSlug | "trener-genius";
+type DailySlug = GameSlug | "trener-genius" | "weihnachts-special";
 type HomeGame = {
   slug: string;
   recordSlug?: DailySlug;
@@ -34,13 +37,17 @@ const games: HomeGame[] = [
 export function TodayCards() {
   const [done, setDone] = useState<Partial<Record<DailySlug, boolean>>>({});
   const [streak, setStreak] = useState<number | null>(null);
+  const [special, setSpecial] = useState<{ open: boolean; today: string } | null>(null);
+  const xmas = useWeihnachtsSeason();
 
   useEffect(() => {
     let active = true;
+    const today = osloDateKey();
+    setSpecial({ open: isWeihnachtsOpen(today), today });
     apiGet<{ ok: boolean; today?: string }>("/today?game=mangler-xi")
       .then((response) => {
         if (!active || !response.today) return;
-        const tracked: DailySlug[] = ["mangler-xi", "maalloes", "finn-spilleren", "gullordet", "trener-genius"];
+        const tracked: DailySlug[] = ["mangler-xi", "maalloes", "finn-spilleren", "gullordet", "trener-genius", "weihnachts-special"];
         setStreak(computeStreak(tracked.flatMap((slug) => loadRecords(slug)), response.today).current);
         setDone(Object.fromEntries(tracked.map((slug) => [slug, loadRecords(slug).some((record) => record.date === response.today && !record.archive)])));
       })
@@ -50,9 +57,10 @@ export function TodayCards() {
 
   return (
     <div className={s.page}>
-      <section className={s.hero}>
+      <section className={`${s.hero} season-surface`}>
+        <SeasonHeroDecor />
         <div className={s.heroCopy}>
-          <p className={s.eyebrow}>Fußballwissen <span>•</span> Jeden Tag <span>•</span> Für alle</p>
+          <SeasonEyebrow className={s.eyebrow} tail="Für alle" />
           <h1>Die Fußballspiele des Tages — jeden Tag neue Aufgaben<span className="sr-only"> Wie gut kennst du den deutschen Fußball?</span></h1>
           <p className={s.lead}>Quizkaiser ist der Ort für alle, die Fußball und gute Knobeleien lieben. Sechs tägliche Spiele, neue Herausforderungen und eine Liga mit Freunden und anderen Fußballverrückten.</p>
           <div className={s.heroActions}>
@@ -75,6 +83,23 @@ export function TodayCards() {
           </div>
           <Link href="/arkiv/">Alle Spiele ansehen <span aria-hidden="true">→</span></Link>
         </div>
+
+        {special?.open && (
+          <Link
+            href="/weihnachts-special/"
+            className={s.xmasBanner}
+            aria-label={done["weihnachts-special"] ? "Ergebnis für das Weihnachts-Special ansehen" : "Weihnachts-Special spielen, X-Mas Special"}
+          >
+            <div className={s.xmasCopy}>
+              <p className={s.xmasKicker}>X-Mas Special · {formatDateNo(special.today)}</p>
+              <h2>Weihnachts-<span>Special</span></h2>
+              <p>Fünf leichte, fünf mittlere und fünf schwere Fragen. Die Punkte zählen in der Liga — bis zum 31. Dezember.</p>
+            </div>
+            <span className={s.xmasCta}>
+              {done["weihnachts-special"] ? "Ergebnis ansehen" : "X-Mas Special spielen"} <span aria-hidden="true">→</span>
+            </span>
+          </Link>
+        )}
 
         <div className={s.gameGrid}>
           {games.map((game) => {
@@ -106,7 +131,7 @@ export function TodayCards() {
                     <p>{game.description}</p>
                   </div>
                   <span className={s.gameArrow} aria-hidden="true">→</span>
-                  <small>{completed ? "✓ Erledigt" : "JEDEN TAG NEUE AUFGABEN"}</small>
+                  <small>{completed ? "✓ Erledigt" : xmas ? "ZUR WEIHNACHTSZEIT" : "JEDEN TAG NEUE AUFGABEN"}</small>
                 </div>
               </Link>
             );

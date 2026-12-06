@@ -34,6 +34,7 @@ export const REPORT_GAME_LABEL: Record<string, string> = {
   straffespark: "Elfmeter",
   gullordet: "Goldwort",
   "trener-genius": "Trainer-Genie",
+  "weihnachts-special": "Weihnachts-Special",
 };
 
 const WEEKDAY = ["sø", "ma", "ti", "on", "to", "fr", "lø"];

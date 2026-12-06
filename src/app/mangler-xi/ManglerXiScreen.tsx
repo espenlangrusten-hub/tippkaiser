@@ -7,6 +7,7 @@ import { ManglerXiGame } from "@/components/mangler-xi/ManglerXiGame";
 import type { MaskedPuzzle } from "@/lib/gameTypes";
 import { formatDateNo } from "@/lib/dates";
 import design from "@/components/mangler-xi/ManglerXi.module.css";
+import { SeasonEyebrow, SeasonHeroDecor } from "@/components/layout/WeihnachtsSeason";
 
 export function ManglerXiScreen() {
   const params = useSearchParams();
@@ -16,8 +17,8 @@ export function ManglerXiScreen() {
 
   return (
     <div className={design.page}>
-      <div className={design.pageHeading}><div className={design.headingArt}><ReferenceArt name="xiHero" /></div>
-        <p className={design.eyebrow}>Fußballwissen <span>•</span> Jeden Tag <span>•</span> Fehlende Elf</p>
+      <div className={`${design.pageHeading} season-surface`}><SeasonHeroDecor /><div className={design.headingArt}><ReferenceArt name="xiHero" /></div>
+        <SeasonEyebrow className={design.eyebrow} tail="Fehlende Elf" />
         <h1 className={design.title}>
           Fehlende Elf{state.status === "ready" && state.isArchive && <span> #{state.puzzle.number}</span>}
         </h1>

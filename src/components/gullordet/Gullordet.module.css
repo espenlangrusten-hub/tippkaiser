@@ -6,6 +6,8 @@
   border-top: 0;
 }
 .heading {
+  position: relative;
+  overflow: hidden;
   padding: 30px 24px 16px;
   text-align: center;
   border-bottom: 1px solid #ebe5da;
