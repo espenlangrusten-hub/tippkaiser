@@ -24,6 +24,13 @@ on:
         description: "Also re-import data/source into the database"
         type: boolean
         default: true
+      from:
+        description: "Optional start date YYYY-MM-DD (default: today in Europe/Oslo)"
+        required: false
+      fill_gaps:
+        description: "Fill missing past days in [from, today], e.g. the 1.–6.12 hole. Do not enable on the regular Monday/push run."
+        type: boolean
+        default: false
   schedule:
     # 03:15 UTC every Monday: tops the schedule up long before it can run out.
     - cron: "15 3 * * 1"
@@ -69,7 +76,16 @@ jobs:
       - name: Generate puzzles and extend the schedule
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
-        run: node --import tsx scripts/schedule.ts --days "${{ inputs.days || '400' }}"
+        run: |
+          set -euo pipefail
+          args=( --days "${{ inputs.days || '400' }}" )
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ -n "${{ inputs.from }}" ]; then
+            args+=( --from "${{ inputs.from }}" )
+          fi
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.fill_gaps }}" = "true" ]; then
+            args+=( --fill-gaps )
+          fi
+          node --import tsx scripts/schedule.ts "${args[@]}"
       - name: Content runway
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}

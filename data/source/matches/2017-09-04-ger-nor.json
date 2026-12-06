@@ -1,0 +1,95 @@
+{
+  "id": "2017-09-04-ger-nor",
+  "date": "2017-09-04",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Norwegen",
+  "opponentCode": "NOR",
+  "norwayHome": true,
+  "score": [
+    6,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-norway-04-september-2017-354454/",
+      "title": "2017-09-04 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Marc-André ter Stegen",
+      "pos": "GK"
+    },
+    {
+      "name": "Jonas Hector",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "DF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Sebastian Rudy",
+      "pos": "MF"
+    },
+    {
+      "name": "Julian Draxler",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Timo Werner",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Leon Goretzka",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF",
+      "on": 61
+    },
+    {
+      "name": "Mario Gómez",
+      "pos": "MF",
+      "on": 66
+    }
+  ],
+  "goals": []
+}

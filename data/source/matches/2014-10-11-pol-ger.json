@@ -1,0 +1,95 @@
+{
+  "id": "2014-10-11-pol-ger",
+  "date": "2014-10-11",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Polen",
+  "opponentCode": "POL",
+  "norwayHome": false,
+  "score": [
+    0,
+    2
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/poland-v-germany-11-october-2014-310390/",
+      "title": "2014-10-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "DF"
+    },
+    {
+      "name": "Karim Bellarabi",
+      "pos": "MF"
+    },
+    {
+      "name": "Erik Durm",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Götze",
+      "pos": "MF"
+    },
+    {
+      "name": "Christoph Kramer",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Julian Draxler",
+      "pos": "MF",
+      "on": 72
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "MF",
+      "on": 77
+    },
+    {
+      "name": "Max Kruse",
+      "pos": "MF",
+      "on": 83
+    }
+  ],
+  "goals": []
+}

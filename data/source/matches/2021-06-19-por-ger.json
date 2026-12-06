@@ -5,7 +5,7 @@
   "stage": "Gruppe F",
   "opponent": "Portugal",
   "opponentCode": "POR",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     4,
     2

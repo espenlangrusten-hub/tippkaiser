@@ -1,0 +1,95 @@
+{
+  "id": "1958-06-19-ger-yug",
+  "date": "1958-06-19",
+  "competition": "world-cup",
+  "stage": "Viertelfinale",
+  "opponent": "Jugoslawien",
+  "opponentCode": "YUG",
+  "norwayHome": true,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Malmö Stadion",
+  "city": "Malmö",
+  "manager": "Sepp Herberger",
+  "formation": "3-2-5",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_knockout_stage",
+      "title": "1958 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-yugoslavia-19-june-1958-227143/",
+      "title": "1958-06-19 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Fritz Herkenrath",
+      "pos": "GK"
+    },
+    {
+      "name": "Georg Stollenwerk",
+      "pos": "RB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "CB"
+    },
+    {
+      "name": "Erich Juskowiak",
+      "pos": "LB"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "CM"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "CM"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "RW"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "SS"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF"
+    },
+    {
+      "name": "Aki Schmidt",
+      "pos": "SS"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "LW",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 12,
+      "kind": "goal"
+    }
+  ]
+}

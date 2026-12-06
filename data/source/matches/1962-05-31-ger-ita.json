@@ -1,0 +1,88 @@
+{
+  "id": "1962-05-31-ger-ita",
+  "date": "1962-05-31",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Italien",
+  "opponentCode": "ITA",
+  "norwayHome": true,
+  "score": [
+    0,
+    0
+  ],
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "manager": "Sepp Herberger",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_Group_2",
+      "title": "1962 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-italy-31-may-1962-228139/",
+      "title": "1962-05-31 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Wolfgang Fahrian",
+      "pos": "GK"
+    },
+    {
+      "name": "Hans Nowak",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Hans Sturm",
+      "pos": "CM"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "CM"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "RW",
+      "captain": true
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "CF"
+    },
+    {
+      "name": "Albert Brülls",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

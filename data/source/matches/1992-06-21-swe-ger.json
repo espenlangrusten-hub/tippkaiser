@@ -1,0 +1,126 @@
+{
+  "id": "1992-06-21-swe-ger",
+  "date": "1992-06-21",
+  "competition": "euro",
+  "stage": "Halbfinale",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": false,
+  "score": [
+    3,
+    2
+  ],
+  "venue": "Råsunda Stadium",
+  "city": "Solna",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1992_knockout_stage",
+      "title": "UEFA Euro 1992 knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/sweden-v-germany-21-june-1992-243611/",
+      "title": "1992-06-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "CB"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "RWB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LWB",
+      "captain": true
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CM"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "CM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "AM"
+    },
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "CF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "off": 89
+    }
+  ],
+  "subs": [
+    {
+      "name": "Thomas Doll",
+      "pos": "MF",
+      "on": 89
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Thomas Häßler",
+      "minute": 11,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Riedle",
+      "minute": 59,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Riedle",
+      "minute": 88,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Brolin",
+      "minute": 64,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "K. Andersson",
+      "minute": 89,
+      "kind": "goal"
+    }
+  ]
+}

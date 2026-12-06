@@ -5,7 +5,7 @@
   "stage": "Gruppe F",
   "opponent": "Frankreich",
   "opponentCode": "FRA",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     0,
     1

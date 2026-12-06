@@ -1,0 +1,90 @@
+{
+  "id": "2012-10-16-ger-swe",
+  "date": "2012-10-16",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": true,
+  "score": [
+    4,
+    4
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-sweden-16-october-2012-299901/",
+      "title": "2012-10-16 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK"
+    },
+    {
+      "name": "Holger Badstuber",
+      "pos": "DF"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF",
+      "captain": true
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Marco Reus",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Mario Götze",
+      "pos": "MF",
+      "on": 67
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "MF",
+      "on": 87
+    }
+  ],
+  "goals": []
+}

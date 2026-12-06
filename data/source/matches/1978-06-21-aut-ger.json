@@ -1,0 +1,101 @@
+{
+  "id": "1978-06-21-aut-ger",
+  "date": "1978-06-21",
+  "competition": "world-cup",
+  "stage": "Gruppe A",
+  "opponent": "Österreich",
+  "opponentCode": "AUT",
+  "norwayHome": false,
+  "score": [
+    2,
+    3
+  ],
+  "venue": "Chateau Carreras",
+  "city": "Córdoba",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 4,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1978-06-21",
+      "title": "Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever og resultat fra kampartikkelen (infoboks og oppstillingstabell). Draktnumre utelatt."
+    },
+    {
+      "url": "https://www.11v11.com/matches/austria-v-germany-21-june-1978-234789/",
+      "title": "1978-06-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "CB"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB",
+      "captain": true
+    },
+    {
+      "name": "Rolf Rüssmann",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "LB"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "MF"
+    },
+    {
+      "name": "Erich Beer",
+      "pos": "MF",
+      "off": 45
+    },
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "MF"
+    },
+    {
+      "name": "Rüdiger Abramczik",
+      "pos": "FW"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW"
+    },
+    {
+      "name": "Dieter Müller",
+      "pos": "FW",
+      "off": 60
+    }
+  ],
+  "subs": [
+    {
+      "name": "Hansi Müller",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Klaus Fischer",
+      "pos": "MF",
+      "on": 60
+    }
+  ],
+  "goals": []
+}

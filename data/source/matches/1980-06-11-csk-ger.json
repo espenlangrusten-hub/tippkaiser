@@ -1,0 +1,102 @@
+{
+  "id": "1980-06-11-csk-ger",
+  "date": "1980-06-11",
+  "competition": "euro",
+  "stage": "Gruppe 1",
+  "opponent": "Tschechoslowakei",
+  "opponentCode": "CSK",
+  "norwayHome": false,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Stadio Olimpico",
+  "city": "Rome",
+  "manager": "Jupp Derwall",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1980_Group_1",
+      "title": "UEFA Euro 1980 Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/czechoslovakia-v-germany-11-june-1980-235914/",
+      "title": "1980-06-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "RB"
+    },
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "LB",
+      "captain": true
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "RM",
+      "off": 60
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CM"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "CM"
+    },
+    {
+      "name": "Hansi Müller",
+      "pos": "LM"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "CF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Felix Magath",
+      "pos": "MF",
+      "on": 60
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Rummenigge",
+      "minute": 57,
+      "kind": "goal"
+    }
+  ]
+}

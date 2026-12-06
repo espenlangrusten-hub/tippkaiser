@@ -1,0 +1,126 @@
+{
+  "id": "1996-06-23-ger-cro",
+  "date": "1996-06-23",
+  "competition": "euro",
+  "stage": "Viertelfinale",
+  "opponent": "Kroatien",
+  "opponentCode": "CRO",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Old Trafford",
+  "city": "Manchester",
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1996_knockout_stage",
+      "title": "UEFA Euro 1996 knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-croatia-23-june-1996-246648/",
+      "title": "1996-06-23 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CB"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "DM"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "RM"
+    },
+    {
+      "name": "Mehmet Scholl",
+      "pos": "CM",
+      "off": 88
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "LM"
+    },
+    {
+      "name": "Fredi Bobic",
+      "pos": "SS",
+      "off": 46
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true,
+      "off": 39
+    }
+  ],
+  "subs": [
+    {
+      "name": "Steffen Freund",
+      "pos": "MF",
+      "on": 38
+    },
+    {
+      "name": "Stefan Kuntz",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF",
+      "on": 87
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 20,
+      "kind": "pen"
+    },
+    {
+      "team": "norway",
+      "name": "Matthias Sammer",
+      "minute": 59,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Šuker",
+      "minute": 51,
+      "kind": "goal"
+    }
+  ]
+}

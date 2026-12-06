@@ -1,10 +1,13 @@
 [
   {
     "id": "mario-gomez",
-    "fullName": "Mario Gomez",
-    "displayName": "Mario Gomez",
-    "aliases": ["Mario Gómez"],
-    "notes": "DFB og kicker skriver «Gomez» uten aksent; «Gómez» godtas som alias."
+    "fullName": "Mario Gómez",
+    "displayName": "Mario Gómez",
+    "aliases": [
+      "Mario Gómez",
+      "Mario Gomez"
+    ],
+    "notes": "Skrives med aksent (Gómez). «Gomez» uten aksent godtas som alias."
   },
   {
     "id": "lars-bender",

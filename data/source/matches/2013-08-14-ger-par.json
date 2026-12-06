@@ -1,0 +1,110 @@
+{
+  "id": "2013-08-14-ger-par",
+  "date": "2013-08-14",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Paraguay",
+  "opponentCode": "PAR",
+  "norwayHome": true,
+  "score": [
+    3,
+    3
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-paraguay-14-august-2013-304150/",
+      "title": "2013-08-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF",
+      "captain": true
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Marcel Schmelzer",
+      "pos": "DF"
+    },
+    {
+      "name": "İlkay Gündoğan",
+      "pos": "MF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Marco Reus",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Lars Bender",
+      "pos": "MF",
+      "on": 27
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Mario Gómez",
+      "pos": "MF",
+      "on": 54
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "MF",
+      "on": 62
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "MF",
+      "on": 81
+    },
+    {
+      "name": "Marcell Jansen",
+      "pos": "MF",
+      "on": 82
+    }
+  ],
+  "goals": []
+}

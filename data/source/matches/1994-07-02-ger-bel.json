@@ -1,0 +1,138 @@
+{
+  "id": "1994-07-02-ger-bel",
+  "date": "1994-07-02",
+  "competition": "world-cup",
+  "stage": "Achtelfinale",
+  "opponent": "Belgien",
+  "opponentCode": "BEL",
+  "norwayHome": true,
+  "score": [
+    3,
+    2
+  ],
+  "venue": "Soldier Field",
+  "city": "Chicago",
+  "manager": "Berti Vogts",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_knockout_stage",
+      "title": "1994 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-belgium-02-july-1994-245156/",
+      "title": "1994-07-02 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "captain": true,
+      "off": 45
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF"
+    },
+    {
+      "name": "Martin Wagner",
+      "pos": "MF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW",
+      "off": 86
+    }
+  ],
+  "subs": [
+    {
+      "name": "Andreas Brehme",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Stefan Kuntz",
+      "pos": "MF",
+      "on": 85
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 6,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 38,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 11,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Grün",
+      "minute": 8,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Albert",
+      "minute": 90,
+      "kind": "goal"
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "id": "1986-06-29-arg-ger",
+  "date": "1986-06-29",
+  "competition": "world-cup",
+  "stage": "Finale",
+  "opponent": "Argentinien",
+  "opponentCode": "ARG",
+  "norwayHome": false,
+  "score": [
+    2,
+    3
+  ],
+  "venue": "Estadio Azteca",
+  "city": "Mexico City",
+  "manager": "Franz Beckenbauer",
+  "formation": "5-3-2",
+  "importance": 5,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+      "title": "1986 FIFA World Cup final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/argentina-v-germany-29-june-1986-239928/",
+      "title": "1986-06-29 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "CB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "RWB"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LWB"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM"
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "AM",
+      "off": 62
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF",
+      "off": 46
+    }
+  ],
+  "subs": [
+    {
+      "name": "Rudi Völler",
+      "pos": "FW",
+      "on": 46
+    },
+    {
+      "name": "Dieter Hoeneß",
+      "pos": "FW",
+      "on": 61
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Brown",
+      "minute": 22,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Valdano",
+      "minute": 56,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Rummenigge",
+      "minute": 72,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Burruchaga",
+      "minute": 85,
+      "kind": "goal"
+    }
+  ]
+}

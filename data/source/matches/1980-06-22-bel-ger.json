@@ -1,0 +1,107 @@
+{
+  "id": "1980-06-22-bel-ger",
+  "date": "1980-06-22",
+  "competition": "euro",
+  "stage": "Finale",
+  "opponent": "Belgien",
+  "opponentCode": "BEL",
+  "norwayHome": false,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Stadio Olimpico",
+  "city": "Rome",
+  "manager": "Jupp Derwall",
+  "formation": "5-3-2",
+  "importance": 5,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1980_Final",
+      "title": "UEFA Euro 1980 Final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "RWB"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LWB",
+      "off": 55
+    },
+    {
+      "name": "Bernd Schuster",
+      "pos": "CM"
+    },
+    {
+      "name": "Hansi Müller",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "AM"
+    },
+    {
+      "name": "Horst Hrubesch",
+      "pos": "CF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "MF",
+      "on": 55
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Horst Hrubesch",
+      "minute": 10,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Horst Hrubesch",
+      "minute": 88,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Vandereycken",
+      "minute": 75,
+      "kind": "pen"
+    }
+  ]
+}

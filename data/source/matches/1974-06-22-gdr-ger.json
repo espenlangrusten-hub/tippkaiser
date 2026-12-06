@@ -1,0 +1,101 @@
+{
+  "id": "1974-06-22-gdr-ger",
+  "date": "1974-06-22",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "DDR",
+  "opponentCode": "GDR",
+  "norwayHome": true,
+  "score": [
+    0,
+    1
+  ],
+  "venue": "Volksparkstadion",
+  "city": "Hamburg",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 4,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974-06-22",
+      "title": "Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever og resultat fra kampartikkelen (infoboks og oppstillingstabell). Draktnumre utelatt."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-german-democratic-republic-22-june-1974-232882/",
+      "title": "1974-06-22 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Georg Schwarzenbeck",
+      "pos": "CB",
+      "off": 68
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM",
+      "off": 69
+    },
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "RW"
+    },
+    {
+      "name": "Heinz Flohe",
+      "pos": "LW"
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "MF",
+      "on": 68
+    },
+    {
+      "name": "Günter Netzer",
+      "pos": "MF",
+      "on": 69
+    }
+  ],
+  "goals": []
+}

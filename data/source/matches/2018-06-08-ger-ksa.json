@@ -1,0 +1,110 @@
+{
+  "id": "2018-06-08-ger-ksa",
+  "date": "2018-06-08",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Saudi-Arabien",
+  "opponentCode": "KSA",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-5-2",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-saudi-arabia-08-june-2018-357675/",
+      "title": "2018-06-08 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Jonas Hector",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Marco Reus",
+      "pos": "MF"
+    },
+    {
+      "name": "Julian Draxler",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "Timo Werner",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Niklas Süle",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Marc-André ter Stegen",
+      "pos": "GK",
+      "on": 46
+    },
+    {
+      "name": "İlkay Gündoğan",
+      "pos": "MF",
+      "on": 57
+    },
+    {
+      "name": "Mario Gómez",
+      "pos": "MF",
+      "on": 62
+    },
+    {
+      "name": "Julian Brandt",
+      "pos": "MF",
+      "on": 74
+    },
+    {
+      "name": "Matthias Ginter",
+      "pos": "MF",
+      "on": 81
+    }
+  ],
+  "goals": []
+}

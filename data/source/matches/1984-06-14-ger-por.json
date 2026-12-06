@@ -1,0 +1,103 @@
+{
+  "id": "1984-06-14-ger-por",
+  "date": "1984-06-14",
+  "competition": "euro",
+  "stage": "Gruppe 2",
+  "opponent": "Portugal",
+  "opponentCode": "POR",
+  "norwayHome": true,
+  "score": [
+    0,
+    0
+  ],
+  "venue": "Stade de la Meinau",
+  "city": "Strasbourg",
+  "manager": "Jupp Derwall",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1984_Group_2",
+      "title": "UEFA Euro 1984 Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-portugal-14-june-1984-238495/",
+      "title": "1984-06-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "CB"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "RM",
+      "off": 67
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "CM",
+      "off": 67
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LM"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "on": 67,
+      "for": "Wolfgang Rolff"
+    },
+    {
+      "name": "Rudi Bommer",
+      "pos": "MF",
+      "on": 67,
+      "for": "Guido Buchwald"
+    }
+  ],
+  "goals": []
+}

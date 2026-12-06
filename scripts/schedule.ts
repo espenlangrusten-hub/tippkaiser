@@ -1,6 +1,6 @@
 /**
  * Generate puzzles from the database and extend the daily schedule.
- * Usage: tsx scripts/schedule.ts [--days 400] [--from YYYY-MM-DD]
+ * Usage: tsx scripts/schedule.ts [--days 400] [--from YYYY-MM-DD] [--fill-gaps]
  */
 import { buildGeniusPuzzles } from "../src/server/puzzles/trenerGenius";
 import { eq, sql } from "drizzle-orm";
@@ -16,6 +16,7 @@ import { osloDateKey } from "../src/lib/dates";
 const args = process.argv.slice(2);
 const days = Number(args[args.indexOf("--days") + 1] || 400);
 const from = args.includes("--from") ? args[args.indexOf("--from") + 1] : osloDateKey();
+const fillGaps = args.includes("--fill-gaps");
 
 const step = (msg: string) => console.log(`[${new Date().toISOString().slice(11, 19)}] ${msg}`);
 
@@ -85,7 +86,7 @@ for (const e of existing) if (!known.has(e.id)) await db.update(s.puzzles).set({
 console.log(`Puzzles: ${mxi.length} Mangler XI, ${mal.length} Målløs, ${finn.length} Finn spilleren, ${genius.length} Trener Genius, ${gull.length} Gullordet, ${weih.length} Weihnachts-Special (${upserts} upserted).`);
 step("Scheduling days…");
 for (const game of ["mangler-xi", "maalloes", "finn-spilleren", "trener-genius", "gullordet"] as const) {
-  const r = await extendSchedule(db, game, from, days);
+  const r = await extendSchedule(db, game, from, days, { fillGaps });
   const runway = await runwayFor(db, game, osloDateKey());
   console.log(`${game}: +${r.added} scheduled from ${from}${r.exhaustedAt ? ` (exhausted at ${r.exhaustedAt})` : ""}; runway ${runway.remainingDays} days (${runway.eligiblePuzzles} eligible, ${runway.belowPolicy} below policy).`);
 }

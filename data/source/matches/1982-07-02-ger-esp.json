@@ -1,0 +1,114 @@
+{
+  "id": "1982-07-02-ger-esp",
+  "date": "1982-07-02",
+  "competition": "world-cup",
+  "stage": "Gruppe B",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Santiago Bernabéu",
+  "city": "Madrid",
+  "manager": "Jupp Derwall",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_B",
+      "title": "1982 FIFA World Cup Group B – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/spain-v-germany-02-july-1982-237265/",
+      "title": "1982-07-02 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "RB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "LB"
+    },
+    {
+      "name": "Wolfgang Dremmler",
+      "pos": "RM"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "CM"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LM"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "CF",
+      "captain": true,
+      "off": 46
+    },
+    {
+      "name": "Klaus Fischer",
+      "pos": "FW"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "LW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Uwe Reinders",
+      "pos": "MF",
+      "on": 46
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Pierre Littbarski",
+      "minute": 50,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Klaus Fischer",
+      "minute": 75,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Zamora",
+      "minute": 82,
+      "kind": "goal"
+    }
+  ]
+}

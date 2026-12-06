@@ -1,0 +1,150 @@
+{
+  "id": "2004-08-18-aut-ger",
+  "date": "2004-08-18",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Österreich",
+  "opponentCode": "AUT",
+  "norwayHome": false,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Jürgen Klinsmann",
+  "formation": "4-4-2",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/austria-v-germany-18-august-2004-253615/",
+      "title": "2004-08-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/intldetails/2004e.html",
+      "title": "RSSSF – International Matches 2004, Europe",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "18.8.2004 Wien, Ernst-Happel-Stadion: Austria 1-3 Germany (Amerhauser 10'; Kurányi 2', 61', 73')."
+    },
+    {
+      "url": "https://datencenter.dfb.de/en/data-center/friendly/2004-2005/season/austria-germany-434980",
+      "title": "DFB-Datencenter – Austria v Germany, 18 August 2004",
+      "kind": "web",
+      "accessed": "2026-12-06"
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Frank Fahrenhorst",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Hinkel",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Tim Borowski",
+      "pos": "MF"
+    },
+    {
+      "name": "Torsten Frings",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Gerald Asamoah",
+      "pos": "FW"
+    },
+    {
+      "name": "Kevin Kurányi",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Jens Lehmann",
+      "pos": "GK",
+      "on": 46
+    },
+    {
+      "name": "Fabian Ernst",
+      "pos": "MF",
+      "on": 63
+    },
+    {
+      "name": "Thomas Brdaric",
+      "pos": "MF",
+      "on": 79
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "MF",
+      "on": 79
+    },
+    {
+      "name": "Frank Baumann",
+      "pos": "MF",
+      "on": 87
+    },
+    {
+      "name": "Robert Huth",
+      "pos": "MF",
+      "on": 87
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Kevin Kurányi",
+      "minute": 2,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Amerhauser",
+      "minute": 10,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Kevin Kurányi",
+      "minute": 61,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Kevin Kurányi",
+      "minute": 73,
+      "kind": "goal"
+    }
+  ],
+  "city": "Wien",
+  "venue": "Ernst-Happel-Stadion"
+}

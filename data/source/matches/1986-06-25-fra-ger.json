@@ -1,0 +1,108 @@
+{
+  "id": "1986-06-25-fra-ger",
+  "date": "1986-06-25",
+  "competition": "world-cup",
+  "stage": "Halbfinale",
+  "opponent": "Frankreich",
+  "opponentCode": "FRA",
+  "norwayHome": false,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Estadio Jalisco",
+  "city": "Guadalajara",
+  "manager": "Franz Beckenbauer",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_knockout_stage",
+      "title": "1986 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/france-v-germany-25-june-1986-239925/",
+      "title": "1986-06-25 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "CB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "RWB"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "CM"
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "AM"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LWB"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "CF",
+      "captain": true,
+      "off": 57
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Rudi Völler",
+      "pos": "MF",
+      "on": 57
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Andreas Brehme",
+      "minute": 9,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 90,
+      "kind": "goal"
+    }
+  ]
+}

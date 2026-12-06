@@ -1,0 +1,114 @@
+{
+  "id": "1986-06-04-uru-ger",
+  "date": "1986-06-04",
+  "competition": "world-cup",
+  "stage": "Gruppe E",
+  "opponent": "Uruguay",
+  "opponentCode": "URU",
+  "norwayHome": false,
+  "score": [
+    1,
+    1
+  ],
+  "venue": "Estadio La Corregidora",
+  "city": "Querétaro",
+  "manager": "Franz Beckenbauer",
+  "formation": "6-2-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_E",
+      "title": "1986 FIFA World Cup Group E – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/uruguay-v-germany-04-june-1986-239884/",
+      "title": "1986-06-04 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Klaus Augenthaler",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "DF",
+      "off": 46
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "MF"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "off": 75
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "FW"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "MF",
+      "on": 70
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Klaus Allofs",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Alzamendi",
+      "minute": 4,
+      "kind": "goal"
+    }
+  ]
+}

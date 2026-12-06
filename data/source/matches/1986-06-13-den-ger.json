@@ -1,0 +1,114 @@
+{
+  "id": "1986-06-13-den-ger",
+  "date": "1986-06-13",
+  "competition": "world-cup",
+  "stage": "Gruppe E",
+  "opponent": "Dänemark",
+  "opponentCode": "DEN",
+  "norwayHome": false,
+  "score": [
+    0,
+    2
+  ],
+  "venue": "Estadio La Corregidora",
+  "city": "Querétaro",
+  "manager": "Franz Beckenbauer",
+  "formation": "6-2-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_E",
+      "title": "1986 FIFA World Cup Group E – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/denmark-v-germany-13-june-1986-239910/",
+      "title": "1986-06-13 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF",
+      "off": 71
+    },
+    {
+      "name": "Matthias Herget",
+      "pos": "DF"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "DF"
+    },
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "MF",
+      "off": 46
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "FW"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "MF",
+      "on": 71
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "J. Olsen",
+      "minute": 43,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Eriksen",
+      "minute": 62,
+      "kind": "goal"
+    }
+  ]
+}

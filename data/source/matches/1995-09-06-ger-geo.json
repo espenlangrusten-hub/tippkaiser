@@ -1,0 +1,79 @@
+{
+  "id": "1995-09-06-ger-geo",
+  "date": "1995-09-06",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Georgien",
+  "opponentCode": "GEO",
+  "norwayHome": true,
+  "score": [
+    4,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-georgia-06-september-1995-245977/",
+      "title": "1995-09-06 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Steffen Freund",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF"
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "FW"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

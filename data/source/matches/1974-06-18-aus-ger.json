@@ -1,0 +1,127 @@
+{
+  "id": "1974-06-18-aus-ger",
+  "date": "1974-06-18",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "Australien",
+  "opponentCode": "AUS",
+  "norwayHome": true,
+  "score": [
+    3,
+    0
+  ],
+  "venue": "Volksparkstadion",
+  "city": "Hamburg",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_1",
+      "title": "1974 FIFA World Cup Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-australia-18-june-1974-232873/",
+      "title": "1974-06-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "CM",
+      "off": 67
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "RW"
+    },
+    {
+      "name": "Jupp Heynckes",
+      "pos": "LW",
+      "off": 46
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "FW",
+      "on": 46
+    },
+    {
+      "name": "Herbert Wimmer",
+      "pos": "MF",
+      "on": 68
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Wolfgang Overath",
+      "minute": 12,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Bernhard Cullmann",
+      "minute": 34,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 53,
+      "kind": "goal"
+    }
+  ]
+}

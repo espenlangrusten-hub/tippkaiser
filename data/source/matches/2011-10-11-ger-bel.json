@@ -1,0 +1,95 @@
+{
+  "id": "2011-10-11-ger-bel",
+  "date": "2011-10-11",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Belgien",
+  "opponentCode": "BEL",
+  "norwayHome": true,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-belgium-11-october-2011-296638/",
+      "title": "2011-10-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK"
+    },
+    {
+      "name": "Benedikt Höwedes",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF",
+      "captain": true
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Gómez",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Marco Reus",
+      "pos": "MF",
+      "on": 71
+    },
+    {
+      "name": "Cacau",
+      "pos": "MF",
+      "on": 77
+    },
+    {
+      "name": "İlkay Gündoğan",
+      "pos": "MF",
+      "on": 84
+    }
+  ],
+  "goals": []
+}

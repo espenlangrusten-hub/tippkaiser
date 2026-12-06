@@ -1,0 +1,102 @@
+{
+  "id": "1974-06-14-ger-chi",
+  "date": "1974-06-14",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "Chile",
+  "opponentCode": "CHI",
+  "norwayHome": true,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Olympiastadion",
+  "city": "West Berlin",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_1",
+      "title": "1974 FIFA World Cup Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-chile-14-june-1974-232867/",
+      "title": "1974-06-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM",
+      "off": 75
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "AM"
+    },
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "RW"
+    },
+    {
+      "name": "Jupp Heynckes",
+      "pos": "LW"
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "MF",
+      "on": 76
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Paul Breitner",
+      "minute": 18,
+      "kind": "goal"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "id": "1980-06-17-gre-ger",
+  "date": "1980-06-17",
+  "competition": "euro",
+  "stage": "Gruppe 1",
+  "opponent": "Griechenland",
+  "opponentCode": "GRE",
+  "norwayHome": false,
+  "score": [
+    0,
+    0
+  ],
+  "venue": "Stadio Comunale",
+  "city": "Turin",
+  "manager": "Jupp Derwall",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1980_Group_1",
+      "title": "UEFA Euro 1980 Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-greece-17-june-1980-235927/",
+      "title": "1980-06-17 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "RB"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "LB",
+      "off": 46
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Hansi Müller",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "RW",
+      "off": 66
+    },
+    {
+      "name": "Horst Hrubesch",
+      "pos": "CF"
+    },
+    {
+      "name": "Caspar Memering",
+      "pos": "LW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Mirko Votava",
+      "pos": "MF",
+      "on": 46,
+      "for": "Bernd Förster"
+    },
+    {
+      "name": "Karl Del’Haye",
+      "pos": "MF",
+      "on": 66
+    }
+  ],
+  "goals": []
+}

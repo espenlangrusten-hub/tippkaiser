@@ -1,0 +1,115 @@
+{
+  "id": "1988-06-10-ger-ita",
+  "date": "1988-06-10",
+  "competition": "euro",
+  "stage": "Gruppe 1",
+  "opponent": "Italien",
+  "opponentCode": "ITA",
+  "norwayHome": true,
+  "score": [
+    1,
+    1
+  ],
+  "venue": "Rheinstadion",
+  "city": "Düsseldorf",
+  "manager": "Franz Beckenbauer",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1988_Group_1",
+      "title": "UEFA Euro 1988 Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-italy-10-june-1988-241152/",
+      "title": "1988-06-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Eike Immel",
+      "pos": "GK"
+    },
+    {
+      "name": "Matthias Herget",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "RM"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LM",
+      "off": 76
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF",
+      "off": 81
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Uli Borowka",
+      "pos": "DF",
+      "on": 76,
+      "for": "Andreas Brehme"
+    },
+    {
+      "name": "Dieter Eckstein",
+      "pos": "MF",
+      "on": 82
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Andreas Brehme",
+      "minute": 55,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Mancini",
+      "minute": 52,
+      "kind": "goal"
+    }
+  ]
+}
