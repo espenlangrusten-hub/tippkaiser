@@ -24,16 +24,20 @@
       {
         "id": "wx-2026-12-07-leicht-2",
         "level": "leicht",
-        "prompt": "In welchem südamerikanischen Land wurde die erste WM 1930 ausgetragen?",
+        "prompt": "Welches Land stand 1930 Uruguay im Finale der ersten WM gegenüber?",
         "options": [
-          "Argentinien",
-          "Chile",
           "Brasilien",
-          "Uruguay"
+          "Argentinien",
+          "USA",
+          "Jugoslawien"
         ],
-        "answer": "Uruguay",
-        "fact": "Uruguay richtete 1930 das erste FIFA-Weltturnier aus, unter anderem als Olympiasieger von 1928.",
+        "answer": "Argentinien",
+        "fact": "Uruguay gewann das erste WM-Finale 1930 im Estadio Centenario von Montevideo mit 4:2 gegen Argentinien.",
         "sources": [
+          {
+            "title": "FIFA: 1930 World Cup",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1930uruguay"
+          },
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 1930",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1930"
@@ -254,14 +258,18 @@
         "level": "schwer",
         "prompt": "In welchen Jahren fielen geplante Weltmeisterschaften wegen des Zweiten Weltkriegs aus?",
         "options": [
-          "1938 und 1942",
+          "die Jahre 1938 und 1942",
           "1942 und 1946",
           "1940 und 1944",
           "1942 und 1950"
         ],
         "answer": "1942 und 1946",
-        "fact": "Nach der WM 1938 in Frankreich fand das nächste Turnier erst 1950 in Brasilien statt.",
+        "fact": "Die geplanten Weltmeisterschaften 1942 und 1946 fielen wegen des Zweiten Weltkriegs aus. Nach der WM 1938 in Frankreich fand das nächste Turnier erst 1950 in Brasilien statt.",
         "sources": [
+          {
+            "title": "FIFA: World Cup history",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup"
+          },
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft"
@@ -398,7 +406,7 @@
           "Südkorea und China"
         ],
         "answer": "Südkorea und Japan",
-        "fact": "2002 war die erste WM mit zwei Gastgebern; das Finale in Yokohama gewann Brasilien gegen Deutschland mit 2:0.",
+        "fact": "2002 war die erste WM mit zwei Gastgebern; Brasilien gewann das Turnier im Finale gegen Deutschland mit 2:0.",
         "sources": [
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 2002",
@@ -470,7 +478,7 @@
         "options": [
           "Argentinien",
           "Peru",
-          "Niederlande",
+          "die Niederlande",
           "Brasilien"
         ],
         "answer": "Argentinien",
@@ -561,16 +569,20 @@
       {
         "id": "wx-2026-12-08-schwer-5",
         "level": "schwer",
-        "prompt": "In welcher japanischen Stadt gewann Brasilien 2002 das WM-Finale gegen Deutschland?",
+        "prompt": "Wer erzielte 2002 beide Tore für Brasilien im WM-Finale gegen Deutschland?",
         "options": [
-          "Yokohama",
-          "Sapporo",
-          "Osaka",
-          "Tokio"
+          "Rivaldo",
+          "Ronaldinho",
+          "Ronaldo",
+          "Kaká"
         ],
-        "answer": "Yokohama",
-        "fact": "Das Endspiel fand am 30. Juni 2002 im Internationalen Stadion Yokohama statt und endete 2:0 für Brasilien.",
+        "answer": "Ronaldo",
+        "fact": "Ronaldo traf in Yokohama in der 67. und 79. Minute zum 2:0. Es war sein achter und neunter Treffer des Turniers; Brasilien wurde zum fünften Mal Weltmeister.",
         "sources": [
+          {
+            "title": "FIFA: 2002 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/2002korea-japan"
+          },
           {
             "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 2002",
             "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_2002"
@@ -585,16 +597,20 @@
       {
         "id": "wx-2026-12-09-leicht-1",
         "level": "leicht",
-        "prompt": "Welches Land gewann 1988 im eigenen Land die Fußball-Europameisterschaft?",
+        "prompt": "Welches Land gewann 1988 in der Bundesrepublik Deutschland die Fußball-Europameisterschaft?",
         "options": [
           "Irland",
           "Niederlande",
-          "Sowjetunion",
+          "die Sowjetunion",
           "Italien"
         ],
         "answer": "Niederlande",
-        "fact": "Die Niederlande gewannen das Finale in München mit 2:0 gegen die Sowjetunion; Marco van Basten erzielte ein berühmtes Volleytor.",
+        "fact": "Die Niederlande gewannen das Finale 1988 in München mit 2:0 gegen die Sowjetunion; Marco van Basten erzielte ein berühmtes Volleytor. Gastgeber war die Bundesrepublik Deutschland.",
         "sources": [
+          {
+            "title": "UEFA: EURO 1988",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/1988/"
+          },
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 1988",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1988"
@@ -650,7 +666,7 @@
           "Italien"
         ],
         "answer": "Italien",
-        "fact": "Italien gewann das Finale in Wembley im Elfmeterschießen gegen England. Das Turnier wurde in mehreren Ländern ausgetragen.",
+        "fact": "Italien gewann das auf 2021 verschobene EM-Finale im Elfmeterschießen. Das Turnier wurde in mehreren Ländern ausgetragen.",
         "sources": [
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 2021",
@@ -737,38 +753,46 @@
       {
         "id": "wx-2026-12-09-mittel-4",
         "level": "mittel",
-        "prompt": "In welcher Stadt gewann Portugal 2016 das EM-Finale gegen Frankreich?",
+        "prompt": "Welcher portugiesische Trainer führte Portugal 2016 zum ersten EM-Titel?",
         "options": [
-          "Saint-Denis",
-          "Lyon",
-          "Marseille",
-          "Lille"
+          "José Mourinho",
+          "Carlos Queiroz",
+          "Fernando Santos",
+          "Luiz Felipe Scolari"
         ],
-        "answer": "Saint-Denis",
-        "fact": "Das Endspiel fand im Stade de France in Saint-Denis statt und endete 1:0 nach Verlängerung.",
+        "answer": "Fernando Santos",
+        "fact": "Fernando Santos führte Portugal 2016 in Frankreich zum ersten großen Titel. Das Finale gegen die Gastgeber gewann Portugal in der Verlängerung mit 1:0.",
         "sources": [
           {
-            "title": "Wikipedia: Finale der Fußball-Europameisterschaft 2016",
-            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Europameisterschaft_2016"
+            "title": "UEFA: EURO 2016",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/2016/"
+          },
+          {
+            "title": "Wikipedia: Fußball-Europameisterschaft 2016",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2016"
           }
         ]
       },
       {
         "id": "wx-2026-12-09-mittel-5",
         "level": "mittel",
-        "prompt": "Welches Land verlor 2021 das EM-Finale im eigenen Stadion Wembley gegen Italien?",
+        "prompt": "Welcher italienische Trainer führte Italien 2021 zum EM-Titel?",
         "options": [
-          "Spanien",
-          "England",
-          "Dänemark",
-          "Schweiz"
+          "Antonio Conte",
+          "Marcello Lippi",
+          "Roberto Mancini",
+          "Gian Piero Ventura"
         ],
-        "answer": "England",
-        "fact": "Nach einem 1:1 nach Verlängerung unterlag England Italien im Elfmeterschießen vor eigenem Publikum in London.",
+        "answer": "Roberto Mancini",
+        "fact": "Roberto Mancini führte Italien durch die EM 2020, die 2021 ausgetragen wurde, zum Titel. Das Finale gegen England wurde in Wembley im Elfmeterschießen entschieden.",
         "sources": [
           {
-            "title": "Wikipedia: Finale der Fußball-Europameisterschaft 2021",
-            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Europameisterschaft_2021"
+            "title": "UEFA: EURO 2020",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/2020/"
+          },
+          {
+            "title": "Wikipedia: Fußball-Europameisterschaft 2021",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2021"
           }
         ]
       },
@@ -840,7 +864,7 @@
           "Prag"
         ],
         "answer": "Belgrad",
-        "fact": "Antonín Panenka verwandelte in Belgrad den entscheidenden Elfmeter mit einer Annahme in die Tormitte.",
+        "fact": "Antonín Panenka verwandelte in Belgrad den entscheidenden Elfmeter mit einem Heber (Lupfer) in die Tormitte.",
         "sources": [
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 1976",
@@ -883,7 +907,7 @@
           "Real Madrid"
         ],
         "answer": "Real Madrid",
-        "fact": "Real Madrid gewann die ersten fünf Endspiele, das letzte 1960 mit 7:3 gegen Eintracht Frankfurt in Glasgow.",
+        "fact": "Real Madrid gewann die ersten fünf Austragungen des Europapokals der Landesmeister von 1956 bis 1960.",
         "sources": [
           {
             "title": "Wikipedia: UEFA Champions League",
@@ -913,19 +937,23 @@
       {
         "id": "wx-2026-12-10-leicht-3",
         "level": "leicht",
-        "prompt": "Welcher schottische Klub gewann 1967 in Lissabon den Landesmeisterpokal mit einer Elf nur aus Spielern, die im Umkreis der Stadt geboren waren?",
+        "prompt": "In welcher schottischen Stadt sind Celtic und Rangers beheimatet?",
         "options": [
-          "Celtic Glasgow",
+          "Edinburgh",
+          "die Stadt Glasgow",
           "Aberdeen",
-          "Manchester United",
-          "Rangers"
+          "Dundee"
         ],
-        "answer": "Celtic Glasgow",
-        "fact": "Die „Lisbon Lions“ von Celtic bezwangen Inter Mailand mit 2:1; alle elf Spieler stammten aus der Region Glasgow.",
+        "answer": "die Stadt Glasgow",
+        "fact": "Celtic und Rangers, die beiden Klubs des Old Firm, sind in Glasgow beheimatet und tragen ihre Heimspiele in Celtic Park bzw. Ibrox aus.",
         "sources": [
           {
-            "title": "Wikipedia: Lisbon Lions",
-            "url": "https://de.wikipedia.org/wiki/Lisbon_Lions"
+            "title": "Wikipedia: Old Firm",
+            "url": "https://en.wikipedia.org/wiki/Old_Firm"
+          },
+          {
+            "title": "Scottish FA",
+            "url": "https://www.scottishfa.co.uk/"
           }
         ]
       },
@@ -970,19 +998,23 @@
       {
         "id": "wx-2026-12-10-mittel-1",
         "level": "mittel",
-        "prompt": "Welcher Klub gewann 2005 in Istanbul die Champions League nach einem 0:3-Rückstand zur Pause gegen den AC Mailand?",
+        "prompt": "Welcher englische Klub gewann 2012 in München die Champions League im Elfmeterschießen gegen den FC Bayern?",
         "options": [
-          "Manchester United",
           "Chelsea",
-          "Juventus",
-          "Liverpool"
+          "Liverpool",
+          "Manchester United",
+          "Arsenal"
         ],
-        "answer": "Liverpool",
-        "fact": "Liverpool glich in der zweiten Halbzeit zum 3:3 aus und siegte im Elfmeterschießen; die Nacht wurde als „Wunder von Istanbul“ bekannt.",
+        "answer": "Chelsea",
+        "fact": "Chelsea gewann das Finale 2012 in der Allianz Arena im Elfmeterschießen. Didier Drogba hatte in der Schlussphase ausgeglichen; Manuel Neuer und Petr Čech hielten Elfmeter.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2004/05",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2004/05"
+            "title": "UEFA: 2012 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2012/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 2012",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2012"
           }
         ]
       },
@@ -1008,38 +1040,46 @@
       {
         "id": "wx-2026-12-10-mittel-3",
         "level": "mittel",
-        "prompt": "Welcher französische Klub ist bisher der einzige aus Frankreich, der die Champions League bzw. den Landesmeisterpokal gewann?",
+        "prompt": "Welcher französische Klub gewann 1993 als erster Klub aus Frankreich die Champions League bzw. den Landesmeisterpokal?",
         "options": [
-          "Paris Saint-Germain",
+          "Paris Saint-Germain FC",
           "Olympique Marseille",
           "Olympique Lyon",
           "AS Monaco"
         ],
         "answer": "Olympique Marseille",
-        "fact": "Marseille gewann 1993 in München das Finale gegen den AC Mailand mit 1:0.",
+        "fact": "Marseille gewann 1993 in München das Finale gegen den AC Mailand mit 1:0. Paris Saint-Germain holte 2025 den zweiten französischen Titel (5:0 gegen Inter in München) und verteidigte ihn 2026 in Budapest im Elfmeterschießen gegen Arsenal.",
         "sources": [
           {
             "title": "Wikipedia: UEFA Champions League 1992/93",
             "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_1992/93"
+          },
+          {
+            "title": "UEFA: Paris retain Champions League 2026",
+            "url": "https://www.uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000--paris-retain-champions-league-holders-edge-arsenal-on-pena/"
           }
         ]
       },
       {
         "id": "wx-2026-12-10-mittel-4",
         "level": "mittel",
-        "prompt": "Welcher Klub gewann 1995 in Wien die Champions League gegen den AC Mailand und stellte dabei eine sehr junge Startelf?",
+        "prompt": "Welcher italienische Klub gewann 1996 die Champions League im Elfmeterschießen gegen Ajax Amsterdam?",
         "options": [
-          "Steaua Bukarest",
-          "Juventus",
-          "FC Porto",
-          "Ajax Amsterdam"
+          "Juventus Turin",
+          "AC Mailand",
+          "Inter Mailand",
+          "Parma"
         ],
-        "answer": "Ajax Amsterdam",
-        "fact": "Ajax siegte 1995 mit 1:0 durch Patrick Kluivert; Louis van Gaal war Trainer.",
+        "answer": "Juventus Turin",
+        "fact": "Juventus gewann 1996 in Rom das Finale gegen Ajax im Elfmeterschießen, nachdem es nach Verlängerung 1:1 gestanden hatte.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 1994/95",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_1994/95"
+            "title": "UEFA: 1996 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/1996/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 1996",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_1996"
           }
         ]
       },
@@ -1065,7 +1105,7 @@
       {
         "id": "wx-2026-12-10-schwer-1",
         "level": "schwer",
-        "prompt": "Wer erzielte 1960 beim 7:3 von Real Madrid gegen Eintracht Frankfurt im Landesmeister-Finale drei Tore?",
+        "prompt": "Wer erzielte 1960 beim 7:3 von Real Madrid gegen Eintracht Frankfurt im Landesmeister-Finale vier Tore?",
         "options": [
           "Luis del Sol",
           "Ferenc Puskás",
@@ -1073,11 +1113,15 @@
           "Alfredo Di Stéfano"
         ],
         "answer": "Ferenc Puskás",
-        "fact": "Puskás traf dreimal, Di Stéfano ebenfalls dreimal; das Finale im Hampden Park gilt als Klassiker.",
+        "fact": "Ferenc Puskás erzielte vier Tore (46., 56. per Elfmeter, 60. und 71. Minute), Alfredo Di Stéfano drei (27., 30. und 73.). Das Finale im Hampden Park gilt als Klassiker.",
         "sources": [
           {
-            "title": "Wikipedia: Europapokal der Landesmeister 1959/60",
-            "url": "https://de.wikipedia.org/wiki/Europapokal_der_Landesmeister_1959/60"
+            "title": "Wikipedia: Endspiel um den Europapokal der Landesmeister 1960",
+            "url": "https://de.wikipedia.org/wiki/Endspiel_um_den_Europapokal_der_Landesmeister_1960"
+          },
+          {
+            "title": "RSSSF: Champions Cup 1959-60",
+            "url": "https://www.rsssf.org/ec/ec195960.html"
           }
         ]
       },
@@ -1279,16 +1323,20 @@
       {
         "id": "wx-2026-12-11-mittel-2",
         "level": "mittel",
-        "prompt": "Wie heißt das Heimstadion von Manchester United?",
+        "prompt": "In welchem Jahr wurde Old Trafford, die Spielstätte von Manchester United, eröffnet?",
         "options": [
-          "Villa Park",
-          "Etihad Stadium",
-          "Old Trafford",
-          "Anfield"
+          "im Jahr 1903",
+          "1910",
+          "1923",
+          "1938"
         ],
-        "answer": "Old Trafford",
-        "fact": "Old Trafford wurde 1910 eröffnet und liegt im gleichnamigen Stadtteil von Manchester.",
+        "answer": "1910",
+        "fact": "Old Trafford wurde 1910 eröffnet. Das Stadion liegt im Metropolitan Borough of Trafford, nicht in einem Stadtbezirk der City of Manchester.",
         "sources": [
+          {
+            "title": "Manchester United: Old Trafford",
+            "url": "https://www.manutd.com/en/visit-us/old-trafford"
+          },
           {
             "title": "Wikipedia: Old Trafford",
             "url": "https://de.wikipedia.org/wiki/Old_Trafford"
@@ -1298,7 +1346,7 @@
       {
         "id": "wx-2026-12-11-mittel-3",
         "level": "mittel",
-        "prompt": "Welches Stadion in Rio de Janeiro war Spielort der WM-Finals 1950 und 2014?",
+        "prompt": "Welches Stadion in Rio de Janeiro war Austragungsort des entscheidenden Spiels 1950 und des WM-Finales 2014?",
         "options": [
           "Mineirão",
           "Morumbi",
@@ -1306,30 +1354,38 @@
           "Maracanã"
         ],
         "answer": "Maracanã",
-        "fact": "Das Maracanã-Stadion (offiziell Estádio Jornalista Mário Filho) war 1950 und 2014 Endspielort der Weltmeisterschaft.",
+        "fact": "Das Maracanã (offiziell Estádio Jornalista Mário Filho) war 1950 Schauplatz der entscheidenden Partie des Finalturniers gegen Uruguay und 2014 Endspielort der Weltmeisterschaft.",
         "sources": [
           {
             "title": "Wikipedia: Maracanã",
             "url": "https://de.wikipedia.org/wiki/Maracan%C3%A3"
+          },
+          {
+            "title": "FIFA: Maracanã stadium",
+            "url": "https://www.fifa.com/en/news/the-maracana"
           }
         ]
       },
       {
         "id": "wx-2026-12-11-mittel-4",
         "level": "mittel",
-        "prompt": "In welcher Stadt steht das Stade de France?",
+        "prompt": "In welchem Jahr wurde das neue Wembley-Stadion eröffnet?",
         "options": [
-          "Nizza",
-          "Saint-Denis",
-          "Lyon",
-          "Marseille"
+          "im Jahr 1999",
+          "2003",
+          "2007",
+          "2012"
         ],
-        "answer": "Saint-Denis",
-        "fact": "Das Stade de France liegt in Saint-Denis nördlich von Paris und war 1998 Finalstadion der Weltmeisterschaft.",
+        "answer": "2007",
+        "fact": "Der Neubau an der Stelle des alten Wembley wurde im März 2007 eröffnet. Das erste FA-Cup-Finale dort fand 2007 statt.",
         "sources": [
           {
-            "title": "Wikipedia: Stade de France",
-            "url": "https://de.wikipedia.org/wiki/Stade_de_France"
+            "title": "Wembley Stadium: History",
+            "url": "https://www.wembleystadium.com/about/history"
+          },
+          {
+            "title": "Wikipedia: Wembley-Stadion",
+            "url": "https://de.wikipedia.org/wiki/Wembley-Stadion"
           }
         ]
       },
@@ -1355,19 +1411,23 @@
       {
         "id": "wx-2026-12-11-schwer-1",
         "level": "schwer",
-        "prompt": "Wie heißt die schottische Fußball-Nationalarena in Glasgow?",
+        "prompt": "Welche beiden Klubs standen sich 1985 im Landesmeister-Finale von Heysel gegenüber?",
         "options": [
-          "Ibrox Stadium",
-          "Murrayfield",
-          "Celtic Park",
-          "Hampden Park"
+          "Juventus und Liverpool",
+          "AC Mailand und Liverpool",
+          "Juventus und Manchester United",
+          "Real Madrid und Liverpool"
         ],
-        "answer": "Hampden Park",
-        "fact": "Hampden Park ist das Nationalstadion Schottlands und war unter anderem 1960 Finalort des Landesmeisterpokals.",
+        "answer": "Juventus und Liverpool",
+        "fact": "Am 29. Mai 1985 standen sich Juventus und Liverpool im Heysel-Stadion in Brüssel gegenüber. Vor dem Spiel kam es zu einer Katastrophe mit 39 Toten. Juventus gewann das Finale 1:0.",
         "sources": [
           {
-            "title": "Wikipedia: Hampden Park",
-            "url": "https://de.wikipedia.org/wiki/Hampden_Park"
+            "title": "Wikipedia: Heysel-Katastrophe",
+            "url": "https://de.wikipedia.org/wiki/Heysel-Katastrophe"
+          },
+          {
+            "title": "Wikipedia: Endspiel um den Europapokal der Landesmeister 1985",
+            "url": "https://de.wikipedia.org/wiki/Endspiel_um_den_Europapokal_der_Landesmeister_1985"
           }
         ]
       },
@@ -1393,19 +1453,23 @@
       {
         "id": "wx-2026-12-11-schwer-3",
         "level": "schwer",
-        "prompt": "In welcher Stadt stand 2018 das WM-Finale zwischen Frankreich und Kroatien?",
+        "prompt": "Welches Stadion in Johannesburg war 2010 Austragungsort des WM-Finales?",
         "options": [
-          "Sotschi",
-          "Sankt Petersburg",
-          "Kasan",
-          "Moskau"
+          "Ellis-Park-Stadion",
+          "Cape Town Stadium",
+          "Loftus-Versfeld-Stadion",
+          "Soccer City (FNB-Stadion)"
         ],
-        "answer": "Moskau",
-        "fact": "Das Finale fand im Luschniki-Stadion in Moskau statt.",
+        "answer": "Soccer City (FNB-Stadion)",
+        "fact": "Das WM-Finale 2010 zwischen Spanien und den Niederlanden fand im Soccer City (heute FNB-Stadion, auch First National Bank Stadium) in Johannesburg statt. Andrés Iniesta erzielte das 1:0 in der Verlängerung.",
         "sources": [
           {
-            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 2018",
-            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_2018"
+            "title": "FIFA: 2010 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/2010southafrica"
+          },
+          {
+            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 2010",
+            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_2010"
           }
         ]
       },
@@ -1431,19 +1495,23 @@
       {
         "id": "wx-2026-12-11-schwer-5",
         "level": "schwer",
-        "prompt": "Wie heißt das Heimstadion von Arsenal seit dem Umzug 2006?",
+        "prompt": "Welches Londoner Stadion war 2012 das olympische Hauptstadion und ist heute die Heimspielstätte von West Ham United?",
         "options": [
-          "White Hart Lane",
+          "Wembley",
+          "Emirates Stadium",
           "Stamford Bridge",
-          "Highbury",
-          "Emirates Stadium"
+          "das London Stadium"
         ],
-        "answer": "Emirates Stadium",
-        "fact": "Das Emirates Stadium im Norden Londons ersetzte 2006 das frühere Heimstadion Highbury.",
+        "answer": "das London Stadium",
+        "fact": "Das Olympiastadion der Spiele 2012 im Queen Elizabeth Olympic Park wird seit 2016 als London Stadium von West Ham United genutzt.",
         "sources": [
           {
-            "title": "Wikipedia: Emirates Stadium",
-            "url": "https://de.wikipedia.org/wiki/Emirates_Stadium"
+            "title": "West Ham United: London Stadium",
+            "url": "https://www.whufc.com/club/london-stadium"
+          },
+          {
+            "title": "Wikipedia: London Stadium",
+            "url": "https://de.wikipedia.org/wiki/London_Stadium"
           }
         ]
       }
@@ -1493,35 +1561,43 @@
       {
         "id": "wx-2026-12-12-leicht-3",
         "level": "leicht",
-        "prompt": "Welcher niederländische Spieler gewann den Ballon d’Or in den Jahren 1971, 1973 und 1974?",
+        "prompt": "Welcher niederländische Star des Totalen Fußballs spielte für Ajax Amsterdam und den FC Barcelona?",
         "options": [
-          "Marco van Basten",
           "Ruud Gullit",
-          "Dennis Bergkamp",
-          "Johan Cruyff"
+          "Johan Cruyff",
+          "Marco van Basten",
+          "Dennis Bergkamp"
         ],
         "answer": "Johan Cruyff",
-        "fact": "Cruyff erhielt den Preis als Ajax- und später als Barcelona-Spieler und prägte damit eine Ära.",
+        "fact": "Johan Cruyff wurde mit Ajax und später mit Barcelona zur Symbolfigur des Totalen Fußballs. Den Ballon d’Or gewann er 1971, 1973 und 1974.",
         "sources": [
           {
             "title": "Wikipedia: Johan Cruyff",
             "url": "https://de.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          {
+            "title": "FIFA: Johan Cruyff",
+            "url": "https://www.fifa.com/"
           }
         ]
       },
       {
         "id": "wx-2026-12-12-leicht-4",
         "level": "leicht",
-        "prompt": "Welche Auszeichnung vergibt France Football als Goldenen Ball an den Weltfußballer?",
+        "prompt": "Welche Zeitschrift vergibt den Ballon d’Or?",
         "options": [
-          "Den Ballon d’Or",
-          "Den FIFA-Klub-Pokal",
-          "Den Henri-Delaunay-Pokal",
-          "Die Copa de Oro"
+          "FIFA",
+          "UEFA",
+          "France Football",
+          "World Soccer"
         ],
-        "answer": "Den Ballon d’Or",
-        "fact": "Der Ballon d’Or wird seit 1956 von France Football verliehen; zeitweise wurde er mit der FIFA-Wahl zusammengelegt.",
+        "answer": "France Football",
+        "fact": "Der Ballon d’Or wird seit 1956 von der französischen Zeitschrift France Football verliehen; zeitweise wurde die Wahl mit der FIFA-Auszeichnung zusammengelegt.",
         "sources": [
+          {
+            "title": "France Football: Ballon d’Or",
+            "url": "https://www.francefootball.fr/ballon-dor/"
+          },
           {
             "title": "Wikipedia: Ballon d’Or",
             "url": "https://de.wikipedia.org/wiki/Ballon_d%E2%80%99Or"
@@ -1645,19 +1721,23 @@
       {
         "id": "wx-2026-12-12-schwer-1",
         "level": "schwer",
-        "prompt": "Welcher Italiener gewann 2006 als Abwehrspieler den Ballon d’Or nach dem WM-Titel?",
+        "prompt": "Welcher Franzose gewann 1991 als Spieler von Olympique Marseille den Ballon d’Or?",
         "options": [
-          "Paolo Maldini",
-          "Gianluigi Buffon",
-          "Alessandro Nesta",
-          "Fabio Cannavaro"
+          "Jean-Pierre Papin",
+          "Eric Cantona",
+          "Jean Tigana",
+          "Didier Deschamps"
         ],
-        "answer": "Fabio Cannavaro",
-        "fact": "Cannavaro erhielt den Goldenen Ball 2006 als Kapitän der Weltmeister-Mannschaft.",
+        "answer": "Jean-Pierre Papin",
+        "fact": "Jean-Pierre Papin erhielt 1991 den Ballon d’Or nach einer erfolgreichen Saison mit Olympique Marseille. 1992 wechselte er zum AC Mailand.",
         "sources": [
           {
-            "title": "Wikipedia: Fabio Cannavaro",
-            "url": "https://de.wikipedia.org/wiki/Fabio_Cannavaro"
+            "title": "France Football: Ballon d’Or 1991",
+            "url": "https://www.francefootball.fr/ballon-dor/"
+          },
+          {
+            "title": "Wikipedia: Ballon d’Or 1991",
+            "url": "https://de.wikipedia.org/wiki/Ballon_d%E2%80%99Or_1991"
           }
         ]
       },
@@ -1702,38 +1782,46 @@
       {
         "id": "wx-2026-12-12-schwer-4",
         "level": "schwer",
-        "prompt": "Welcher Franzose gewann 2022 den Ballon d’Or nach einer herausragenden Saison mit Real Madrid?",
+        "prompt": "Welcher Däne von Borussia Mönchengladbach gewann 1977 den Ballon d’Or?",
         "options": [
-          "Kylian Mbappé",
-          "Antoine Griezmann",
-          "Karim Benzema",
-          "N’Golo Kanté"
+          "Preben Elkjær",
+          "Michael Laudrup",
+          "Allan Simonsen",
+          "Peter Schmeichel"
         ],
-        "answer": "Karim Benzema",
-        "fact": "Benzema wurde 2022 ausgezeichnet, unter anderem nach dem Champions-League-Titel mit Real Madrid.",
+        "answer": "Allan Simonsen",
+        "fact": "Allan Simonsen erhielt 1977 den Goldenen Ball als Spieler von Borussia Mönchengladbach, nach starken Leistungen in Bundesliga und Europapokal.",
         "sources": [
           {
-            "title": "Wikipedia: Karim Benzema",
-            "url": "https://de.wikipedia.org/wiki/Karim_Benzema"
+            "title": "Wikipedia: Ballon d’Or 1977",
+            "url": "https://de.wikipedia.org/wiki/Ballon_d%E2%80%99Or_1977"
+          },
+          {
+            "title": "France Football: Ballon d’Or",
+            "url": "https://www.francefootball.fr/ballon-dor/"
           }
         ]
       },
       {
         "id": "wx-2026-12-12-schwer-5",
         "level": "schwer",
-        "prompt": "Welcher Ukrainer gewann 2004 den Ballon d’Or als Stürmer von AC Mailand?",
+        "prompt": "Welcher Tscheche gewann 2003 den Ballon d’Or als Spieler von Juventus Turin?",
         "options": [
-          "Serhij Rebrow",
-          "Andrij Schewtschenko",
-          "Anatolij Tymoschtschuk",
-          "Andrij Jarmolenko"
+          "Pavel Nedvěd",
+          "Tomáš Rosický",
+          "Jan Koller",
+          "Marek Jankulovski"
         ],
-        "answer": "Andrij Schewtschenko",
-        "fact": "Schewtschenko erhielt den Goldenen Ball 2004 nach starken Jahren in der Serie A und in der Champions League.",
+        "answer": "Pavel Nedvěd",
+        "fact": "Pavel Nedvěd erhielt 2003 den Ballon d’Or nach einer starken Saison mit Juventus, in der der Klub unter anderem das Champions-League-Finale erreichte.",
         "sources": [
           {
-            "title": "Wikipedia: Andrij Schewtschenko",
-            "url": "https://de.wikipedia.org/wiki/Andrij_Schewtschenko"
+            "title": "Wikipedia: Ballon d’Or 2003",
+            "url": "https://de.wikipedia.org/wiki/Ballon_d%E2%80%99Or_2003"
+          },
+          {
+            "title": "France Football: Ballon d’Or",
+            "url": "https://www.francefootball.fr/ballon-dor/"
           }
         ]
       }
@@ -2011,7 +2099,7 @@
       {
         "id": "wx-2026-12-13-schwer-5",
         "level": "schwer",
-        "prompt": "Welcher Däne wurde 1992 nach dem überraschenden EM-Titel zum besten Spieler des Turniers gewählt und hielt als Torhüter entscheidende Bälle?",
+        "prompt": "Welcher dänische Torhüter stand 1992 in der inoffiziellen Turnier-Elf der EM und war Rückhalt der überraschenden Europameister?",
         "options": [
           "Peter Schmeichel",
           "John Jensen",
@@ -2019,11 +2107,15 @@
           "Michael Laudrup"
         ],
         "answer": "Peter Schmeichel",
-        "fact": "Peter Schmeichel war Rückhalt der dänischen Europameister von 1992 und später langjähriger Torhüter von Manchester United.",
+        "fact": "Peter Schmeichel war Rückhalt der dänischen Europameister von 1992 und wurde in inoffiziellen Turnier-Elf-Wahlen als Torhüter genannt. Später hütete er langjährig das Tor von Manchester United.",
         "sources": [
           {
-            "title": "Wikipedia: Peter Schmeichel",
-            "url": "https://de.wikipedia.org/wiki/Peter_Schmeichel"
+            "title": "UEFA: EURO 1992",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/1992/"
+          },
+          {
+            "title": "Wikipedia: Fußball-Europameisterschaft 1992",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1992"
           }
         ]
       }
@@ -2059,9 +2151,9 @@
           "Juventus Turin",
           "AS Rom",
           "Inter Mailand",
-          "AC Mailand"
+          "AC Mailand (Milan)"
         ],
-        "answer": "AC Mailand",
+        "answer": "AC Mailand (Milan)",
         "fact": "Paolo Maldini spielte von 1984 bis 2009 ausschließlich für den AC Mailand.",
         "sources": [
           {
@@ -2073,19 +2165,23 @@
       {
         "id": "wx-2026-12-14-leicht-3",
         "level": "leicht",
-        "prompt": "Welcher Franzose wurde 1998 als Spieler und 2018 als Trainer Weltmeister?",
+        "prompt": "Welcher Deutsche wurde 1974 als Spieler und 1990 als Bundestrainer Weltmeister?",
         "options": [
-          "Didier Deschamps",
-          "Michel Platini",
-          "Laurent Blanc",
-          "Zinedine Zidane"
+          "Sepp Herberger",
+          "Helmut Schön",
+          "Jupp Derwall",
+          "Franz Beckenbauer"
         ],
-        "answer": "Didier Deschamps",
-        "fact": "Deschamps war 1998 Kapitän der Équipe Tricolore und führte Frankreich 2018 als Trainer erneut zum Titel.",
+        "answer": "Franz Beckenbauer",
+        "fact": "Franz Beckenbauer gewann 1974 als Spielführer im eigenen Land den WM-Titel und 1990 in Italien als Bundestrainer seinen zweiten Titel als Verantwortlicher der Nationalmannschaft.",
         "sources": [
           {
-            "title": "Wikipedia: Didier Deschamps",
-            "url": "https://de.wikipedia.org/wiki/Didier_Deschamps"
+            "title": "FIFA: Franz Beckenbauer",
+            "url": "https://www.fifa.com/"
+          },
+          {
+            "title": "Wikipedia: Franz Beckenbauer",
+            "url": "https://de.wikipedia.org/wiki/Franz_Beckenbauer"
           }
         ]
       },
@@ -2187,7 +2283,7 @@
       {
         "id": "wx-2026-12-14-mittel-4",
         "level": "mittel",
-        "prompt": "Welcher Stürmer war die zentrale Figur von Real Madrid beim Gewinn der ersten fünf Landesmeisterpokale von 1956 bis 1960?",
+        "prompt": "Welcher Stürmer erzielte in allen fünf Landesmeister-Endspielen von 1956 bis 1960 mindestens ein Tor?",
         "options": [
           "Ferenc Puskás",
           "Francisco Gento",
@@ -2195,8 +2291,12 @@
           "Alfredo Di Stéfano"
         ],
         "answer": "Alfredo Di Stéfano",
-        "fact": "Di Stéfano wirkte in allen fünf Endspielen mit und war der prägende Spieler jener Real-Mannschaft.",
+        "fact": "Alfredo Di Stéfano traf in den Endspielen 1956, 1957, 1958 und 1959 jeweils mindestens einmal und erzielte 1960 drei Tore beim 7:3 gegen Eintracht Frankfurt.",
         "sources": [
+          {
+            "title": "RSSSF: European Champions' Cup",
+            "url": "https://www.rsssf.org/ec/ec-records.html"
+          },
           {
             "title": "Wikipedia: Alfredo Di Stéfano",
             "url": "https://de.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
@@ -2325,19 +2425,23 @@
       {
         "id": "wx-2026-12-15-leicht-1",
         "level": "leicht",
-        "prompt": "An welchem Datum wird in England traditionell Boxing Day im Fußball gespielt?",
+        "prompt": "Wie heißt die höchste englische Spielklasse seit 1992?",
         "options": [
-          "Am 1. Januar",
-          "Am 24. Dezember",
-          "Am 25. Dezember",
-          "Am 26. Dezember"
+          "Football League First Division",
+          "Championship",
+          "Premier League",
+          "EFL Trophy"
         ],
-        "answer": "Am 26. Dezember",
-        "fact": "Boxing Day fällt auf den 26. Dezember; die englischen Ligen setzen an diesem Tag regelmäßig viele Spiele an.",
+        "answer": "Premier League",
+        "fact": "Die Premier League startete 1992/93 als neue höchste Spielklasse und löste die First Division als oberste Liga ab.",
         "sources": [
           {
-            "title": "Premier League: Festive Fixtures",
-            "url": "https://www.premierleague.com/en/news/4510124/what-makes-the-premier-leagues-festive-fixtures-so-special"
+            "title": "Premier League: History",
+            "url": "https://www.premierleague.com/history"
+          },
+          {
+            "title": "Wikipedia: Premier League",
+            "url": "https://de.wikipedia.org/wiki/Premier_League"
           }
         ]
       },
@@ -2401,19 +2505,23 @@
       {
         "id": "wx-2026-12-15-leicht-5",
         "level": "leicht",
-        "prompt": "Welcher der folgenden Tage ist in England der Boxing Day?",
+        "prompt": "Welches Land gilt als Mutterland des modernen Fußballs?",
         "options": [
-          "Der 26. Dezember",
-          "Der 24. Dezember",
-          "Der 6. Januar",
-          "Der 31. Dezember"
+          "Brasilien",
+          "Deutschland",
+          "Italien",
+          "England"
         ],
-        "answer": "Der 26. Dezember",
-        "fact": "Boxing Day ist der 26. Dezember und in England sowie in weiteren Commonwealth-Ländern ein gesetzlicher Feiertag.",
+        "answer": "England",
+        "fact": "In England wurde 1863 die Football Association gegründet und einheitliche Regeln festgeschrieben; daher gilt das Land als Mutterland des modernen Fußballs.",
         "sources": [
           {
-            "title": "Premier League: Festive Fixtures",
-            "url": "https://www.premierleague.com/en/news/4510124/what-makes-the-premier-leagues-festive-fixtures-so-special"
+            "title": "The FA: History",
+            "url": "https://www.thefa.com/about-football-association/history"
+          },
+          {
+            "title": "Wikipedia: Geschichte des Fußballs",
+            "url": "https://de.wikipedia.org/wiki/Geschichte_des_Fu%C3%9Fballs"
           }
         ]
       },
@@ -2422,13 +2530,13 @@
         "level": "mittel",
         "prompt": "In welchem Jahr fand das letzte Spiel der englischen Football League an einem 25. Dezember statt?",
         "options": [
-          "1983",
+          "im Jahr 1983",
           "1976",
           "1957",
           "1965"
         ],
         "answer": "1965",
-        "fact": "Am 25. Dezember 1965 besiegte Blackpool Blackburn Rovers mit 4:2; danach wurde der 25. Dezember nicht mehr für Ligaspiel angesetzt.",
+        "fact": "Am 25. Dezember 1965 fand das letzte planmäßige Spiel der englischen Football League an einem Weihnachtstag statt; danach wurde der 25. Dezember nicht mehr für Ligaspiele angesetzt.",
         "sources": [
           {
             "title": "BBC Sport: The final Christmas Day Football League fixture",
@@ -2439,38 +2547,46 @@
       {
         "id": "wx-2026-12-15-mittel-2",
         "level": "mittel",
-        "prompt": "Welche beiden Klubs bestritten 1965 das letzte Football-League-Spiel an einem Weihnachtstag?",
+        "prompt": "Wie heißt das traditionelle Stadtderby zwischen Liverpool und Everton?",
         "options": [
-          "Liverpool und Everton",
-          "Blackpool und Blackburn Rovers",
-          "Manchester United und Manchester City",
-          "Arsenal und Tottenham"
+          "North-West Derby",
+          "Merseyside Derby",
+          "Old Firm",
+          "Manchester Derby"
         ],
-        "answer": "Blackpool und Blackburn Rovers",
-        "fact": "Blackpool gewann zu Hause gegen Blackburn Rovers mit 4:2. Es war bereits das dritte Weihnachtsduell beider Klubs.",
+        "answer": "Merseyside Derby",
+        "fact": "Das Duell zwischen Liverpool und Everton wird Merseyside Derby genannt. Beide Klubs stammen aus Liverpool und teilten sich lange die Stadt.",
         "sources": [
           {
-            "title": "National Football Museum: Last Christmas",
-            "url": "https://nationalfootballmuseum.com/stories/12-games-1965/"
+            "title": "Wikipedia: Merseyside Derby",
+            "url": "https://de.wikipedia.org/wiki/Merseyside_Derby"
+          },
+          {
+            "title": "Premier League: Merseyside Derby",
+            "url": "https://www.premierleague.com/"
           }
         ]
       },
       {
         "id": "wx-2026-12-15-mittel-3",
         "level": "mittel",
-        "prompt": "In welchem Stadion fand 1965 das letzte englische Ligaspiel an einem 25. Dezember statt?",
+        "prompt": "In welchem Jahr wurden englische Klubs nach der Heysel-Katastrophe von der UEFA für Europapokal-Wettbewerbe gesperrt?",
         "options": [
-          "Ewood Park",
-          "Old Trafford",
-          "Anfield",
-          "Bloomfield Road"
+          "im Jahr 1982",
+          "1985",
+          "1989",
+          "1991"
         ],
-        "answer": "Bloomfield Road",
-        "fact": "Die Partie wurde in Blackpools Heimstadion Bloomfield Road ausgetragen.",
+        "answer": "1985",
+        "fact": "Nach der Katastrophe im Heysel-Stadion 1985 sperrte die UEFA alle englischen Klubs für Europapokal-Wettbewerbe. Die Sperre endete 1990, für Liverpool ein Jahr später.",
         "sources": [
           {
-            "title": "BBC Sport: The final Christmas Day Football League fixture",
-            "url": "https://www.bbc.co.uk/sport/football/articles/cj69djzyjx6o"
+            "title": "Wikipedia: Heysel-Katastrophe",
+            "url": "https://de.wikipedia.org/wiki/Heysel-Katastrophe"
+          },
+          {
+            "title": "UEFA history notes on the English ban",
+            "url": "https://www.uefa.com/"
           }
         ]
       },
@@ -2479,7 +2595,7 @@
         "level": "mittel",
         "prompt": "In welchem Kriegsjahr kam es an der Westfront zu inoffiziellen Fußballspielen während des sogenannten Weihnachtsfriedens?",
         "options": [
-          "1939",
+          "im Jahr 1939",
           "1944",
           "1918",
           "1914"
@@ -2504,7 +2620,7 @@
           "Weil die FIFA das vorschrieb"
         ],
         "answer": "Damit beide Mannschaften ähnlich weite Wege zurücklegten",
-        "fact": "Viele Paarungen spielten am 25. Dezember und am 26. Dezember die Rückrunde, damit die Anreise gerecht verteilt war.",
+        "fact": "Viele Paarungen spielten am 25. Dezember und am 26. Dezember das Rückspiel, damit die Anreise gerecht verteilt war.",
         "sources": [
           {
             "title": "BBC Sport: The final Christmas Day Football League fixture",
@@ -2519,11 +2635,11 @@
         "options": [
           "2:2",
           "4:2 für Blackpool",
-          "3:1 für Blackburn",
+          "3:1 für die Blackburn Rovers",
           "1:0 für Blackburn"
         ],
         "answer": "4:2 für Blackpool",
-        "fact": "Blackpool gewann 4:2; zu den Torschützen gehörte der spätere Weltmeister Alan Ball. Mike England erzielte den letzten Treffer für Blackburn.",
+        "fact": "Blackpool gewann am 25. Dezember 1965 mit 4:2 gegen Blackburn Rovers; es war das letzte planmäßige Football-League-Spiel an einem Weihnachtstag.",
         "sources": [
           {
             "title": "National Football Museum: Last Christmas",
@@ -2536,7 +2652,7 @@
         "level": "schwer",
         "prompt": "In welchem Jahr gab es zum letzten Mal ein volles Programm der Football League am 25. Dezember?",
         "options": [
-          "1959",
+          "im Jahr 1959",
           "1965",
           "1957",
           "1976"
@@ -2553,10 +2669,10 @@
       {
         "id": "wx-2026-12-15-schwer-3",
         "level": "schwer",
-        "prompt": "In welchem Jahr fanden in Schottland die letzten Ligaspiel an einem 25. Dezember statt?",
+        "prompt": "In welchem Jahr fanden in Schottland die letzten Ligaspiele an einem 25. Dezember statt?",
         "options": [
           "1976",
-          "1965",
+          "im Jahr 1965",
           "1983",
           "1957"
         ],
@@ -2572,19 +2688,23 @@
       {
         "id": "wx-2026-12-15-schwer-4",
         "level": "schwer",
-        "prompt": "Welcher spätere Weltmeister von 1966 stand 1965 im Blackpool-Aufgebot beim letzten englischen Weihnachtsspiel der Football League?",
+        "prompt": "In welchem Jahr endete die UEFA-Sperre für englische Klubs nach Heysel – mit Ausnahme von Liverpool, das ein Jahr länger gesperrt blieb?",
         "options": [
-          "Alan Ball",
-          "Gordon Banks",
-          "Bobby Charlton",
-          "Geoff Hurst"
+          "im Jahr 1988",
+          "1990",
+          "1992",
+          "1995"
         ],
-        "answer": "Alan Ball",
-        "fact": "Alan Ball war damals 20 Jahre alt und erzielte eines der Tore beim 4:2 gegen Blackburn; ein Jahr später wurde er mit England Weltmeister.",
+        "answer": "1990",
+        "fact": "Englische Klubs durften ab der Saison 1990/91 wieder am Europapokal teilnehmen. Liverpool blieb bis 1991/92 gesperrt.",
         "sources": [
           {
-            "title": "National Football Museum: Last Christmas",
-            "url": "https://nationalfootballmuseum.com/stories/12-games-1965/"
+            "title": "Wikipedia: Heysel-Katastrophe",
+            "url": "https://de.wikipedia.org/wiki/Heysel-Katastrophe"
+          },
+          {
+            "title": "BBC: Heysel and the English ban",
+            "url": "https://www.bbc.com/sport/football"
           }
         ]
       },
@@ -2634,19 +2754,23 @@
       {
         "id": "wx-2026-12-16-leicht-2",
         "level": "leicht",
-        "prompt": "Welches Land gewann 1916 die erste Südamerikameisterschaft, den Vorläufer der Copa América?",
+        "prompt": "Auf welchem Kontinent wird die Copa América ausgetragen?",
         "options": [
-          "Argentinien",
-          "Uruguay",
-          "Brasilien",
-          "Chile"
+          "Europa",
+          "Afrika",
+          "Südamerika",
+          "Asien"
         ],
-        "answer": "Uruguay",
-        "fact": "Das Turnier 1916 in Argentinien gewann Uruguay.",
+        "answer": "Südamerika",
+        "fact": "Die Copa América ist der Kontinentalwettbewerb der südamerikanischen Nationalmannschaften (CONMEBOL) und der älteste noch ausgetragene Kontinentalwettbewerb im Fußball.",
         "sources": [
           {
-            "title": "Wikipedia: Campeonato Sudamericano 1916",
-            "url": "https://de.wikipedia.org/wiki/Campeonato_Sudamericano_1916"
+            "title": "CONMEBOL: Copa América",
+            "url": "https://www.conmebol.com/"
+          },
+          {
+            "title": "Wikipedia: Copa América",
+            "url": "https://de.wikipedia.org/wiki/Copa_Am%C3%A9rica"
           }
         ]
       },
@@ -2672,19 +2796,23 @@
       {
         "id": "wx-2026-12-16-leicht-4",
         "level": "leicht",
-        "prompt": "Welches Land gewann 2006, 2008 und 2010 dreimal in Folge den Afrika-Cup?",
+        "prompt": "Welches nordafrikanische Land trägt den Spitznamen „die Pharaonen“ und gehört zu den erfolgreichsten Teams des Afrika-Cups?",
         "options": [
-          "Kamerun",
-          "Nigeria",
-          "Ghana",
+          "Marokko",
+          "Tunesien",
+          "Algerien",
           "Ägypten"
         ],
         "answer": "Ägypten",
-        "fact": "Ägypten holte unter Trainer Hassan Shehata drei Titel in Serie.",
+        "fact": "Die ägyptische Nationalmannschaft wird die Pharaonen genannt und ist Rekordsieger des Afrika-Cups, unter anderem mit drei Titeln in Folge 2006, 2008 und 2010.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Afrikameisterschaft",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Afrikameisterschaft"
+            "title": "CAF: Africa Cup of Nations",
+            "url": "https://www.cafonline.com/"
+          },
+          {
+            "title": "Wikipedia: Fußballnationalmannschaft von Ägypten",
+            "url": "https://de.wikipedia.org/wiki/%C3%84gyptische_Fu%C3%9Fballnationalmannschaft"
           }
         ]
       },
@@ -2710,19 +2838,23 @@
       {
         "id": "wx-2026-12-16-mittel-1",
         "level": "mittel",
-        "prompt": "Wer erzielte das einzige Tor im Copa-América-Finale 2021 zwischen Argentinien und Brasilien?",
+        "prompt": "Welches Land gewann 2019 die Copa América im Finale gegen Peru?",
         "options": [
-          "Lautaro Martínez",
-          "Lionel Messi",
-          "Ángel Di María",
-          "Neymar"
+          "Argentinien",
+          "Brasilien",
+          "Chile",
+          "Uruguay"
         ],
-        "answer": "Ángel Di María",
-        "fact": "Di María traf in der ersten Halbzeit in der Estádio do Maracanã zum 1:0.",
+        "answer": "Brasilien",
+        "fact": "Brasilien gewann 2019 im eigenen Land das Finale der Copa América gegen Peru mit 3:1.",
         "sources": [
           {
-            "title": "Wikipedia: Copa América 2021",
-            "url": "https://de.wikipedia.org/wiki/Copa_Am%C3%A9rica_2021"
+            "title": "CONMEBOL: Copa América 2019",
+            "url": "https://www.conmebol.com/"
+          },
+          {
+            "title": "Wikipedia: Copa América 2019",
+            "url": "https://de.wikipedia.org/wiki/Copa_Am%C3%A9rica_2019"
           }
         ]
       },
@@ -2862,19 +2994,23 @@
       {
         "id": "wx-2026-12-16-schwer-4",
         "level": "schwer",
-        "prompt": "In welchem Stadion in den USA fand das Finale der Copa América Centenario 2016 statt?",
+        "prompt": "Welches Land gewann 2011 im eigenen Land den Asien-Pokal?",
         "options": [
-          "Hard Rock Stadium",
-          "MetLife Stadium",
-          "Rose Bowl",
-          "Soldier Field"
+          "Südkorea",
+          "Australien",
+          "Japan",
+          "Katar"
         ],
-        "answer": "MetLife Stadium",
-        "fact": "Chile und Argentinien standen sich am 26. Juni 2016 im MetLife Stadium in East Rutherford gegenüber.",
+        "answer": "Japan",
+        "fact": "Japan gewann 2011 den Asien-Pokal im eigenen Land, im Finale gegen Australien. Torschütze des entscheidenden Treffers in der Verlängerung war Tadanari Lee.",
         "sources": [
           {
-            "title": "Wikipedia: Copa América Centenario",
-            "url": "https://de.wikipedia.org/wiki/Copa_Am%C3%A9rica_Centenario"
+            "title": "AFC: Asian Cup 2011",
+            "url": "https://www.the-afc.com/"
+          },
+          {
+            "title": "Wikipedia: Fußball-Asienmeisterschaft 2011",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Asienmeisterschaft_2011"
           }
         ]
       },
@@ -2907,7 +3043,7 @@
         "level": "leicht",
         "prompt": "In welchem Jahr startete die Premier League als Ablösung der alten First Division?",
         "options": [
-          "1988",
+          "im Jahr 1988",
           "1996",
           "1992",
           "2000"
@@ -2945,7 +3081,7 @@
         "level": "leicht",
         "prompt": "In welchem Jahr wurde die Premier League von 22 auf 20 Mannschaften verkleinert?",
         "options": [
-          "1992",
+          "im Jahr 1992",
           "2004",
           "1995",
           "1998"
@@ -2983,7 +3119,7 @@
         "level": "leicht",
         "prompt": "Welcher englische Klub gewann 1979 und 1980 hintereinander den Europapokal der Landesmeister?",
         "options": [
-          "Manchester United",
+          "Manchester United FC",
           "Nottingham Forest",
           "Aston Villa",
           "Liverpool FC"
@@ -3021,7 +3157,7 @@
         "level": "mittel",
         "prompt": "Welcher Klub wurde 1994/95 Meister der Premier League und unterbrach die frühe Serie von Manchester United?",
         "options": [
-          "Liverpool FC",
+          "der FC Liverpool",
           "Newcastle United",
           "Leeds United",
           "Blackburn Rovers"
@@ -3041,7 +3177,7 @@
         "prompt": "Welcher Trainer führte Nottingham Forest 1979 und 1980 zum Landesmeisterpokal?",
         "options": [
           "Brian Clough",
-          "Peter Taylor",
+          "Jimmy Armfield",
           "Dave Bassett",
           "Brian Little"
         ],
@@ -3114,19 +3250,23 @@
       {
         "id": "wx-2026-12-17-schwer-2",
         "level": "schwer",
-        "prompt": "Gegen welchen Klub gewann Nottingham Forest 1979 das Finale im Europapokal der Landesmeister?",
+        "prompt": "Gegen welchen spanischen Klub gewann Liverpool 1981 in Paris das Landesmeister-Finale?",
         "options": [
           "FC Barcelona",
-          "Juventus Turin",
-          "Hamburger SV",
-          "Malmö FF"
+          "Real Madrid",
+          "Atlético Madrid",
+          "FC Valencia"
         ],
-        "answer": "Malmö FF",
-        "fact": "Forest bezwang den schwedischen Meister Malmö FF 1979 in München mit 1:0.",
+        "answer": "Real Madrid",
+        "fact": "Liverpool gewann am 27. Mai 1981 im Pariser Parc des Princes mit 1:0 gegen Real Madrid. Alan Kennedy erzielte den Siegtreffer.",
         "sources": [
           {
-            "title": "Wikipedia: Europapokal der Landesmeister 1978/79",
-            "url": "https://de.wikipedia.org/wiki/Europapokal_der_Landesmeister_1978/79"
+            "title": "UEFA: 1981 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/1981/"
+          },
+          {
+            "title": "Wikipedia: Endspiel um den Europapokal der Landesmeister 1981",
+            "url": "https://de.wikipedia.org/wiki/Endspiel_um_den_Europapokal_der_Landesmeister_1981"
           }
         ]
       },
@@ -3152,38 +3292,46 @@
       {
         "id": "wx-2026-12-17-schwer-4",
         "level": "schwer",
-        "prompt": "Welcher italienische Trainer führte Chelsea 2016/17 zur Meisterschaft der Premier League?",
+        "prompt": "Wie viele Punkte holte Chelsea in der Premier-League-Saison 2004/05, als der Klub erstmals Meister dieser Liga wurde?",
         "options": [
-          "Maurizio Sarri",
-          "Carlo Ancelotti",
-          "Antonio Conte",
-          "Claudio Ranieri"
+          "89 Punkte",
+          "92 Punkte",
+          "95 Punkte",
+          "98 Punkte"
         ],
-        "answer": "Antonio Conte",
-        "fact": "Antonio Conte gewann in seiner ersten Saison als Chelsea-Trainer 2016/17 die Premier League.",
+        "answer": "95 Punkte",
+        "fact": "Chelsea gewann 2004/05 unter José Mourinho erstmals die Premier League und stellte mit 95 Punkten sowie nur 15 Gegentoren Liga-Rekorde auf. Die Bilanz lautete 29 Siege, 8 Unentschieden und eine Niederlage.",
         "sources": [
           {
-            "title": "Wikipedia: Premier League 2016/17",
-            "url": "https://de.wikipedia.org/wiki/Premier_League_2016/17"
+            "title": "Premier League: 2004/05 table",
+            "url": "https://www.premierleague.com/tables"
+          },
+          {
+            "title": "Wikipedia: Premier League 2004/05",
+            "url": "https://de.wikipedia.org/wiki/Premier_League_2004/05"
           }
         ]
       },
       {
         "id": "wx-2026-12-17-schwer-5",
         "level": "schwer",
-        "prompt": "Welcher Schotte führte Manchester United 1992/93 zur ersten Meisterschaft der Premier League?",
+        "prompt": "Wer erzielte 1999 im Champions-League-Finale von Barcelona die beiden späten Tore für Manchester United?",
         "options": [
-          "George Graham",
-          "Kenny Dalglish",
-          "Matt Busby",
-          "Alex Ferguson"
+          "Yorke und Cole",
+          "Giggs und Beckham",
+          "Sheringham und Solskjær",
+          "Scholes und Keane"
         ],
-        "answer": "Alex Ferguson",
-        "fact": "Sir Alex Ferguson gewann 1992/93 den ersten von mehreren Premier-League-Titeln mit United.",
+        "answer": "Sheringham und Solskjær",
+        "fact": "Im Finale 1999 gegen den FC Bayern München glich Teddy Sheringham in der Nachspielzeit aus, Ole Gunnar Solskjær erzielte kurz darauf den 2:1-Siegtreffer. United gewann damit das Triple.",
         "sources": [
           {
-            "title": "Wikipedia: Alex Ferguson",
-            "url": "https://de.wikipedia.org/wiki/Alex_Ferguson"
+            "title": "UEFA: 1999 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/1999/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 1999",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_1999"
           }
         ]
       }
@@ -3195,19 +3343,23 @@
       {
         "id": "wx-2026-12-18-leicht-1",
         "level": "leicht",
-        "prompt": "Welcher Klub gewann 1929 die erste Saison der spanischen Primera División?",
+        "prompt": "In welchem Land spielen Real Madrid und der FC Barcelona in der Liga?",
         "options": [
-          "Athletic Bilbao",
-          "Real Madrid",
-          "FC Barcelona",
-          "Espanyol Barcelona"
+          "Italien",
+          "Portugal",
+          "Frankreich",
+          "Spanien"
         ],
-        "answer": "FC Barcelona",
-        "fact": "Die erste Liga-Saison 1929 gewann der FC Barcelona.",
+        "answer": "Spanien",
+        "fact": "Real Madrid und der FC Barcelona spielen in der spanischen Primera División (La Liga) und tragen das Clásico-Duell aus.",
         "sources": [
           {
-            "title": "Wikipedia: Primera División 1929",
-            "url": "https://de.wikipedia.org/wiki/Primera_Divisi%C3%B3n_1929"
+            "title": "La Liga",
+            "url": "https://www.laliga.com/"
+          },
+          {
+            "title": "Wikipedia: Primera División",
+            "url": "https://de.wikipedia.org/wiki/Primera_Divisi%C3%B3n_(Spanien)"
           }
         ]
       },
@@ -3252,19 +3404,23 @@
       {
         "id": "wx-2026-12-18-leicht-4",
         "level": "leicht",
-        "prompt": "Welcher sardische Klub gewann 1970 seinen bisher einzigen italienischen Meistertitel?",
+        "prompt": "Wie heißt die höchste Spielklasse im italienischen Fußball?",
         "options": [
-          "SSC Neapel",
-          "US Palermo",
-          "US Lecce",
-          "Cagliari Calcio"
+          "die Serie A",
+          "Serie B",
+          "Eredivisie",
+          "Ligue 1"
         ],
-        "answer": "Cagliari Calcio",
-        "fact": "Cagliari wurde 1969/70 unter anderem dank Luigi Riva italienischer Meister.",
+        "answer": "die Serie A",
+        "fact": "Die Serie A ist seit 1929 die höchste italienische Profiliga. Meister und Absteiger werden dort ermittelt.",
         "sources": [
           {
-            "title": "Wikipedia: Cagliari Calcio",
-            "url": "https://de.wikipedia.org/wiki/Cagliari_Calcio"
+            "title": "Lega Serie A",
+            "url": "https://www.legaseriea.it/"
+          },
+          {
+            "title": "Wikipedia: Serie A",
+            "url": "https://de.wikipedia.org/wiki/Serie_A"
           }
         ]
       },
@@ -3311,12 +3467,12 @@
         "level": "mittel",
         "prompt": "Welcher Mailänder Klub, damals als Ambrosiana bekannt, gewann 1929/30 die erste Saison der Serie A?",
         "options": [
-          "Inter Mailand",
+          "FC Inter Mailand",
           "Juventus Turin",
           "Torino FC",
           "AC Mailand"
         ],
-        "answer": "Inter Mailand",
+        "answer": "FC Inter Mailand",
         "fact": "Die Serie A startete 1929/30; erster Meister wurde Ambrosiana, der heutige Klub Inter Mailand.",
         "sources": [
           {
@@ -3385,7 +3541,7 @@
       {
         "id": "wx-2026-12-18-schwer-1",
         "level": "schwer",
-        "prompt": "Welcher Stürmer von Cagliari, genannt „Rombo di Tuono“, wurde 1970 mit Italien Weltmeister?",
+        "prompt": "Welcher Stürmer von Cagliari, genannt „Rombo di Tuono“, wurde 1968 mit Italien Europameister?",
         "options": [
           "Pierino Prati",
           "Angelo Domenghini",
@@ -3393,8 +3549,12 @@
           "Gigi Meroni"
         ],
         "answer": "Luigi Riva",
-        "fact": "Luigi „Gigi“ Riva war der Torjäger von Cagliari und traf auch bei der WM 1970.",
+        "fact": "Luigi „Gigi“ Riva wurde 1968 mit Italien Europameister. Bei der WM 1970 erzielte er drei Tore, Italien verlor das Finale jedoch gegen Brasilien.",
         "sources": [
+          {
+            "title": "UEFA: EURO 1968",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/1968/"
+          },
           {
             "title": "Wikipedia: Luigi Riva",
             "url": "https://de.wikipedia.org/wiki/Luigi_Riva"
@@ -3423,19 +3583,23 @@
       {
         "id": "wx-2026-12-18-schwer-3",
         "level": "schwer",
-        "prompt": "Welcher Trainer führte Deportivo La Coruña 1999/2000 zur spanischen Meisterschaft?",
+        "prompt": "Welcher niederländische Stürmer wurde 1999/2000 mit Deportivo La Coruña spanischer Meister?",
         "options": [
-          "John Toshack",
-          "Javier Irureta",
-          "Miguel Muñoz",
-          "Víctor Fernández"
+          "Ruud van Nistelrooy",
+          "Patrick Kluivert",
+          "Roy Makaay",
+          "Jimmy Floyd Hasselbaink"
         ],
-        "answer": "Javier Irureta",
-        "fact": "Der Baske Javier Irureta war Trainer der Meister-Mannschaft von Deportivo.",
+        "answer": "Roy Makaay",
+        "fact": "Roy Makaay stürmte 1999/2000 für das «Super Depor» von Deportivo La Coruña und gewann mit dem Klub die spanische Meisterschaft. Später war er unter anderem für den FC Bayern München erfolgreich.",
         "sources": [
           {
-            "title": "Wikipedia: Javier Irureta",
-            "url": "https://de.wikipedia.org/wiki/Javier_Irureta"
+            "title": "Wikipedia: Deportivo La Coruña",
+            "url": "https://de.wikipedia.org/wiki/Deportivo_La_Coru%C3%B1a"
+          },
+          {
+            "title": "Wikipedia: Roy Makaay",
+            "url": "https://de.wikipedia.org/wiki/Roy_Makaay"
           }
         ]
       },
@@ -3461,19 +3625,23 @@
       {
         "id": "wx-2026-12-18-schwer-5",
         "level": "schwer",
-        "prompt": "Welcher spanische Trainer, später auch in Liverpool erfolgreich, gewann 2004 mit Valencia den UEFA-Pokal?",
+        "prompt": "Welcher italienische Klub gewann 2003 die Champions League im Elfmeterschießen gegen Juventus Turin?",
         "options": [
-          "Rafael Benítez",
-          "Luis Aragonés",
-          "Unai Emery",
-          "Vicente del Bosque"
+          "Inter Mailand",
+          "AC Mailand (Milan)",
+          "AS Rom",
+          "Lazio Rom"
         ],
-        "answer": "Rafael Benítez",
-        "fact": "Rafael Benítez führte Valencia 2004 zum UEFA-Pokal; zuvor war der Klub 2002 unter ihm schon Meister geworden.",
+        "answer": "AC Mailand (Milan)",
+        "fact": "Das Finale 2003 in Manchester (Old Trafford) war ein rein italienisches Duell. Nach 0:0 gewann der AC Mailand im Elfmeterschießen; unter anderem verwandelte Andrij Schewtschenko den entscheidenden Elfmeter.",
         "sources": [
           {
-            "title": "Wikipedia: Rafael Benítez",
-            "url": "https://de.wikipedia.org/wiki/Rafael_Ben%C3%ADtez"
+            "title": "UEFA: 2003 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2003/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 2003",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2003"
           }
         ]
       }
@@ -3487,13 +3655,13 @@
         "level": "leicht",
         "prompt": "In welchem Jahr wurde der Weltverband FIFA gegründet?",
         "options": [
-          "1912",
+          "im Jahr 1912",
           "1930",
           "1888",
           "1904"
         ],
         "answer": "1904",
-        "fact": "Die FIFA wurde am 21. Mai 1904 in Paris gegründet.",
+        "fact": "Die FIFA wurde am 21. Mai 1904 gegründet.",
         "sources": [
           {
             "title": "Wikipedia: FIFA",
@@ -3504,16 +3672,20 @@
       {
         "id": "wx-2026-12-19-leicht-2",
         "level": "leicht",
-        "prompt": "In welcher Stadt wurde die FIFA 1904 gegründet?",
+        "prompt": "In welcher Schweizer Stadt hat die FIFA ihren Sitz?",
         "options": [
-          "Amsterdam",
-          "London",
+          "Genf",
+          "Bern",
           "Zürich",
-          "Paris"
+          "Basel"
         ],
-        "answer": "Paris",
-        "fact": "Die Gründung fand 1904 in Paris statt; der Sitz liegt heute in Zürich.",
+        "answer": "Zürich",
+        "fact": "Der Weltverband FIFA hat seinen Hauptsitz in Zürich. Gegründet wurde die FIFA 1904; der Sitz in der Schweiz wurde später eingerichtet.",
         "sources": [
+          {
+            "title": "FIFA: About / Headquarters",
+            "url": "https://www.fifa.com/about-fifa"
+          },
           {
             "title": "Wikipedia: FIFA",
             "url": "https://de.wikipedia.org/wiki/FIFA"
@@ -3526,7 +3698,7 @@
         "prompt": "Bei welcher Weltmeisterschaft wurden erstmals gelbe und rote Karten eingesetzt?",
         "options": [
           "1970",
-          "1982",
+          "im Jahr 1982",
           "1974",
           "1966"
         ],
@@ -3544,7 +3716,7 @@
         "level": "leicht",
         "prompt": "In welchem Jahr wurde die Rückpassregel eingeführt, nach der der Torhüter einen absichtlichen Rückpass mit dem Fuß nicht mehr aufnehmen darf?",
         "options": [
-          "1986",
+          "im Jahr 1986",
           "1992",
           "1998",
           "2002"
@@ -3580,19 +3752,23 @@
       {
         "id": "wx-2026-12-19-mittel-1",
         "level": "mittel",
-        "prompt": "Welcher englische Schiedsrichter gilt als Erfinder der gelben und roten Karten, angeregt durch eine Verkehrsampel?",
+        "prompt": "In welchem Jahr wurde der Videobeweis (VAR) erstmals bei einer Fußball-Weltmeisterschaft eingesetzt?",
         "options": [
-          "Howard Webb",
-          "Jack Taylor",
-          "Pierluigi Collina",
-          "Ken Aston"
+          "im Jahr 2014",
+          "2016",
+          "2018",
+          "2022"
         ],
-        "answer": "Ken Aston",
-        "fact": "Ken Aston entwickelte das Kartensystem, das 1970 erstmals bei einer WM eingesetzt wurde.",
+        "answer": "2018",
+        "fact": "Bei der WM 2018 in Russland wurde der Videobeweis (Video Assistant Referee) erstmals bei einer Weltmeisterschaft eingesetzt.",
         "sources": [
           {
-            "title": "Wikipedia: Ken Aston",
-            "url": "https://de.wikipedia.org/wiki/Ken_Aston"
+            "title": "FIFA: VAR at the 2018 World Cup",
+            "url": "https://www.fifa.com/"
+          },
+          {
+            "title": "Wikipedia: Video Assistant Referee",
+            "url": "https://de.wikipedia.org/wiki/Video_Assistant_Referee"
           }
         ]
       },
@@ -3601,7 +3777,7 @@
         "level": "mittel",
         "prompt": "Bei welcher WM wurden erstmals drei Punkte für einen Sieg vergeben?",
         "options": [
-          "2002",
+          "im Jahr 2002",
           "1990",
           "1998",
           "1994"
@@ -3620,7 +3796,7 @@
         "level": "mittel",
         "prompt": "Bei welcher Weltmeisterschaft waren erstmals Auswechslungen erlaubt?",
         "options": [
-          "1982",
+          "im Jahr 1982",
           "1966",
           "1974",
           "1970"
@@ -3640,7 +3816,7 @@
         "prompt": "Bei welcher WM wurde das Teilnehmerfeld erstmals auf 24 Mannschaften aufgestockt?",
         "options": [
           "1982",
-          "1986",
+          "im Jahr 1986",
           "1978",
           "1990"
         ],
@@ -3656,19 +3832,23 @@
       {
         "id": "wx-2026-12-19-mittel-5",
         "level": "mittel",
-        "prompt": "In welchem Jahr fand die erste Weltmeisterschaft nach dem Zweiten Weltkrieg statt?",
+        "prompt": "Welches Land, als klarer Favorit, verlor 1954 das WM-Finale gegen die Bundesrepublik Deutschland?",
         "options": [
-          "1954",
-          "1950",
-          "1946",
-          "1938"
+          "Brasilien",
+          "Ungarn",
+          "Uruguay",
+          "Österreich"
         ],
-        "answer": "1950",
-        "fact": "Nach der WM 1938 in Frankreich war 1950 in Brasilien die nächste Endrunde.",
+        "answer": "Ungarn",
+        "fact": "Die ungarische «Goldene Elf» galt 1954 als klarer Favorit, unterlag im Finale von Bern jedoch mit 2:3. Das Spiel ging als Wunder von Bern in die Geschichte ein.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 1950",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1950"
+            "title": "FIFA: 1954 World Cup",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1954switzerland"
+          },
+          {
+            "title": "Wikipedia: Wunder von Bern",
+            "url": "https://de.wikipedia.org/wiki/Wunder_von_Bern"
           }
         ]
       },
@@ -3715,14 +3895,18 @@
         "level": "schwer",
         "prompt": "Welche vier britischen Verbände sind neben der FIFA ständige Mitglieder des IFAB?",
         "options": [
-          "die vier UK-Verbände ohne FIFA",
-          "nur England und Schottland",
+          "nur England, Schottland und Wales",
+          "England, Schottland, Wales und Frankreich",
           "England, Schottland, Wales und Nordirland",
-          "England, Irland, Wales und die FIFA"
+          "fünf Gründungsverbände der FIFA"
         ],
         "answer": "England, Schottland, Wales und Nordirland",
         "fact": "Die vier britischen Gründungsverbände haben je eine Stimme, die FIFA vier Stimmen.",
         "sources": [
+          {
+            "title": "The IFAB: About",
+            "url": "https://www.theifab.com/about-ifab/"
+          },
           {
             "title": "Wikipedia: International Football Association Board",
             "url": "https://de.wikipedia.org/wiki/International_Football_Association_Board"
@@ -3734,7 +3918,7 @@
         "level": "schwer",
         "prompt": "Bei welchen beiden Weltmeisterschaften galt die Golden-Goal-Regel?",
         "options": [
-          "1990 und 1994",
+          "die Jahre 1990 und 1994",
           "1998 und 2002",
           "2002 und 2006",
           "1994 und 1998"
@@ -3751,19 +3935,23 @@
       {
         "id": "wx-2026-12-19-schwer-5",
         "level": "schwer",
-        "prompt": "In welchem Land wurde 1950 die erste WM nach dem Krieg ausgetragen?",
+        "prompt": "In welchem Stadion in Bern fand das WM-Finale 1954 statt?",
         "options": [
-          "Brasilien",
-          "Italien",
-          "Uruguay",
-          "Schweiz"
+          "Stade de Suisse",
+          "Wankdorfstadion",
+          "Stadion Neufeld",
+          "Hardturm"
         ],
-        "answer": "Brasilien",
-        "fact": "Die WM 1950 fand in Brasilien statt; das entscheidende Spiel wurde im Maracanã ausgetragen.",
+        "answer": "Wankdorfstadion",
+        "fact": "Das Finale 1954 wurde im Wankdorfstadion in Bern ausgetragen. An derselben Stelle steht heute das Stadion Wankdorf (früher Stade de Suisse).",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 1950",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1950"
+            "title": "Wikipedia: Wunder von Bern",
+            "url": "https://de.wikipedia.org/wiki/Wunder_von_Bern"
+          },
+          {
+            "title": "Wikipedia: Stadion Wankdorf",
+            "url": "https://de.wikipedia.org/wiki/Stadion_Wankdorf"
           }
         ]
       }
@@ -4160,16 +4348,20 @@
       {
         "id": "wx-2026-12-21-mittel-1",
         "level": "mittel",
-        "prompt": "Für welche ausgeschlossene Mannschaft rückte Dänemark 1992 bei der EM nach?",
+        "prompt": "Wer war 1992 Trainer der dänischen Europameister?",
         "options": [
-          "Jugoslawien",
-          "Sowjetunion",
-          "Albanien",
-          "Tschechoslowakei"
+          "Sepp Piontek",
+          "Richard Møller Nielsen",
+          "Morten Olsen",
+          "Bo Johansson"
         ],
-        "answer": "Jugoslawien",
-        "fact": "Jugoslawien wurde wegen der Jugoslawienkriege ausgeschlossen; Dänemark war als Zweiter der Qualifikationsgruppe nachgerückt.",
+        "answer": "Richard Møller Nielsen",
+        "fact": "Richard Møller Nielsen führte Dänemark 1992 in Schweden zum EM-Titel, nachdem die Mannschaft wegen der UN-Sanktionen gegen Jugoslawien nachnominiert worden war.",
         "sources": [
+          {
+            "title": "UEFA: EURO 1992",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/1992/"
+          },
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 1992",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1992"
@@ -4198,16 +4390,20 @@
       {
         "id": "wx-2026-12-21-mittel-3",
         "level": "mittel",
-        "prompt": "In welcher Stadt fand das EM-Finale 2004 zwischen Portugal und Griechenland statt?",
+        "prompt": "Welches Land unterlag 2004 im EM-Halbfinale überraschend gegen Griechenland?",
         "options": [
-          "Porto",
-          "Athen",
-          "Braga",
-          "Lissabon"
+          "Frankreich",
+          "Portugal",
+          "Tschechien",
+          "Niederlande"
         ],
-        "answer": "Lissabon",
-        "fact": "Das Finale wurde im Estádio da Luz in Lissabon ausgetragen.",
+        "answer": "Tschechien",
+        "fact": "Griechenland besiegte Tschechien im Halbfinale 2004 durch ein Silver Goal von Traianos Dellas in der Verlängerung und zog ins Finale gegen Gastgeber Portugal ein.",
         "sources": [
+          {
+            "title": "UEFA: EURO 2004",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/2004/"
+          },
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 2004",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_2004"
@@ -4217,16 +4413,20 @@
       {
         "id": "wx-2026-12-21-mittel-4",
         "level": "mittel",
-        "prompt": "Gegen welches Land schied Kamerun 1990 im WM-Viertelfinale aus?",
+        "prompt": "Welcher Kameruner erzielte 1990 zwei Tore gegen Kolumbien und tanzte danach an der Eckfahne?",
         "options": [
-          "England",
-          "Deutschland",
-          "Italien",
-          "Brasilien"
+          "Samuel Eto’o",
+          "Roger Milla",
+          "Thomas Nkono",
+          "Patrick Mboma"
         ],
-        "answer": "England",
-        "fact": "England gewann in Neapel nach Verlängerung mit 3:2.",
+        "answer": "Roger Milla",
+        "fact": "Roger Milla, damals bereits 38 Jahre alt, erzielte 1990 im Achtelfinale gegen Kolumbien zwei Tore und feierte mit seinem bekannten Tanz an der Eckfahne. Kamerun erreichte anschließend als erste afrikanische Mannschaft ein WM-Viertelfinale.",
         "sources": [
+          {
+            "title": "FIFA: Roger Milla at Italia 90",
+            "url": "https://www.fifa.com/"
+          },
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 1990",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
@@ -4355,19 +4555,23 @@
       {
         "id": "wx-2026-12-22-leicht-1",
         "level": "leicht",
-        "prompt": "Welcher Engländer galt 1979 als erster Spieler, der für eine Million Pfund wechselte, und ging zu Nottingham Forest?",
+        "prompt": "Zu welchem italienischen Klub wechselte Cristiano Ronaldo 2018 von Real Madrid?",
         "options": [
-          "Kevin Keegan",
-          "Ian Rush",
-          "Gary Lineker",
-          "Trevor Francis"
+          "Inter Mailand",
+          "AC Mailand",
+          "Juventus Turin",
+          "AS Rom"
         ],
-        "answer": "Trevor Francis",
-        "fact": "Forest zahlte 1979 etwa 1,18 Millionen Pfund an Birmingham City für Trevor Francis.",
+        "answer": "Juventus Turin",
+        "fact": "Cristiano Ronaldo wechselte im Sommer 2018 von Real Madrid zu Juventus Turin. 2021 kehrte er zu Manchester United zurück.",
         "sources": [
           {
-            "title": "Wikipedia: Trevor Francis",
-            "url": "https://de.wikipedia.org/wiki/Trevor_Francis"
+            "title": "Juventus: Ronaldo signing 2018",
+            "url": "https://www.juventus.com/"
+          },
+          {
+            "title": "Wikipedia: Cristiano Ronaldo",
+            "url": "https://de.wikipedia.org/wiki/Cristiano_Ronaldo"
           }
         ]
       },
@@ -4417,10 +4621,10 @@
           "Claude Makélélé",
           "Thierry Henry",
           "Patrick Vieira",
-          "Zinedine Zidane"
+          "Zinédine Zidane"
         ],
-        "answer": "Zinedine Zidane",
-        "fact": "Real Madrid verpflichtete Zidane 2001 für eine damalige Rekordsumme von Juventus.",
+        "answer": "Zinédine Zidane",
+        "fact": "Real Madrid verpflichtete Zinédine Zidane 2001 für eine damalige Rekordsumme von Juventus Turin.",
         "sources": [
           {
             "title": "Wikipedia: Zinédine Zidane",
@@ -4450,57 +4654,69 @@
       {
         "id": "wx-2026-12-22-mittel-1",
         "level": "mittel",
-        "prompt": "Von welchem englischen Klub wechselte Cristiano Ronaldo 2009 zu Real Madrid?",
+        "prompt": "Von welchem italienischen Klub wechselte Andrea Pirlo 2011 ablösefrei zu Juventus Turin?",
         "options": [
-          "Manchester City",
-          "Chelsea FC",
-          "Sporting Lissabon",
-          "Manchester United"
+          "Inter Mailand",
+          "AC Mailand (Milan)",
+          "AS Rom",
+          "Lazio Rom"
         ],
-        "answer": "Manchester United",
-        "fact": "Ronaldo verließ Manchester United 2009 nach sechs Jahren Richtung Madrid.",
+        "answer": "AC Mailand (Milan)",
+        "fact": "Andrea Pirlo verließ 2011 den AC Mailand nach Vertragsende und schloss sich Juventus an. Mit Juve wurde er anschließend mehrfach italienischer Meister.",
         "sources": [
           {
-            "title": "Wikipedia: Cristiano Ronaldo",
-            "url": "https://de.wikipedia.org/wiki/Cristiano_Ronaldo"
+            "title": "Wikipedia: Andrea Pirlo",
+            "url": "https://de.wikipedia.org/wiki/Andrea_Pirlo"
+          },
+          {
+            "title": "UEFA: Pirlo to Juventus",
+            "url": "https://www.uefa.com/"
           }
         ]
       },
       {
         "id": "wx-2026-12-22-mittel-2",
         "level": "mittel",
-        "prompt": "Von welchem niederländischen Klub wechselte Johan Cruyff 1973 zu Barcelona?",
+        "prompt": "Von welchem deutschen Klub wechselte Robert Lewandowski 2014 ablösefrei zum FC Bayern München?",
         "options": [
-          "Feyenoord Rotterdam",
-          "Ajax Amsterdam",
-          "PSV Eindhoven",
-          "FC Twente"
+          "Hamburger SV",
+          "VfL Wolfsburg",
+          "Borussia Dortmund",
+          "Bayer 04 Leverkusen"
         ],
-        "answer": "Ajax Amsterdam",
-        "fact": "Cruyff ging 1973 von Ajax zum FC Barcelona.",
+        "answer": "Borussia Dortmund",
+        "fact": "Lewandowski verließ Borussia Dortmund nach Vertragsende im Sommer 2014 und schloss sich dem FC Bayern München an, für den er anschließend Rekordtorschütze wurde.",
         "sources": [
           {
-            "title": "Wikipedia: Johan Cruyff",
-            "url": "https://de.wikipedia.org/wiki/Johan_Cruyff"
+            "title": "FC Bayern: Lewandowski 2014",
+            "url": "https://fcbayern.com/"
+          },
+          {
+            "title": "Wikipedia: Robert Lewandowski",
+            "url": "https://de.wikipedia.org/wiki/Robert_Lewandowski"
           }
         ]
       },
       {
         "id": "wx-2026-12-22-mittel-3",
         "level": "mittel",
-        "prompt": "Von welchem englischen Klub verpflichtete Nottingham Forest 1979 Trevor Francis?",
+        "prompt": "Von welchem deutschen Klub wechselte Son Heung-min 2015 zu Tottenham Hotspur?",
         "options": [
-          "Coventry City",
-          "Aston Villa",
-          "Birmingham City",
-          "West Bromwich Albion"
+          "FC Bayern München",
+          "Borussia Dortmund",
+          "Bayer 04 Leverkusen",
+          "FC Schalke 04"
         ],
-        "answer": "Birmingham City",
-        "fact": "Francis kam 1979 von Birmingham City zu Forest.",
+        "answer": "Bayer 04 Leverkusen",
+        "fact": "Son Heung-min wechselte 2015 von Bayer 04 Leverkusen zu Tottenham Hotspur, nachdem er zuvor bereits beim Hamburger SV in der Bundesliga gespielt hatte.",
         "sources": [
           {
-            "title": "Wikipedia: Trevor Francis",
-            "url": "https://de.wikipedia.org/wiki/Trevor_Francis"
+            "title": "Tottenham Hotspur: Son signing",
+            "url": "https://www.tottenhamhotspur.com/"
+          },
+          {
+            "title": "Wikipedia: Son Heung-min",
+            "url": "https://de.wikipedia.org/wiki/Son_Heung-min"
           }
         ]
       },
@@ -4526,57 +4742,69 @@
       {
         "id": "wx-2026-12-22-mittel-5",
         "level": "mittel",
-        "prompt": "Welcher Waliser wechselte 2013 von Tottenham Hotspur zu Real Madrid?",
+        "prompt": "Welcher Schwede wechselte 2004 von Ajax Amsterdam zu Juventus Turin?",
         "options": [
-          "Aaron Ramsey",
-          "Joe Allen",
-          "Gareth Bale",
-          "Ryan Giggs"
+          "Zlatan Ibrahimović",
+          "Henrik Larsson",
+          "Freddie Ljungberg",
+          "John Guidetti"
         ],
-        "answer": "Gareth Bale",
-        "fact": "Bale wechselte 2013 von Tottenham zu Real Madrid.",
+        "answer": "Zlatan Ibrahimović",
+        "fact": "Zlatan Ibrahimović wechselte 2004 von Ajax zu Juventus. Nach der Zwangsrelegation von Juve 2006 ging er weiter zu Inter Mailand.",
         "sources": [
           {
-            "title": "Wikipedia: Gareth Bale",
-            "url": "https://de.wikipedia.org/wiki/Gareth_Bale"
+            "title": "Wikipedia: Zlatan Ibrahimović",
+            "url": "https://de.wikipedia.org/wiki/Zlatan_Ibrahimovi%C4%87"
+          },
+          {
+            "title": "UEFA: Ibrahimović career",
+            "url": "https://www.uefa.com/"
           }
         ]
       },
       {
         "id": "wx-2026-12-22-schwer-1",
         "level": "schwer",
-        "prompt": "Welcher Franzose wechselte 2016 von Juventus Turin zurück zu Manchester United?",
+        "prompt": "Welcher Argentinier wechselte 2000 von Parma zu Lazio Rom und war kurz Weltrekordtransfer?",
         "options": [
-          "Antoine Griezmann",
-          "N'Golo Kanté",
-          "Paul Pogba",
-          "Blaise Matuidi"
+          "Gabriel Batistuta",
+          "Hernán Crespo",
+          "Juan Sebastián Verón",
+          "Claudio López"
         ],
-        "answer": "Paul Pogba",
-        "fact": "Pogba kehrte 2016 von Juventus zu United zurück, wo er bereits in der Jugend gespielt hatte.",
+        "answer": "Hernán Crespo",
+        "fact": "Hernán Crespo wechselte 2000 von Parma zu Lazio Rom für eine damalige Weltrekordablöse. Den Rekord übertraf wenig später Luís Figos Wechsel zu Real Madrid.",
         "sources": [
           {
-            "title": "Wikipedia: Paul Pogba",
-            "url": "https://de.wikipedia.org/wiki/Paul_Pogba"
+            "title": "Wikipedia: Hernán Crespo",
+            "url": "https://de.wikipedia.org/wiki/Hern%C3%A1n_Crespo"
+          },
+          {
+            "title": "Wikipedia: Liste der teuersten Fußballtransfers",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_teuersten_Fu%C3%9Fballtransfers"
           }
         ]
       },
       {
         "id": "wx-2026-12-22-schwer-2",
         "level": "schwer",
-        "prompt": "Welcher brasilianische Stürmer wechselte 1997 von Barcelona zu Inter Mailand?",
+        "prompt": "Welcher Franzose wechselte 2017 von Borussia Dortmund zum FC Barcelona?",
         "options": [
-          "Ronaldo",
-          "Bebeto",
-          "Romário",
-          "Rivaldo"
+          "Antoine Griezmann",
+          "Kingsley Coman",
+          "Ousmane Dembélé",
+          "Anthony Martial"
         ],
-        "answer": "Ronaldo",
-        "fact": "Ronaldo Luís Nazário de Lima ging 1997 nach einer Saison in Barcelona zu Inter.",
+        "answer": "Ousmane Dembélé",
+        "fact": "Ousmane Dembélé wechselte im August 2017 von Borussia Dortmund zum FC Barcelona, wenig nach dem Abgang von Neymar. Die Ablöse gehörte damals zu den höchsten der Fußballgeschichte.",
         "sources": [
           {
-            "title": "Wikipedia: Ronaldo",
-            "url": "https://de.wikipedia.org/wiki/Ronaldo"
+            "title": "FC Barcelona: Dembélé 2017",
+            "url": "https://www.fcbarcelona.com/"
+          },
+          {
+            "title": "Wikipedia: Ousmane Dembélé",
+            "url": "https://de.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9"
           }
         ]
       },
@@ -4621,19 +4849,23 @@
       {
         "id": "wx-2026-12-22-schwer-5",
         "level": "schwer",
-        "prompt": "Welcher uruguayische Stürmer wechselte 2014 von Liverpool zu Barcelona?",
+        "prompt": "Welcher Ägypter wechselte 2017 von der AS Rom zu Liverpool?",
         "options": [
-          "Luis Suárez",
-          "Edinson Cavani",
-          "Maxi Gómez",
-          "Diego Forlán"
+          "Mohamed Salah",
+          "Mohamed Elneny",
+          "Ahmed Hassan",
+          "Trezeguet (Mahmoud Hassan)"
         ],
-        "answer": "Luis Suárez",
-        "fact": "Luis Suárez wechselte 2014 von Liverpool zum FC Barcelona.",
+        "answer": "Mohamed Salah",
+        "fact": "Mohamed Salah wechselte 2017 von der AS Rom zu Liverpool und wurde anschließend mehrfach Torschützenkönig der Premier League sowie Champions-League-Sieger 2019.",
         "sources": [
           {
-            "title": "Wikipedia: Luis Suárez",
-            "url": "https://de.wikipedia.org/wiki/Luis_Su%C3%A1rez"
+            "title": "Liverpool FC: Salah signing 2017",
+            "url": "https://www.liverpoolfc.com/"
+          },
+          {
+            "title": "Wikipedia: Mohamed Salah",
+            "url": "https://de.wikipedia.org/wiki/Mohamed_Salah"
           }
         ]
       }
@@ -4647,7 +4879,7 @@
         "level": "leicht",
         "prompt": "In welchem Jahr wurde der UEFA-Pokal in die UEFA Europa League überführt?",
         "options": [
-          "2012",
+          "im Jahr 2012",
           "1999",
           "2009",
           "2004"
@@ -4683,16 +4915,20 @@
       {
         "id": "wx-2026-12-23-leicht-3",
         "level": "leicht",
-        "prompt": "In welchem Jahr wurde der Europapokal der Pokalsieger zuletzt ausgetragen?",
+        "prompt": "Wie hieß der europäische Wettbewerb, der nur den nationalen Pokalsiegern offenstand und 1999 eingestellt wurde?",
         "options": [
-          "1999",
-          "1992",
-          "2004",
-          "2009"
+          "Messepokal",
+          "UEFA-Pokal",
+          "Europapokal der Pokalsieger",
+          "UEFA Super Cup"
         ],
-        "answer": "1999",
-        "fact": "Das letzte Finale fand 1999 statt; danach ging der Wettbewerb in den UEFA-Pokal über.",
+        "answer": "Europapokal der Pokalsieger",
+        "fact": "Der Europapokal der Pokalsieger wurde von 1960/61 bis 1998/99 ausgetragen und stand den nationalen Pokalsiegern offen.",
         "sources": [
+          {
+            "title": "UEFA: Cup Winners' Cup history",
+            "url": "https://www.uefa.com/"
+          },
           {
             "title": "Wikipedia: Europapokal der Pokalsieger",
             "url": "https://de.wikipedia.org/wiki/Europapokal_der_Pokalsieger"
@@ -4702,45 +4938,53 @@
       {
         "id": "wx-2026-12-23-leicht-4",
         "level": "leicht",
-        "prompt": "Welcher italienische Klub gewann 1999 das letzte Finale im Europapokal der Pokalsieger?",
+        "prompt": "Welcher Wettbewerb ist der höchste europäische Klubwettbewerb der UEFA?",
         "options": [
-          "Lazio Rom",
-          "AC Mailand",
-          "AS Rom",
-          "Inter Mailand"
+          "UEFA Europa League",
+          "UEFA Super Cup",
+          "die UEFA Champions League",
+          "UEFA Conference League"
         ],
-        "answer": "Lazio Rom",
-        "fact": "Lazio bezwang 1999 RCD Mallorca im Finale in Birmingham.",
+        "answer": "die UEFA Champions League",
+        "fact": "Die UEFA Champions League ist der höchste europäische Klubwettbewerb. Sie ging aus dem Europapokal der Landesmeister hervor.",
         "sources": [
           {
-            "title": "Wikipedia: Europapokal der Pokalsieger 1998/99",
-            "url": "https://de.wikipedia.org/wiki/Europapokal_der_Pokalsieger_1998/99"
+            "title": "UEFA Champions League",
+            "url": "https://www.uefa.com/uefachampionsleague/"
+          },
+          {
+            "title": "Wikipedia: UEFA Champions League",
+            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League"
           }
         ]
       },
       {
         "id": "wx-2026-12-23-leicht-5",
         "level": "leicht",
-        "prompt": "Welcher englische Klub gewann 1972 den ersten UEFA-Pokal?",
+        "prompt": "Wie hieß die UEFA Europa League bis zu ihrer Umbenennung 2009?",
         "options": [
-          "Leeds United",
-          "Liverpool FC",
-          "Wolverhampton Wanderers",
-          "Tottenham Hotspur"
+          "Messepokal",
+          "UEFA-Pokal",
+          "Europapokal der Pokalsieger",
+          "Intertoto Cup"
         ],
-        "answer": "Tottenham Hotspur",
-        "fact": "Tottenham setzte sich 1972 in einem rein englischen Finale gegen die Wolverhampton Wanderers durch.",
+        "answer": "UEFA-Pokal",
+        "fact": "Der UEFA-Pokal wurde 2009 in die UEFA Europa League überführt. Vorläufer war unter anderem der Messepokal.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA-Pokal 1971/72",
-            "url": "https://de.wikipedia.org/wiki/UEFA-Pokal_1971/72"
+            "title": "UEFA Europa League",
+            "url": "https://www.uefa.com/uefaeuropaleague/"
+          },
+          {
+            "title": "Wikipedia: UEFA Europa League",
+            "url": "https://de.wikipedia.org/wiki/UEFA_Europa_League"
           }
         ]
       },
       {
         "id": "wx-2026-12-23-mittel-1",
         "level": "mittel",
-        "prompt": "In welcher Stadt wurde der Weltpokal von 1980 bis 2004 regelmäßig ausgetragen?",
+        "prompt": "In welcher Stadt wurde der Weltpokal von 1980 bis 2001 regelmäßig ausgetragen?",
         "options": [
           "Saitama",
           "Tokio",
@@ -4748,11 +4992,15 @@
           "Yokohama"
         ],
         "answer": "Tokio",
-        "fact": "Von 1980 bis 2004 fand der Weltpokal traditionell in Tokio statt, oft im Nationalstadion.",
+        "fact": "Von 1980 bis 2001 fand der Weltpokal traditionell in Tokio statt, oft im Nationalstadion. Die letzten drei Auflagen 2002, 2003 und 2004 wurden in Yokohama ausgetragen.",
         "sources": [
           {
-            "title": "Wikipedia: Weltpokal (Fußball)",
-            "url": "https://de.wikipedia.org/wiki/Weltpokal_(Fu%C3%9Fball)"
+            "title": "RSSSF: Intercontinental Club Cup",
+            "url": "https://www.rsssf.org/tablest/toyota.html"
+          },
+          {
+            "title": "Wikipedia: Weltpokal (Vereinsfußball)",
+            "url": "https://de.wikipedia.org/wiki/Weltpokal_(Vereinsfu%C3%9Fball)"
           }
         ]
       },
@@ -4873,19 +5121,23 @@
       {
         "id": "wx-2026-12-23-schwer-3",
         "level": "schwer",
-        "prompt": "Welcher uruguayische Klub war 1960 Gegner von Real Madrid im ersten Weltpokal?",
+        "prompt": "Welcher argentinische Klub gewann 1967 den Weltpokal gegen Celtic Glasgow?",
         "options": [
-          "Peñarol Montevideo",
-          "Nacional Montevideo",
           "Boca Juniors",
-          "Santos FC"
+          "River Plate",
+          "Racing Club",
+          "Estudiantes de La Plata"
         ],
-        "answer": "Peñarol Montevideo",
-        "fact": "Peñarol vertrat 1960 Südamerika und unterlag Real Madrid.",
+        "answer": "Racing Club",
+        "fact": "Racing Club aus Avellaneda gewann 1967 den Weltpokal gegen Celtic. Nach Hin- und Rückspiel entschied ein Entscheidungsspiel in Montevideo; Juan Carlos Cárdenas erzielte das 1:0.",
         "sources": [
           {
-            "title": "Wikipedia: Weltpokal (Fußball)",
-            "url": "https://de.wikipedia.org/wiki/Weltpokal_(Fu%C3%9Fball)"
+            "title": "RSSSF: Intercontinental Club Cup 1967",
+            "url": "https://www.rsssf.org/tablesi/intconclub67.html"
+          },
+          {
+            "title": "Racing Club: Palmarés Copa Intercontinental 1967",
+            "url": "https://www.racingclub.com.ar/palmares/copa-intercontinental-1967"
           }
         ]
       },
@@ -4895,11 +5147,11 @@
         "prompt": "Welcher italienische Klub gewann 2010 nach dem europäischen Triple auch die FIFA-Klub-WM?",
         "options": [
           "Juventus Turin",
-          "Inter Mailand",
+          "FC Inter Mailand",
           "AS Rom",
           "AC Mailand"
         ],
-        "answer": "Inter Mailand",
+        "answer": "FC Inter Mailand",
         "fact": "Inter gewann 2010 in Abu Dhabi das Finale gegen TP Mazembe.",
         "sources": [
           {
@@ -4992,19 +5244,23 @@
       {
         "id": "wx-2026-12-24-leicht-4",
         "level": "leicht",
-        "prompt": "Welche Pause legt die Bundesliga traditionell um Weihnachten und den Jahreswechsel ein?",
+        "prompt": "Welcher deutsche Klub aus München ist Rekordmeister der Bundesliga?",
         "options": [
-          "Herbstpause",
-          "Sommerpause",
-          "Winterpause",
-          "Internationalen Fensterpause"
+          "TSV 1860 München",
+          "FC Bayern München",
+          "FC Augsburg",
+          "SpVgg Unterhaching"
         ],
-        "answer": "Winterpause",
-        "fact": "Die Bundesliga unterbricht den Spielbetrieb typischerweise zwischen Weihnachten und dem Jahresbeginn.",
+        "answer": "FC Bayern München",
+        "fact": "Der FC Bayern München ist Rekordmeister der Bundesliga und hat die Liga seit den 1970er-Jahren mit Abstand am häufigsten gewonnen.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Bundesliga",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga"
+            "title": "DFB / Bundesliga records",
+            "url": "https://www.dfb.de/"
+          },
+          {
+            "title": "Wikipedia: Liste der deutschen Fußballmeister",
+            "url": "https://de.wikipedia.org/wiki/Liste_der_deutschen_Fu%C3%9Fballmeister"
           }
         ]
       },
@@ -5068,7 +5324,7 @@
       {
         "id": "wx-2026-12-24-mittel-3",
         "level": "mittel",
-        "prompt": "Welcher Franzose erzielte im WM-Finale 2022 einen lupenreinen Hattrick?",
+        "prompt": "Welcher Franzose erzielte im WM-Finale 2022 drei Tore?",
         "options": [
           "Olivier Giroud",
           "Antoine Griezmann",
@@ -5076,11 +5332,15 @@
           "Ousmane Dembélé"
         ],
         "answer": "Kylian Mbappé",
-        "fact": "Mbappé traf dreimal, darunter vom Elfmeterpunkt; dennoch verlor Frankreich im Elfmeterschießen.",
+        "fact": "Kylian Mbappé traf dreimal, darunter zweimal vom Elfmeterpunkt; Lionel Messi erzielte dazwischen das 2:2. Frankreich verlor dennoch im Elfmeterschießen.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 2022",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022"
+            "title": "FIFA: 2022 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022"
+          },
+          {
+            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 2022",
+            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_2022"
           }
         ]
       },
@@ -5114,7 +5374,7 @@
           "Kamerun"
         ],
         "answer": "Marokko",
-        "fact": "Marokko unterlag im Halbfinale Frankreich und wurde Vierter.",
+        "fact": "Marokko wurde 2022 als erstes afrikanisches Team WM-Halbfinalist.",
         "sources": [
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 2022",
@@ -5125,16 +5385,20 @@
       {
         "id": "wx-2026-12-24-schwer-1",
         "level": "schwer",
-        "prompt": "Gegen wen schied Marokko 2022 im WM-Halbfinale aus?",
+        "prompt": "Welches Land schied 2022 im WM-Achtelfinale im Elfmeterschießen gegen Marokko aus?",
         "options": [
-          "Frankreich",
-          "Kroatien",
           "Portugal",
-          "Argentinien"
+          "Spanien",
+          "Belgien",
+          "Kroatien"
         ],
-        "answer": "Frankreich",
-        "fact": "Frankreich gewann das Halbfinale mit 2:0; das Spiel um Platz 3 verlor Marokko gegen Kroatien.",
+        "answer": "Spanien",
+        "fact": "Marokko besiegte Spanien im Achtelfinale 2022 im Elfmeterschießen, nachdem es nach Verlängerung 0:0 gestanden hatte, und zog ins Viertelfinale ein.",
         "sources": [
+          {
+            "title": "FIFA: Morocco vs Spain 2022",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022"
+          },
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 2022",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022"
@@ -5144,38 +5408,46 @@
       {
         "id": "wx-2026-12-24-schwer-2",
         "level": "schwer",
-        "prompt": "Welches asiatische Land schlug 2022 in der Vorrunde Argentinien?",
+        "prompt": "Welcher saudi-arabische Spieler erzielte 2022 den Siegtreffer gegen Argentinien?",
         "options": [
-          "Südkorea",
-          "Japan",
-          "Saudi-Arabien",
-          "Iran"
+          "Salem Al-Dawsari",
+          "Saleh Al-Shehri",
+          "Mohammed Al-Owais",
+          "Yasser Al-Shahrani"
         ],
-        "answer": "Saudi-Arabien",
-        "fact": "Saudi-Arabien gewann in Lusail überraschend mit 2:1 gegen Argentinien.",
+        "answer": "Salem Al-Dawsari",
+        "fact": "Salem Al-Dawsari erzielte in der 53. Minute das 2:1 für Saudi-Arabien gegen Argentinien. Saleh Al-Shehri hatte zuvor zum 1:1 ausgeglichen, nach einem Führungstor von Lionel Messi per Elfmeter.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 2022",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022"
+            "title": "FIFA: Saudis stun Argentina",
+            "url": "https://www.fifa.com/en/articles/world-cup-qatar-2022-argentina-v-saudi-arabia-match-report-review-first-game-group-e-result"
+          },
+          {
+            "title": "The Guardian: Saudi Arabia stun Argentina",
+            "url": "https://www.theguardian.com/football/2022/nov/22/argentina-saudi-arabia-world-cup-group-c-match-report"
           }
         ]
       },
       {
         "id": "wx-2026-12-24-schwer-3",
         "level": "schwer",
-        "prompt": "Welches Land belegte bei der WM 2022 nach einem Sieg gegen Marokko den dritten Platz?",
+        "prompt": "Wer war 2022 Trainer Marokkos bei der Weltmeisterschaft?",
         "options": [
-          "England",
-          "Marokko",
-          "Kroatien",
-          "Niederlande"
+          "Hervé Renard",
+          "Vahid Halilhodžić",
+          "Walid Regragui",
+          "Héctor Cúper"
         ],
-        "answer": "Kroatien",
-        "fact": "Kroatien gewann das Spiel um Platz 3 gegen Marokko und belegte den dritten Platz.",
+        "answer": "Walid Regragui",
+        "fact": "Walid Regragui übernahm die marokkanische Nationalmannschaft 2022 und führte sie als erstes afrikanisches Team ins WM-Halbfinale.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 2022",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2022"
+            "title": "FIFA: Morocco 2022",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/qatar2022"
+          },
+          {
+            "title": "Wikipedia: Walid Regragui",
+            "url": "https://de.wikipedia.org/wiki/Walid_Regragui"
           }
         ]
       },
@@ -5201,7 +5473,7 @@
       {
         "id": "wx-2026-12-24-schwer-5",
         "level": "schwer",
-        "prompt": "Welches Glasgower Derby wird traditionell oft um den Jahreswechsel ausgetragen?",
+        "prompt": "Welches Glasgower Derby wurde über Jahrzehnte traditionell am Neujahrstag ausgetragen?",
         "options": [
           "Merseyside Derby",
           "North-West Derby",
@@ -5209,11 +5481,15 @@
           "Derby della Madonnina"
         ],
         "answer": "Old Firm",
-        "fact": "Celtic und Rangers, das Old Firm, treffen in Schottland traditionell auch in der Feiertagszeit aufeinander.",
+        "fact": "Das Old-Firm-Derby zwischen Celtic und Rangers wurde seit dem 19. Jahrhundert über Jahrzehnte traditionell am Neujahrstag (Ne’er Day) angesetzt. Die letzte regelmäßige Neujahrsbegegnung fand am 1. Januar 1994 statt (Rangers gewannen 4:2).",
         "sources": [
           {
+            "title": "BBC: Old Firm New Year derbies",
+            "url": "https://www.bbc.com/sport/football"
+          },
+          {
             "title": "Wikipedia: Old Firm",
-            "url": "https://de.wikipedia.org/wiki/Old_Firm"
+            "url": "https://en.wikipedia.org/wiki/Old_Firm"
           }
         ]
       }
@@ -5244,7 +5520,7 @@
       {
         "id": "wx-2026-12-25-leicht-2",
         "level": "leicht",
-        "prompt": "Wie heißt der 26. Dezember in Irland, an dem ebenfalls oft Fußball gespielt wird?",
+        "prompt": "Wie heißt der 26. Dezember in Irland, an dem historisch oft Ligafußball stattfand?",
         "options": [
           "Hogmanay",
           "Canada Day",
@@ -5252,30 +5528,38 @@
           "St. Stephen’s Day"
         ],
         "answer": "St. Stephen’s Day",
-        "fact": "In Irland ist der 26. Dezember der Stephanstag, St. Stephen’s Day.",
+        "fact": "In Irland ist der 26. Dezember der Stephanstag (St. Stephen’s Day). Bis zur Umstellung der League of Ireland auf einen Frühjahr-Herbst-Kalender 2003 waren Ligaspiel an diesem Tag eine fest verankerte Tradition.",
         "sources": [
           {
-            "title": "Wikipedia: Stephanstag",
-            "url": "https://de.wikipedia.org/wiki/Stephanstag"
+            "title": "Wikipedia: League of Ireland Premier Division",
+            "url": "https://en.wikipedia.org/wiki/League_of_Ireland_Premier_Division"
+          },
+          {
+            "title": "The Irish Times: Football league in favour of summer switch",
+            "url": "https://www.irishtimes.com/news/football-league-in-favour-of-summer-switch-1.385172"
           }
         ]
       },
       {
         "id": "wx-2026-12-25-leicht-3",
         "level": "leicht",
-        "prompt": "Welcher besonders strenge Winter ging als „Big Freeze“ in die englische Fußballgeschichte ein, weil wochenlang kaum gespielt werden konnte?",
+        "prompt": "Wie viele Minuten umfasst eine reguläre Halbzeit im Erwachsenenfußball?",
         "options": [
-          "1978/79",
-          "2009/10",
-          "1962/63",
-          "1946/47"
+          "30 volle Minuten",
+          "40 Minuten",
+          "45 Minuten",
+          "60 Minuten"
         ],
-        "answer": "1962/63",
-        "fact": "Im Winter 1962/63 kam der Spielbetrieb in England durch extreme Kälte weitgehend zum Erliegen.",
+        "answer": "45 Minuten",
+        "fact": "Ein reguläres Spiel besteht aus zwei Halbzeiten zu je 45 Minuten plus Nachspielzeit. Eine eventuelle Verlängerung besteht aus zwei weiteren Durchgängen zu 15 Minuten.",
         "sources": [
           {
-            "title": "Wikipedia: 1962–63 British winter",
-            "url": "https://en.wikipedia.org/wiki/1962%E2%80%9363_British_winter"
+            "title": "IFAB: Laws of the Game (Duration of the Match)",
+            "url": "https://www.theifab.com/laws/latest/the-duration-of-the-match/"
+          },
+          {
+            "title": "Wikipedia: Fußballregeln",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fballregeln"
           }
         ]
       },
@@ -5286,7 +5570,7 @@
         "options": [
           "im Winter",
           "im Frühjahr",
-          "in der Regenzeit ausschließlich",
+          "im Herbst",
           "im Sommer"
         ],
         "answer": "im Sommer",
@@ -5320,15 +5604,15 @@
       {
         "id": "wx-2026-12-25-mittel-1",
         "level": "mittel",
-        "prompt": "Warum fanden in Schottland länger Ligaspiel am 25. Dezember statt als in England?",
+        "prompt": "Warum fanden in Schottland länger Ligaspiele am 25. Dezember statt als in England?",
         "options": [
-          "Weihnachten fiel immer auf einen Sonntag",
-          "Es gab keine Eisenbahn",
-          "Die Liga war professioneller",
+          "Der Winter war in Schottland milder",
+          "Die schottischen Stadien hatten früher Flutlicht",
+          "Die englische Liga verbot Feiertagsspiele per Gesetz früher",
           "Der 25. Dezember war dort historisch nicht der zentrale Winterfeiertag"
         ],
         "answer": "Der 25. Dezember war dort historisch nicht der zentrale Winterfeiertag",
-        "fact": "In Schottland war traditionell der Jahreswechsel (Hogmanay) der wichtigere Winterfeiertag.",
+        "fact": "In Schottland war traditionell der Jahreswechsel (Hogmanay) der wichtigere Winterfeiertag; der 25. Dezember wurde erst später gesetzlicher Feiertag.",
         "sources": [
           {
             "title": "Wikipedia: Christmas in Scotland",
@@ -5343,10 +5627,10 @@
         "options": [
           "Semana Santa",
           "Navidad",
-          "Reyes / Día de Reyes",
+          "Día de Reyes",
           "Nochebuena"
         ],
-        "answer": "Reyes / Día de Reyes",
+        "answer": "Día de Reyes",
         "fact": "Der Día de Reyes am 6. Januar ist in Spanien ein zentraler Feiertag der Weihnachtszeit.",
         "sources": [
           {
@@ -5399,7 +5683,7 @@
         "prompt": "In welchem Jahr wurde der 25. Dezember in Schottland gesetzlicher Feiertag?",
         "options": [
           "1958",
-          "1965",
+          "im Jahr 1965",
           "1974",
           "1945"
         ],
@@ -5418,7 +5702,7 @@
         "prompt": "In welchem Jahr wurde der 26. Dezember in Schottland Bank Holiday?",
         "options": [
           "1974",
-          "1958",
+          "im Jahr 1958",
           "1980",
           "1965"
         ],
@@ -5434,76 +5718,92 @@
       {
         "id": "wx-2026-12-25-schwer-2",
         "level": "schwer",
-        "prompt": "Seit welchem Jahr, dem Gründungsjahr der Liga, kennt die Bundesliga typischerweise eine Winterpause?",
+        "prompt": "In welcher Saison wurde in der Bundesliga erstmals eine lange Winterpause von Anfang Dezember bis Ende Februar eingeführt?",
         "options": [
-          "1974",
-          "1963",
-          "1950",
-          "1992"
+          "1963/64",
+          "1973/74",
+          "1986/87",
+          "1992/93"
         ],
-        "answer": "1963",
-        "fact": "Die Bundesliga startete 1963/64 und unterbricht den Spielbetrieb traditionell im Winter.",
+        "answer": "1986/87",
+        "fact": "Die frühe Bundesliga kannte nur kurze Winterunterbrechungen von wenigen Wochen. Laut DSFS wurde erstmals 1986/87 eine lange Pause von Anfang Dezember (5./6. Dezember 1986) bis zum 21. Februar 1987 eingeführt.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Bundesliga",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Bundesliga"
+            "title": "DSFS: Bundesliga, statistische Auswertungen (Zeiten)",
+            "url": "https://www.dsfs.de/wp-content/uploads/2024/01/Bundesliga_Statistische_Auswertungen_Zeiten.pdf"
+          },
+          {
+            "title": "DSFS: Die Bundesliga seit 1963",
+            "url": "https://www.dsfs.de/"
           }
         ]
       },
       {
         "id": "wx-2026-12-25-schwer-3",
         "level": "schwer",
-        "prompt": "Welches nordische Land trägt mit der Superligaen eine Liga aus, die im Gegensatz zu Schweden über den Winter spielt und eine Winterpause einlegt?",
+        "prompt": "In welchem nordischen Land läuft die höchste Liga typischerweise von Mai bis September, unter anderem wegen des rauen Winters – gemeint ist das Land von Reykjavík?",
         "options": [
-          "Finnland",
-          "Norwegen",
-          "Island",
-          "Dänemark"
+          "Dänemark",
+          "Niederlande",
+          "Belgien",
+          "Island"
         ],
-        "answer": "Dänemark",
-        "fact": "Die dänische Superliga folgt einem Herbst-Frühjahr-Rhythmus mit Winterpause, ähnlich vielen mitteleuropäischen Ligen.",
+        "answer": "Island",
+        "fact": "Die höchste isländische Liga (heute Besta deild karla, früher Úrvalsdeild) wird typischerweise im Sommer, etwa von Mai bis September, ausgetragen, weil der Winterspielbetrieb auf der Insel kaum möglich ist.",
         "sources": [
           {
-            "title": "Wikipedia: Superliga (Dänemark)",
-            "url": "https://de.wikipedia.org/wiki/Superliga_(D%C3%A4nemark)"
+            "title": "KSÍ: Icelandic football",
+            "url": "https://www.ksi.is/"
+          },
+          {
+            "title": "Wikipedia: Besta deild karla",
+            "url": "https://de.wikipedia.org/wiki/Besta_deild_karla"
           }
         ]
       },
       {
         "id": "wx-2026-12-25-schwer-4",
         "level": "schwer",
-        "prompt": "Welches südamerikanische Land trägt mit der Primera División eine Liga aus, in der der Dezember typischerweise in den Sommer fällt?",
+        "prompt": "In welchem Jahr stellte die League of Ireland ihren Spielkalender dauerhaft auf eine Saison von Frühjahr bis Herbst um?",
         "options": [
-          "USA",
-          "Mexiko",
-          "Argentinien",
-          "Kanada"
+          "im Jahr 1996",
+          "2003",
+          "2010",
+          "2016"
         ],
-        "answer": "Argentinien",
-        "fact": "In Argentinien liegt der Dezember im Sommer; der Spielbetrieb läuft oft über die Festtage.",
+        "answer": "2003",
+        "fact": "Nach der verkürzten Übergangssaison 2002/03 stellte die League of Ireland 2003 auf einen Frühjahr-Herbst-Kalender («Summer Soccer») um. Damit endete auch die alte Tradition regelmäßiger Ligaspiel am St. Stephen’s Day.",
         "sources": [
           {
-            "title": "Wikipedia: Primera División (Argentinien)",
-            "url": "https://de.wikipedia.org/wiki/Primera_Divisi%C3%B3n_(Argentinien)"
+            "title": "Wikipedia: League of Ireland Premier Division",
+            "url": "https://en.wikipedia.org/wiki/League_of_Ireland_Premier_Division"
+          },
+          {
+            "title": "The Irish Times: Football league in favour of summer switch",
+            "url": "https://www.irishtimes.com/news/football-league-in-favour-of-summer-switch-1.385172"
           }
         ]
       },
       {
         "id": "wx-2026-12-25-schwer-5",
         "level": "schwer",
-        "prompt": "Wie viele Spiele umfasst eine volle Premier-League-Runde, wenn am Boxing Day alle 20 Klubs antreten?",
+        "prompt": "Wie viele Vereine spielten in der Premier League in deren erster Saison 1992/93?",
         "options": [
-          "10",
-          "8",
-          "12",
-          "20"
+          "18 Vereine",
+          "20 Vereine",
+          "22 Vereine",
+          "24 Vereine"
         ],
-        "answer": "10",
-        "fact": "Zwanzig Klubs ergeben zehn Partien an einem vollen Spieltag.",
+        "answer": "22 Vereine",
+        "fact": "Die Premier League startete 1992/93 mit 22 Vereinen. Zur Saison 1995/96 wurde das Feld auf 20 Klubs verkleinert, die seither die Liga bilden.",
         "sources": [
           {
-            "title": "Wikipedia: Premier League",
-            "url": "https://de.wikipedia.org/wiki/Premier_League"
+            "title": "Premier League: History",
+            "url": "https://www.premierleague.com/history"
+          },
+          {
+            "title": "Wikipedia: Premier League 1992/93",
+            "url": "https://de.wikipedia.org/wiki/Premier_League_1992/93"
           }
         ]
       }
@@ -5591,16 +5891,20 @@
       {
         "id": "wx-2026-12-26-leicht-5",
         "level": "leicht",
-        "prompt": "Welches Land sprang 1986 als WM-Gastgeber ein, nachdem der ursprüngliche Ausrichter zurückgezogen hatte?",
+        "prompt": "Welches lateinamerikanische Land richtete 1970 und 1986 die Fußball-WM aus?",
         "options": [
           "Brasilien",
-          "Kolumbien",
+          "Argentinien",
           "Mexiko",
-          "USA"
+          "Chile"
         ],
         "answer": "Mexiko",
-        "fact": "Mexiko übernahm 1986 die Endrunde, nachdem Kolumbien als Gastgeber ausgefallen war.",
+        "fact": "Mexiko war 1970 und 1986 Gastgeber der Weltmeisterschaft. 1986 übernahm das Land die Austragung, nachdem Kolumbien als ursprünglich vorgesehener Gastgeber zurückgezogen hatte.",
         "sources": [
+          {
+            "title": "FIFA: 1970 and 1986 World Cups",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup"
+          },
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 1986",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1986"
@@ -5667,19 +5971,23 @@
       {
         "id": "wx-2026-12-26-mittel-4",
         "level": "mittel",
-        "prompt": "In welcher brasilianischen Stadt gewannen die USA 1950 gegen England?",
+        "prompt": "In welchem Jahr erreichte Nordkorea als erstes asiatisches Team ein WM-Viertelfinale?",
         "options": [
-          "Belo Horizonte",
-          "Recife",
-          "Rio de Janeiro",
-          "São Paulo"
+          "im Jahr 1954",
+          "1962",
+          "1966",
+          "2002"
         ],
-        "answer": "Belo Horizonte",
-        "fact": "Die Partie fand im Estádio Independência in Belo Horizonte statt.",
+        "answer": "1966",
+        "fact": "Bei der WM 1966 in England zog Nordkorea nach einem 1:0 gegen Italien ins Viertelfinale ein und unterlag dort Portugal mit 3:5, nach einer zwischenzeitlichen Führung.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 1950",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1950"
+            "title": "FIFA: 1966 World Cup",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1966england"
+          },
+          {
+            "title": "Wikipedia: Fußball-Weltmeisterschaft 1966",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1966"
           }
         ]
       },
@@ -5743,16 +6051,20 @@
       {
         "id": "wx-2026-12-26-schwer-3",
         "level": "schwer",
-        "prompt": "In welcher Stadt fand das WM-Finale 1962 zwischen Brasilien und der Tschechoslowakei statt?",
+        "prompt": "Welches Land belegte bei der WM 1962 den dritten Platz?",
         "options": [
-          "Santiago de Chile",
-          "Concepción",
-          "Viña del Mar",
-          "Valparaíso"
+          "Sowjetunion",
+          "Jugoslawien",
+          "Chile",
+          "England"
         ],
-        "answer": "Santiago de Chile",
-        "fact": "Das Finale 1962 wurde im Estadio Nacional in Santiago ausgetragen.",
+        "answer": "Chile",
+        "fact": "Gastgeber Chile gewann 1962 das Spiel um Platz 3 gegen Jugoslawien und belegte damit den dritten Rang. Brasilien wurde Weltmeister vor der Tschechoslowakei.",
         "sources": [
+          {
+            "title": "FIFA: 1962 World Cup",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1962chile"
+          },
           {
             "title": "Wikipedia: Fußball-Weltmeisterschaft 1962",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1962"
@@ -5781,19 +6093,23 @@
       {
         "id": "wx-2026-12-26-schwer-5",
         "level": "schwer",
-        "prompt": "Welches Land wurde 1990 im eigenen Land Dritter der Weltmeisterschaft?",
+        "prompt": "Welcher Spieler erhielt 1990 im WM-Finale als Erster in einem WM-Endspiel die rote Karte?",
         "options": [
-          "Deutschland",
-          "Italien",
-          "Jugoslawien",
-          "England"
+          "Pedro Monzón",
+          "Gustavo Dezotti",
+          "Andreas Brehme",
+          "Rudi Völler"
         ],
-        "answer": "Italien",
-        "fact": "Italien gewann das Spiel um Platz 3 gegen England.",
+        "answer": "Pedro Monzón",
+        "fact": "Im Finale 1990 in Rom zwischen der Bundesrepublik Deutschland und Argentinien wurde Pedro Monzón als erster Spieler in einem WM-Endspiel des Feldes verwiesen. Später folgte eine weitere Rote Karte gegen Gustavo Dezotti. Deutschland gewann 1:0 durch einen Elfmeter von Andreas Brehme.",
         "sources": [
           {
-            "title": "Wikipedia: Fußball-Weltmeisterschaft 1990",
-            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_1990"
+            "title": "FIFA: 1990 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1990italy"
+          },
+          {
+            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 1990",
+            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_1990"
           }
         ]
       }
@@ -5862,19 +6178,23 @@
       {
         "id": "wx-2026-12-27-leicht-4",
         "level": "leicht",
-        "prompt": "In welchem Jahr fand das erste offizielle Länderspiel der Fußballgeschichte statt, zwischen England und Schottland?",
+        "prompt": "Welcher Sportverband in England gilt als der älteste nationale Fußballverband der Welt?",
         "options": [
-          "1904",
-          "1863",
-          "1872",
-          "1888"
+          "die FIFA",
+          "die UEFA",
+          "die Football Association (FA)",
+          "die Premier League"
         ],
-        "answer": "1872",
-        "fact": "Am 30. November 1872 spielten England und Schottland in Glasgow 0:0.",
+        "answer": "die Football Association (FA)",
+        "fact": "Die Football Association wurde in London gegründet und gilt als der älteste nationale Fußballverband der Welt.",
         "sources": [
           {
-            "title": "Wikipedia: Länderspiel",
-            "url": "https://de.wikipedia.org/wiki/L%C3%A4nderspiel"
+            "title": "The FA: History",
+            "url": "https://www.thefa.com/about-football-association/history"
+          },
+          {
+            "title": "Wikipedia: The Football Association",
+            "url": "https://de.wikipedia.org/wiki/The_Football_Association"
           }
         ]
       },
@@ -5919,19 +6239,23 @@
       {
         "id": "wx-2026-12-27-mittel-2",
         "level": "mittel",
-        "prompt": "In welcher Stadt fand 1872 das erste offizielle Länderspiel statt?",
+        "prompt": "Welches Stadion in London ist traditioneller Endspielort des FA Cups?",
         "options": [
-          "London",
-          "Manchester",
-          "Edinburgh",
-          "Glasgow"
+          "Old Trafford",
+          "Anfield",
+          "das Wembley-Stadion",
+          "Highbury"
         ],
-        "answer": "Glasgow",
-        "fact": "Das Spiel wurde auf dem Hamilton Crescent in Partick, Glasgow, ausgetragen.",
+        "answer": "das Wembley-Stadion",
+        "fact": "Das FA-Cup-Finale wird traditionell in Wembley ausgetragen. Nach dem Abriss des alten Stadions und vor der Eröffnung des Neubaus 2007 wich das Endspiel vorübergehend nach Cardiff (Millennium Stadium) aus.",
         "sources": [
           {
-            "title": "Wikipedia: Hamilton Crescent",
-            "url": "https://de.wikipedia.org/wiki/Hamilton_Crescent"
+            "title": "The FA Cup",
+            "url": "https://www.thefa.com/competitions/thefacup"
+          },
+          {
+            "title": "Wikipedia: FA Cup",
+            "url": "https://de.wikipedia.org/wiki/FA_Cup"
           }
         ]
       },
@@ -5957,38 +6281,46 @@
       {
         "id": "wx-2026-12-27-mittel-4",
         "level": "mittel",
-        "prompt": "Auf welchem Platz in Glasgow, dem Hamilton Crescent, fand 1872 das erste offizielle Länderspiel statt – in welchem Stadtteil?",
+        "prompt": "Welcher Pokalwettbewerb gilt als der älteste nationale Fußballwettbewerb der Welt?",
         "options": [
-          "Partick",
-          "Parkhead",
-          "Ibrox",
-          "Hampden"
+          "Coppa Italia",
+          "DFB-Pokal",
+          "FA Cup",
+          "Copa del Rey"
         ],
-        "answer": "Partick",
-        "fact": "Der Hamilton Crescent des West of Scotland Cricket Club liegt in Partick.",
+        "answer": "FA Cup",
+        "fact": "Der FA Cup wurde in den 1870er-Jahren begründet und gilt als der älteste nationale Pokalwettbewerb im Fußball.",
         "sources": [
           {
-            "title": "Wikipedia: Hamilton Crescent",
-            "url": "https://de.wikipedia.org/wiki/Hamilton_Crescent"
+            "title": "The FA Cup: History",
+            "url": "https://www.thefa.com/competitions/thefacup"
+          },
+          {
+            "title": "Wikipedia: FA Cup",
+            "url": "https://de.wikipedia.org/wiki/FA_Cup"
           }
         ]
       },
       {
         "id": "wx-2026-12-27-mittel-5",
         "level": "mittel",
-        "prompt": "In welchem Londoner Stadion fand 1872 das erste FA-Cup-Finale statt?",
+        "prompt": "Welcher englische Klub trägt den Spitznamen die Gunners und spielt im Emirates Stadium?",
         "options": [
-          "Wembley-Stadion",
-          "White Hart Lane",
-          "Highbury",
-          "Kennington Oval"
+          "Chelsea",
+          "Tottenham Hotspur",
+          "Arsenal",
+          "West Ham United"
         ],
-        "answer": "Kennington Oval",
-        "fact": "Das Finale wurde auf dem Kennington Oval ausgetragen, das vor allem als Cricketplatz bekannt ist.",
+        "answer": "Arsenal",
+        "fact": "Arsenal wird die Gunners genannt. Der Klub spielte lange in Highbury und trägt seine Heimspiele seit 2006 im Emirates Stadium aus.",
         "sources": [
           {
-            "title": "Wikipedia: The Oval",
-            "url": "https://de.wikipedia.org/wiki/The_Oval"
+            "title": "Arsenal FC",
+            "url": "https://www.arsenal.com/"
+          },
+          {
+            "title": "Wikipedia: FC Arsenal",
+            "url": "https://de.wikipedia.org/wiki/FC_Arsenal"
           }
         ]
       },
@@ -6016,12 +6348,12 @@
         "level": "schwer",
         "prompt": "Wie viele Klubs gehörten 1888 zu den Gründungsmitgliedern der Football League?",
         "options": [
-          "20",
-          "12",
-          "8",
-          "16"
+          "20 Klubs",
+          "12 Klubs",
+          "8 Klubs",
+          "16 Klubs"
         ],
-        "answer": "12",
+        "answer": "12 Klubs",
         "fact": "Zwölf Klubs, vor allem aus den Midlands und dem Norden Englands, starteten 1888.",
         "sources": [
           {
@@ -6033,19 +6365,23 @@
       {
         "id": "wx-2026-12-27-schwer-3",
         "level": "schwer",
-        "prompt": "Welcher Engländer gilt als Initiator des modernen Fußballverbands FA von 1863, als einer der Begründer der Regeln?",
+        "prompt": "Welcher Engländer gilt als Initiator der 1888 gegründeten Football League?",
         "options": [
-          "Arthur Pember",
-          "William McGregor",
+          "Ebenezer Cobb Morley",
           "Charles Alcock",
-          "Ebenezer Cobb Morley"
+          "William McGregor",
+          "William McCrum"
         ],
-        "answer": "Ebenezer Cobb Morley",
-        "fact": "Ebenezer Cobb Morley war eine Schlüsselgestalt bei der Gründung der Football Association 1863.",
+        "answer": "William McGregor",
+        "fact": "William McGregor, ein Direktor von Aston Villa, schlug 1888 die Gründung einer festen Liga vor. Die Football League nahm im selben Jahr den Spielbetrieb auf.",
         "sources": [
           {
-            "title": "Wikipedia: Ebenezer Cobb Morley",
-            "url": "https://de.wikipedia.org/wiki/Ebenezer_Cobb_Morley"
+            "title": "Wikipedia: William McGregor (Fußballfunktionär)",
+            "url": "https://de.wikipedia.org/wiki/William_McGregor_(Fu%C3%9Fballfunktion%C3%A4r)"
+          },
+          {
+            "title": "Wikipedia: Football League",
+            "url": "https://de.wikipedia.org/wiki/Football_League"
           }
         ]
       },
@@ -6054,7 +6390,7 @@
         "level": "schwer",
         "prompt": "In welchem Jahr wurde die Football Association in England gegründet?",
         "options": [
-          "1904",
+          "im Jahr 1904",
           "1872",
           "1863",
           "1888"
@@ -6071,7 +6407,7 @@
       {
         "id": "wx-2026-12-27-schwer-5",
         "level": "schwer",
-        "prompt": "Welches Land gewann 1908 in London das erste offizielle olympische Fußballturnier?",
+        "prompt": "Welches Land gewann 1908 das olympische Fußballturnier in London?",
         "options": [
           "Großbritannien",
           "Schweden",
@@ -6079,8 +6415,12 @@
           "Dänemark"
         ],
         "answer": "Großbritannien",
-        "fact": "Großbritannien gewann 1908 in London das olympische Turnier, das als erste offizielle Auflage gilt.",
+        "fact": "Großbritannien gewann 1908 in London das olympische Fußballturnier, das von der FIFA als erstes offizielles Länderturnier anerkannt wird. Das IOC führt auch die Turniere 1900 und 1904 als offizielle olympische Wettbewerbe.",
         "sources": [
+          {
+            "title": "FIFA: Olympic football history",
+            "url": "https://www.fifa.com/en/articles/paris-olympics-1900-1924-2024-olympic-football-tournaments"
+          },
           {
             "title": "Wikipedia: Olympische Sommerspiele 1908/Fußball",
             "url": "https://de.wikipedia.org/wiki/Olympische_Sommerspiele_1908/Fu%C3%9Fball"
@@ -6231,7 +6571,7 @@
         "prompt": "Welche Europameisterschaft war die erste Endrunde mit 16 statt acht Teams?",
         "options": [
           "1996",
-          "1992",
+          "im Jahr 1992",
           "2000",
           "2004"
         ],
@@ -6250,7 +6590,7 @@
         "prompt": "Ab welcher EM spielten erstmals 24 Mannschaften um den Titel?",
         "options": [
           "2016",
-          "2021",
+          "im Jahr 2021",
           "2008",
           "2012"
         ],
@@ -6268,13 +6608,13 @@
         "level": "mittel",
         "prompt": "Bei welcher EM wurde das Teilnehmerfeld erstmals auf acht Mannschaften vergrößert?",
         "options": [
-          "1976",
+          "im Jahr 1976",
           "1984",
           "1988",
           "1980"
         ],
         "answer": "1980",
-        "fact": "Ab der EM 1980 in Italien spielten acht statt zuvor vier Teams.",
+        "fact": "Ab der EM 1980 spielten acht statt zuvor vier Nationalmannschaften.",
         "sources": [
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 1980",
@@ -6323,16 +6663,20 @@
       {
         "id": "wx-2026-12-28-schwer-3",
         "level": "schwer",
-        "prompt": "In welchem Land fand die Europameisterschaft 1980 statt?",
+        "prompt": "Welches Land gewann 1980 die Fußball-Europameisterschaft?",
         "options": [
-          "Deutschland",
           "Italien",
-          "Frankreich",
-          "Jugoslawien"
+          "Belgien",
+          "Tschechoslowakei",
+          "Bundesrepublik Deutschland"
         ],
-        "answer": "Italien",
-        "fact": "Die EM 1980 wurde in Italien ausgetragen, unter anderem in Rom.",
+        "answer": "Bundesrepublik Deutschland",
+        "fact": "Die Bundesrepublik Deutschland gewann die EM 1980 in Italien. Im Finale in Rom besiegte sie Belgien mit 2:1; Horst Hrubesch erzielte beide deutschen Tore.",
         "sources": [
+          {
+            "title": "UEFA: EURO 1980",
+            "url": "https://www.uefa.com/uefaeuro/history/seasons/1980/"
+          },
           {
             "title": "Wikipedia: Fußball-Europameisterschaft 1980",
             "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Europameisterschaft_1980"
@@ -6444,12 +6788,12 @@
         "level": "leicht",
         "prompt": "Welcher französische Klub gewann 2025 erstmals die Champions League?",
         "options": [
-          "Olympique Lyon",
-          "Paris Saint-Germain",
+          "Olympique Lyonnais",
+          "Paris Saint-Germain FC",
           "AS Monaco",
           "Olympique Marseille"
         ],
-        "answer": "Paris Saint-Germain",
+        "answer": "Paris Saint-Germain FC",
         "fact": "Paris Saint-Germain gewann 2025 in München das Finale gegen Inter Mailand und wurde erstmals Europapokalsieger der Meister.",
         "sources": [
           {
@@ -6461,7 +6805,7 @@
       {
         "id": "wx-2026-12-29-leicht-5",
         "level": "leicht",
-        "prompt": "Welcher Klub gewann 2017 das Champions-League-Finale gegen Juventus Turin und holte den dritten Titel in Folge?",
+        "prompt": "Welcher Klub gewann 2017 das Champions-League-Finale gegen Juventus Turin und holte damit den zweiten Titel in Folge?",
         "options": [
           "FC Barcelona",
           "Real Madrid",
@@ -6469,46 +6813,58 @@
           "FC Bayern München"
         ],
         "answer": "Real Madrid",
-        "fact": "Real Madrid schlug 2017 Juventus und war der erste Klub, der die Champions League dreimal in Folge gewann.",
+        "fact": "Real Madrid schlug 2017 Juventus in Cardiff und war der erste Klub, der den Champions-League-Titel erfolgreich verteidigte. Den dritten Titel in Folge holte Real erst 2018 in Kiew.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2016/17",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2016/17"
+            "title": "UEFA Champions League 2016/17",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2017/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 2017",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2017"
           }
         ]
       },
       {
         "id": "wx-2026-12-29-mittel-1",
         "level": "mittel",
-        "prompt": "In welchem Stadion in der Nähe von Paris fand das Champions-League-Finale 2006 zwischen Barcelona und Arsenal statt?",
+        "prompt": "Welcher Trainer führte den FC Barcelona 2006 zum Champions-League-Sieg?",
         "options": [
-          "Stade de Reims",
-          "Stade de France",
-          "Parc des Princes",
-          "Orange Vélodrome"
+          "Pep Guardiola",
+          "Louis van Gaal",
+          "Frank Rijkaard",
+          "Johan Cruyff"
         ],
-        "answer": "Stade de France",
-        "fact": "Das Finale 2006 wurde im Stade de France in Saint-Denis ausgetragen.",
+        "answer": "Frank Rijkaard",
+        "fact": "Frank Rijkaard führte Barcelona 2006 in Paris zum Champions-League-Titel. Im Finale gegen Arsenal gewann Barça mit 2:1, nachdem Arsenal lange in Führung gelegen hatte.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2005/06",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2005/06"
+            "title": "UEFA: 2006 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2006/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 2006",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2006"
           }
         ]
       },
       {
         "id": "wx-2026-12-29-mittel-2",
         "level": "mittel",
-        "prompt": "In welchem Moskauer Stadion fand das Champions-League-Finale 2008 statt?",
+        "prompt": "Welcher Portugiese wurde in der Saison 2007/08 Torschützenkönig der Champions League und spielte für Manchester United?",
         "options": [
-          "Otkrytije-Arena",
-          "Luschniki-Stadion",
-          "Lokomotiv-Stadion",
-          "Dynamo-Stadion"
+          "Luís Figo",
+          "Rui Costa",
+          "Cristiano Ronaldo",
+          "Deco"
         ],
-        "answer": "Luschniki-Stadion",
-        "fact": "United und Chelsea standen sich 2008 in Luschniki gegenüber.",
+        "answer": "Cristiano Ronaldo",
+        "fact": "Cristiano Ronaldo war 2007/08 bester Torschütze der Champions League und gewann mit Manchester United das Finale in Moskau im Elfmeterschießen gegen Chelsea.",
         "sources": [
+          {
+            "title": "UEFA: 2007/08 Champions League",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2008/"
+          },
           {
             "title": "Wikipedia: UEFA Champions League 2007/08",
             "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2007/08"
@@ -6537,19 +6893,23 @@
       {
         "id": "wx-2026-12-29-mittel-4",
         "level": "mittel",
-        "prompt": "Welcher Klub gewann 2015 in Berlin das Champions-League-Finale gegen Juventus Turin?",
+        "prompt": "Wer erzielte 2015 im Champions-League-Finale von Berlin das 1:0 für den FC Barcelona?",
         "options": [
-          "Atlético Madrid",
-          "FC Barcelona",
-          "FC Bayern München",
-          "Real Madrid"
+          "Lionel Messi",
+          "Luis Suárez",
+          "Neymar",
+          "Ivan Rakitić"
         ],
-        "answer": "FC Barcelona",
-        "fact": "Barcelona gewann 2015 in Berlin mit 3:1 gegen Juventus.",
+        "answer": "Ivan Rakitić",
+        "fact": "Ivan Rakitić traf bereits in der 4. Minute nach einer Kombination über Andrés Iniesta zum 1:0. Barcelona gewann das Finale gegen Juventus am Ende mit 3:1.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2014/15",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2014/15"
+            "title": "UEFA: Rakitić on Berlin final goal",
+            "url": "https://www.uefa.com/uefachampionsleague/news/0224-0e917d0de061-9772fb442cd8-1000--my-magic-moment-rakitic-on-berlin-final-goal/"
+          },
+          {
+            "title": "UEFA: 2015 final report",
+            "url": "https://www.uefa.com/uefachampionsleague/news/0252-0cd2c6a4864d-8c8d00efd1bd-1000/"
           }
         ]
       },
@@ -6575,19 +6935,23 @@
       {
         "id": "wx-2026-12-29-schwer-1",
         "level": "schwer",
-        "prompt": "Mit welchem Ergebnis gewann Paris Saint-Germain 2025 das Champions-League-Finale gegen Inter Mailand?",
+        "prompt": "Welcher Klub verteidigte 2026 in Budapest seinen Champions-League-Titel im Elfmeterschießen gegen Arsenal?",
         "options": [
-          "4:1",
-          "2:0",
-          "3:0",
-          "5:0"
+          "Real Madrid",
+          "FC Bayern München",
+          "Paris Saint-Germain",
+          "Inter Mailand"
         ],
-        "answer": "5:0",
-        "fact": "PSG gewann am 31. Mai 2025 in München mit 5:0, der höchste Finalsieg in der Geschichte des Wettbewerbs.",
+        "answer": "Paris Saint-Germain",
+        "fact": "Am 30. Mai 2026 gewann Paris Saint-Germain im Puskás-Aréna in Budapest das Finale gegen Arsenal im Elfmeterschießen mit 4:3, nach 1:1 nach Verlängerung (Tor von Kai Havertz, Ausgleich per Elfmeter durch Ousmane Dembélé). Es war die erfolgreiche Titelverteidigung nach dem ersten Sieg 2025.",
         "sources": [
           {
-            "title": "UEFA: Paris win Champions League",
-            "url": "https://www.uefa.com/uefachampionsleague/news/0299-1de417608530-15b01ff7b150-1000--paris-win-champions-league-desire-doue-double-helps-secure/"
+            "title": "UEFA: Paris retain Champions League 2026",
+            "url": "https://www.uefa.com/uefachampionsleague/news/02a5-20c02e59f219-15e92acdc717-1000--paris-retain-champions-league-holders-edge-arsenal-on-pena/"
+          },
+          {
+            "title": "ESPN: PSG retain Champions League after beating Arsenal on penalties",
+            "url": "https://www.espn.com/soccer/"
           }
         ]
       },
@@ -6616,7 +6980,7 @@
         "prompt": "Mit welchem Ergebnis gewann der AC Mailand 1994 in Athen das Landesmeister-Finale gegen den FC Barcelona?",
         "options": [
           "4:0",
-          "2:1",
+          "2:1 nach Verlängerung",
           "1:0",
           "3:0"
         ],
@@ -6632,38 +6996,46 @@
       {
         "id": "wx-2026-12-29-schwer-4",
         "level": "schwer",
-        "prompt": "In welcher Stadt fand 2014 das Champions-League-Finale zwischen Real Madrid und Atlético Madrid statt?",
+        "prompt": "Wer erzielte 2013 im Champions-League-Finale von Wembley den Siegtreffer für den FC Bayern München?",
         "options": [
-          "Madrid",
-          "Berlin",
-          "Mailand",
-          "Lissabon"
+          "Thomas Müller",
+          "Mario Mandžukić",
+          "Arjen Robben",
+          "Franck Ribéry"
         ],
-        "answer": "Lissabon",
-        "fact": "Das Finale 2014 wurde im Estádio da Luz in Lissabon ausgetragen.",
+        "answer": "Arjen Robben",
+        "fact": "Bayern führte durch Mario Mandžukić, Dortmund glich durch İlkay Gündoğan per Elfmeter aus. In der 89. Minute erzielte Arjen Robben das 2:1 für den FC Bayern.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2013/14",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2013/14"
+            "title": "UEFA: 2013 final",
+            "url": "https://www.uefa.com/uefachampionsleague/history/seasons/2013/"
+          },
+          {
+            "title": "Wikipedia: UEFA-Champions-League-Finale 2013",
+            "url": "https://de.wikipedia.org/wiki/UEFA-Champions-League-Finale_2013"
           }
         ]
       },
       {
         "id": "wx-2026-12-29-schwer-5",
         "level": "schwer",
-        "prompt": "Welcher Trainer führte den AC Mailand 1994 zum 4:0 im Landesmeister-Finale gegen Barcelona?",
+        "prompt": "Wer erzielte 1994 die beiden ersten Tore für den AC Mailand im Champions-League-Finale gegen Barcelona?",
         "options": [
-          "Nereo Rocco",
-          "Carlo Ancelotti",
-          "Fabio Capello",
-          "Arrigo Sacchi"
+          "Dejan Savićević",
+          "Marcel Desailly",
+          "Daniele Massaro",
+          "Franco Baresi"
         ],
-        "answer": "Fabio Capello",
-        "fact": "Fabio Capello war 1994 Trainer des AC Mailand.",
+        "answer": "Daniele Massaro",
+        "fact": "Daniele Massaro traf in der 22. und 45. Minute zum 2:0. Dejan Savićević und Marcel Desailly erhöhten nach der Pause auf 4:0 in Athen.",
         "sources": [
           {
-            "title": "Wikipedia: Fabio Capello",
-            "url": "https://de.wikipedia.org/wiki/Fabio_Capello"
+            "title": "UEFA: 1993/94 Massaro leads Milan rout",
+            "url": "https://www.uefa.com/uefachampionsleague/news/0253-0d03f82dda57-672859abc63f-1000--1993-94-massaro-leads-milan-rout/"
+          },
+          {
+            "title": "UEFA: 1994 final report",
+            "url": "https://www.uefa.com/uefachampionsleague/news/01e8-0e7500aa6700-4fe71b1809c0-1000--1993-94-ac-milan-4-0-fc-barcelona-report/"
           }
         ]
       }
@@ -6716,7 +7088,7 @@
         "prompt": "In welchem Jahr wurde der Elfmeter in die Spielregeln aufgenommen?",
         "options": [
           "1891",
-          "1925",
+          "im Jahr 1925",
           "1863",
           "1904"
         ],
@@ -6740,30 +7112,38 @@
           "Gianluca Pagliuca"
         ],
         "answer": "Gianluigi Buffon",
-        "fact": "Buffon hütete 2006 das Tor der italienischen Weltmeister und parierte im Finale im Elfmeterschießen.",
+        "fact": "Buffon hütete 2006 das Tor der italienischen Weltmeister und war Kapitän im Finale. Italien kassierte im Turnier nur zwei Gegentore (Eigentor von Cristian Zaccardo sowie Zinédine Zidanes Elfmeter im Finale). Im Endspiel-Elfmeterschießen parierte Buffon keinen Schuss; David Trezeguets Schuss sprang von der Latte.",
         "sources": [
           {
-            "title": "Wikipedia: Gianluigi Buffon",
-            "url": "https://de.wikipedia.org/wiki/Gianluigi_Buffon"
+            "title": "FIFA: 2006 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/2006germany"
+          },
+          {
+            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 2006",
+            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_2006"
           }
         ]
       },
       {
         "id": "wx-2026-12-30-leicht-5",
         "level": "leicht",
-        "prompt": "In welcher mexikanischen Stadt hielt Gordon Banks 1970 seine berühmte Parade gegen Pelé?",
+        "prompt": "Welcher englische Stürmer erzielte 1966 im WM-Finale einen Hattrick?",
         "options": [
-          "Guadalajara",
-          "Mexiko-Stadt",
-          "Monterrey",
-          "Puebla"
+          "Bobby Charlton",
+          "Geoff Hurst",
+          "Roger Hunt",
+          "Martin Peters"
         ],
-        "answer": "Guadalajara",
-        "fact": "Das Spiel Brasilien gegen England fand im Estadio Jalisco in Guadalajara statt.",
+        "answer": "Geoff Hurst",
+        "fact": "Geoff Hurst erzielte im Finale 1966 in Wembley drei Tore beim 4:2 nach Verlängerung gegen die Bundesrepublik Deutschland. Es war der erste Hattrick in einem WM-Finale.",
         "sources": [
           {
-            "title": "Wikipedia: Gordon Banks",
-            "url": "https://de.wikipedia.org/wiki/Gordon_Banks"
+            "title": "FIFA: 1966 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1966england"
+          },
+          {
+            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 1966",
+            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_1966"
           }
         ]
       },
@@ -6778,30 +7158,38 @@
           "Ebenezer Cobb Morley"
         ],
         "answer": "William McCrum",
-        "fact": "William McCrum vom Milford FC gilt als Urheber des Elfmeter-Vorschlags.",
+        "fact": "William McCrum vom Milford Everton F.C. in Irland gilt als Urheber des Elfmeter-Vorschlags in den 1890er-Jahren.",
         "sources": [
           {
             "title": "Wikipedia: William McCrum",
-            "url": "https://de.wikipedia.org/wiki/William_McCrum"
+            "url": "https://en.wikipedia.org/wiki/William_McCrum"
+          },
+          {
+            "title": "Irish FA / historical notes on the penalty kick",
+            "url": "https://www.irishfa.com/"
           }
         ]
       },
       {
         "id": "wx-2026-12-30-mittel-2",
         "level": "mittel",
-        "prompt": "Aus welchem Land stammte William McCrum, der den Elfmeter vorschlug?",
+        "prompt": "In welchem Land wurde 1888 die erste professionelle Fußball-Liga gegründet?",
         "options": [
-          "Irland",
-          "England",
           "Schottland",
+          "England",
+          "Irland",
           "Wales"
         ],
-        "answer": "Irland",
-        "fact": "McCrum kam aus Milford in der irischen Grafschaft Armagh.",
+        "answer": "England",
+        "fact": "Die Football League wurde 1888 in England gegründet und war die erste professionelle Fußballliga der Welt.",
         "sources": [
           {
-            "title": "Wikipedia: William McCrum",
-            "url": "https://de.wikipedia.org/wiki/William_McCrum"
+            "title": "Wikipedia: Football League",
+            "url": "https://de.wikipedia.org/wiki/Football_League"
+          },
+          {
+            "title": "The FA / league history",
+            "url": "https://www.thefa.com/"
           }
         ]
       },
@@ -6810,7 +7198,7 @@
         "level": "mittel",
         "prompt": "In welchem Jahr wurde die Abseitsregel so geändert, dass nur noch zwei statt drei gegnerische Spieler zwischen Angreifer und Tor stehen müssen?",
         "options": [
-          "1891",
+          "im Jahr 1891",
           "1920",
           "1925",
           "1904"
@@ -6865,19 +7253,23 @@
       {
         "id": "wx-2026-12-30-schwer-1",
         "level": "schwer",
-        "prompt": "Gegen wen hielt Edwin van der Sar 2008 den entscheidenden Elfmeter im Champions-League-Finale?",
+        "prompt": "Welcher deutsche Torhüter hielt 2006 im WM-Viertelfinale gegen Argentinien zwei Elfmeter im Elfmeterschießen?",
         "options": [
-          "Didier Drogba",
-          "Frank Lampard",
-          "John Terry",
-          "Nicolas Anelka"
+          "Oliver Kahn",
+          "Jens Lehmann",
+          "Manuel Neuer",
+          "Andreas Köpke"
         ],
-        "answer": "Nicolas Anelka",
-        "fact": "Anelka schoss den letzten Elfmeter; van der Sar parierte. John Terry war zuvor ausgerutscht.",
+        "answer": "Jens Lehmann",
+        "fact": "Im Viertelfinale 2006 in Berlin hielt Jens Lehmann im Elfmeterschießen gegen Argentinien die Schüsse von Ayala und Cambiasso. Er hatte sich zuvor Notizen zu den Schützen gemacht.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2007/08",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2007/08"
+            "title": "FIFA: 2006 Germany vs Argentina",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/2006germany"
+          },
+          {
+            "title": "Wikipedia: Fußball-Weltmeisterschaft 2006",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2006"
           }
         ]
       },
@@ -6903,57 +7295,69 @@
       {
         "id": "wx-2026-12-30-schwer-3",
         "level": "schwer",
-        "prompt": "Vor der Regeländerung 1925 mussten wie viele gegnerische Spieler zwischen Angreifer und Torlinie stehen, damit kein Abseits vorlag?",
+        "prompt": "In welchem Jahr führte die FIFA die Rückpassregel ein, nach der der Torhüter einen absichtlichen Rückpass nicht mehr mit der Hand aufnehmen darf?",
         "options": [
-          "vier",
-          "drei",
-          "zwei",
-          "einer"
+          "im Jahr 1986",
+          "1990",
+          "1992",
+          "1994"
         ],
-        "answer": "drei",
-        "fact": "Bis 1925 galten drei gegnerische Spieler als Grenze; danach reichten zwei.",
+        "answer": "1992",
+        "fact": "Die Rückpassregel trat 1992 in Kraft. Sie sollte das bewusste Zeitspiel durch Rückpässe zum Torhüter einschränken und das Spiel beschleunigen.",
         "sources": [
           {
-            "title": "Wikipedia: Abseitsregel",
-            "url": "https://de.wikipedia.org/wiki/Abseitsregel"
+            "title": "IFAB: Laws history – back-pass rule",
+            "url": "https://www.theifab.com/"
+          },
+          {
+            "title": "Wikipedia: Fußballregeln",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fballregeln"
           }
         ]
       },
       {
         "id": "wx-2026-12-30-schwer-4",
         "level": "schwer",
-        "prompt": "Welcher englische Verteidiger rutschte 2008 im Elfmeterschießen des Champions-League-Finales aus und traf den Pfosten?",
+        "prompt": "Welcher niederländische Torhüter wurde 2014 im WM-Viertelfinale gegen Costa Rica erst für das Elfmeterschießen eingewechselt und hielt zwei Schüsse?",
         "options": [
-          "John Terry",
-          "Frank Lampard",
-          "Nemanja Vidić",
-          "Rio Ferdinand"
+          "Edwin van der Sar",
+          "Maarten Stekelenburg",
+          "Tim Krul",
+          "Jasper Cillessen"
         ],
-        "answer": "John Terry",
-        "fact": "Terry rutschte beim Elfmeter aus, der Ball traf den Pfosten; kurz darauf hielt van der Sar gegen Anelka.",
+        "answer": "Tim Krul",
+        "fact": "Bondscoach Louis van Gaal wechselte Tim Krul unmittelbar vor dem Elfmeterschießen für Jasper Cillessen ein. Krul hielt zwei Elfmeter, die Niederlande gewannen und zogen ins Halbfinale ein.",
         "sources": [
           {
-            "title": "Wikipedia: UEFA Champions League 2007/08",
-            "url": "https://de.wikipedia.org/wiki/UEFA_Champions_League_2007/08"
+            "title": "FIFA: Netherlands vs Costa Rica 2014",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/2014brazil"
+          },
+          {
+            "title": "Wikipedia: Fußball-Weltmeisterschaft 2014",
+            "url": "https://de.wikipedia.org/wiki/Fu%C3%9Fball-Weltmeisterschaft_2014"
           }
         ]
       },
       {
         "id": "wx-2026-12-30-schwer-5",
         "level": "schwer",
-        "prompt": "In welchem Stadion in Guadalajara hielt Gordon Banks 1970 die Parade gegen Pelé?",
+        "prompt": "In welcher Stadt fand das WM-Finale 1970 zwischen Brasilien und Italien statt?",
         "options": [
-          "Estadio Azteca",
-          "Estadio Jalisco",
-          "Estadio Cuauhtémoc",
-          "Estadio Tecnológico"
+          "Guadalajara",
+          "Puebla",
+          "Mexiko-Stadt",
+          "León"
         ],
-        "answer": "Estadio Jalisco",
-        "fact": "Brasilien und England standen sich 1970 im Estadio Jalisco gegenüber.",
+        "answer": "Mexiko-Stadt",
+        "fact": "Das Finale 1970 wurde im Estadio Azteca in Mexiko-Stadt ausgetragen. Brasilien gewann 4:1 und erhielt den Jules-Rimet-Pokal endgültig.",
         "sources": [
           {
-            "title": "Wikipedia: Estadio Jalisco",
-            "url": "https://de.wikipedia.org/wiki/Estadio_Jalisco"
+            "title": "FIFA: 1970 World Cup final",
+            "url": "https://www.fifa.com/en/tournaments/mens/worldcup/1970mexico"
+          },
+          {
+            "title": "Wikipedia: Finale der Fußball-Weltmeisterschaft 1970",
+            "url": "https://de.wikipedia.org/wiki/Finale_der_Fu%C3%9Fball-Weltmeisterschaft_1970"
           }
         ]
       }
@@ -6986,12 +7390,12 @@
         "level": "leicht",
         "prompt": "Welcher uruguayische Klub gewann 1960 die erste Copa Libertadores?",
         "options": [
-          "Peñarol Montevideo",
+          "Club Atlético Peñarol",
           "Boca Juniors",
           "FC Santos",
           "Nacional Montevideo"
         ],
-        "answer": "Peñarol Montevideo",
+        "answer": "Club Atlético Peñarol",
         "fact": "Peñarol gewann 1960 die erste Auflage und traf anschließend im Weltpokal auf Real Madrid.",
         "sources": [
           {
@@ -7003,16 +7407,20 @@
       {
         "id": "wx-2026-12-31-leicht-3",
         "level": "leicht",
-        "prompt": "In welchem Jahr wurde die Copa Libertadores erstmals ausgetragen?",
+        "prompt": "Welches Land ist die Heimat der Klubs Peñarol und Nacional, zweier Rekordsieger der Copa Libertadores?",
         "options": [
-          "1964",
-          "1960",
-          "1971",
-          "1955"
+          "Argentinien",
+          "Brasilien",
+          "Paraguay",
+          "Uruguay"
         ],
-        "answer": "1960",
-        "fact": "Die erste Saison der Copa Libertadores war 1960.",
+        "answer": "Uruguay",
+        "fact": "Peñarol und Nacional kommen aus Montevideo in Uruguay. Beide Klubs gehören zu den historisch erfolgreichsten Teams der Copa Libertadores.",
         "sources": [
+          {
+            "title": "CONMEBOL Libertadores",
+            "url": "https://www.conmebol.com/"
+          },
           {
             "title": "Wikipedia: Copa Libertadores",
             "url": "https://de.wikipedia.org/wiki/Copa_Libertadores"
@@ -7155,38 +7563,46 @@
       {
         "id": "wx-2026-12-31-schwer-1",
         "level": "schwer",
-        "prompt": "In welcher Stadt ist der paraguayische Klub Olimpia beheimatet, der 1979 die Copa Libertadores gewann?",
+        "prompt": "Welcher ecuadorianische Klub gewann 2008 die Copa Libertadores?",
         "options": [
-          "Montevideo",
-          "Lima",
-          "Buenos Aires",
-          "Asunción"
+          "Barcelona SC Guayaquil",
+          "Emelec",
+          "LDU Quito (Liga de Quito)",
+          "Independiente del Valle"
         ],
-        "answer": "Asunción",
-        "fact": "Club Olimpia ist in der paraguayischen Hauptstadt Asunción ansässig.",
+        "answer": "LDU Quito (Liga de Quito)",
+        "fact": "Liga Deportiva Universitaria de Quito (LDU Quito) gewann 2008 als erster ecuadorianischer Klub die Copa Libertadores, im Finale gegen Fluminense nach Elfmeterschießen.",
         "sources": [
           {
-            "title": "Wikipedia: Club Olimpia",
-            "url": "https://de.wikipedia.org/wiki/Club_Olimpia"
+            "title": "CONMEBOL Libertadores 2008",
+            "url": "https://www.conmebol.com/"
+          },
+          {
+            "title": "Wikipedia: Copa Libertadores 2008",
+            "url": "https://de.wikipedia.org/wiki/Copa_Libertadores_2008"
           }
         ]
       },
       {
         "id": "wx-2026-12-31-schwer-2",
         "level": "schwer",
-        "prompt": "Welcher chilenische Klub stand 1981 im Finale der Copa Libertadores gegen Flamengo?",
+        "prompt": "Welcher uruguayische Klub gewann 1982 den Weltpokal gegen Aston Villa?",
         "options": [
-          "Cobreloa",
-          "Universidad de Chile",
-          "Universidad Católica",
-          "Colo-Colo"
+          "Nacional Montevideo",
+          "Club Atlético Peñarol",
+          "Defensor Sporting",
+          "Danubio FC"
         ],
-        "answer": "Cobreloa",
-        "fact": "Cobreloa aus Calama unterlag Flamengo 1981 im Endspiel.",
+        "answer": "Club Atlético Peñarol",
+        "fact": "Peñarol gewann am 12. Dezember 1982 in Tokio den Weltpokal mit 2:0 gegen den englischen Landesmeister Aston Villa.",
         "sources": [
           {
-            "title": "Wikipedia: Copa Libertadores 1981",
-            "url": "https://de.wikipedia.org/wiki/Copa_Libertadores_1981"
+            "title": "RSSSF: Intercontinental Club Cup 1982",
+            "url": "https://www.rsssf.org/tablesi/intconclub82.html"
+          },
+          {
+            "title": "Wikipedia: Weltpokal 1982",
+            "url": "https://de.wikipedia.org/wiki/Weltpokal_(Vereinsfu%C3%9Fball)"
           }
         ]
       },
@@ -7234,7 +7650,7 @@
         "prompt": "Welcher brasilianische Klub gewann 1992 und 1993 hintereinander die Copa Libertadores?",
         "options": [
           "FC São Paulo",
-          "CR Flamengo",
+          "der CR Flamengo",
           "FC Santos",
           "SE Palmeiras"
         ],

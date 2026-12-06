@@ -82,4 +82,30 @@ describe("Weihnachts-Special question bank", () => {
       }
     }
   });
+
+  it("keeps the share of items where the correct option is uniquely longest around 25%", () => {
+    let unique = 0;
+    let amongLongest = 0;
+    let total = 0;
+    for (const day of bank) {
+      for (const q of day.questions) {
+        total += 1;
+        const lengths = q.options.map((option) => option.length);
+        const longest = Math.max(...lengths);
+        if (q.answer.length === longest) {
+          amongLongest += 1;
+          if (lengths.filter((length) => length === longest).length === 1) {
+            unique += 1;
+          }
+        }
+      }
+    }
+    expect(total).toBe(375);
+    const share = unique / total;
+    expect(share).toBeGreaterThanOrEqual(0.2);
+    expect(share).toBeLessThanOrEqual(0.3);
+    // Ties should be rare, so "correct is among the longest" stays close to the unique share.
+    expect(amongLongest / total).toBeLessThanOrEqual(0.35);
+  });
+
 });
