@@ -1,13 +1,24 @@
 import { test, expect, type Page } from "@playwright/test";
 import path from "node:path";
-import { mkdirSync } from "node:fs";
+import { mkdirSync, accessSync, constants } from "node:fs";
 
-const OUT = "/workspace/einstein/julespesial";
+const PREFERRED_OUT = "/workspace/einstein/julespesial";
 const FROZEN = "2026-12-15T12:00:00+01:00";
 
+function shotDir() {
+  try {
+    mkdirSync(PREFERRED_OUT, { recursive: true });
+    accessSync(PREFERRED_OUT, constants.W_OK);
+    return PREFERRED_OUT;
+  } catch {
+    const fallback = path.join(process.cwd(), "test-results", "weihnachts-shots");
+    mkdirSync(fallback, { recursive: true });
+    return fallback;
+  }
+}
+
 function shot(name: string, project: string) {
-  mkdirSync(OUT, { recursive: true });
-  return path.join(OUT, `${name}-${project}.png`);
+  return path.join(shotDir(), `${name}-${project}.png`);
 }
 
 function hub() {
