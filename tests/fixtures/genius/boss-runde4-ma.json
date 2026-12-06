@@ -1,0 +1,107 @@
+[
+ {
+  "id": "tq-huub-stevens-7",
+  "prompt": "In welchem Jahr gewann Huub Stevens mit FC Schalke 04 den DFB-Pokal?",
+  "answer": "2001",
+  "klasse": "a",
+  "coach": "Huub Stevens",
+  "group": "cup",
+  "true_years": [
+   2001,
+   2002
+  ]
+ },
+ {
+  "id": "tq-lucien-favre-6",
+  "prompt": "In welchem Jahr gewann Lucien Favre mit FC Zürich die Schweizer Meisterschaft?",
+  "answer": "2006",
+  "klasse": "a",
+  "coach": "Lucien Favre",
+  "group": "league",
+  "true_years": [
+   2006,
+   2007
+  ]
+ },
+ {
+  "id": "tq-jose-mourinho-20",
+  "prompt": "In welchem Jahr gewann José Mourinho mit FC Porto die Meisterschaft?",
+  "answer": "2003",
+  "klasse": "a",
+  "coach": "José Mourinho",
+  "group": "league",
+  "true_years": [
+   2003,
+   2004
+  ]
+ },
+ {
+  "id": "tq-jose-mourinho-53",
+  "prompt": "In welchem Jahr gewann José Mourinho mit Inter Mailand die Meisterschaft?",
+  "answer": "2009",
+  "klasse": "a",
+  "coach": "José Mourinho",
+  "group": "league",
+  "true_years": [
+   2009,
+   2010
+  ]
+ },
+ {
+  "id": "tq-luiz-felipe-scolari-3",
+  "prompt": "In welchem Jahr gewann Luiz Felipe Scolari mit Guangzhou Evergrande die Meisterschaft?",
+  "answer": "2016",
+  "klasse": "a",
+  "coach": "Luiz Felipe Scolari",
+  "group": "league",
+  "true_years": [
+   2015,
+   2016,
+   2017
+  ]
+ },
+ {
+  "id": "tq-carlo-ancelotti-41",
+  "prompt": "In welchem Jahr gewann Carlo Ancelotti mit AC Mailand den Supercup?",
+  "answer": "2004",
+  "klasse": "b",
+  "coach": "Carlo Ancelotti",
+  "group": "sc",
+  "true_years": [
+   2004
+  ]
+ },
+ {
+  "id": "tq-vicente-del-bosque-13",
+  "prompt": "In welchem Jahr gewann Vicente del Bosque mit Real Madrid den Supercup?",
+  "answer": "2001",
+  "klasse": "b",
+  "coach": "Vicente del Bosque",
+  "group": "sc",
+  "true_years": [
+   2001
+  ]
+ },
+ {
+  "id": "tq-arrigo-sacchi-9",
+  "prompt": "In welchem Jahr gewann Arrigo Sacchi mit AC Mailand den Supercup?",
+  "answer": "1988",
+  "klasse": "b",
+  "coach": "Arrigo Sacchi",
+  "group": "sc",
+  "true_years": [
+   1988
+  ]
+ },
+ {
+  "id": "tq-brian-clough-20",
+  "prompt": "In welchem Jahr gewann Brian Clough mit Nottingham Forest den Supercup?",
+  "answer": "1978",
+  "klasse": "b",
+  "coach": "Brian Clough",
+  "group": "sc",
+  "true_years": [
+   1978
+  ]
+ }
+]

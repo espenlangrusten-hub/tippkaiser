@@ -1,0 +1,42 @@
+{{Infobox Fußballspieler
+| mw                  = w
+| kurzname            = 
+| bildname            = 2023-07-03 Fussball, Frauen, Deutsche Nationalmannschaft, Media Day 1DX 6680 by Stepro-2.jpg
+| bildunterschrift    = Martina Voss-Tecklenburg (2023)
+| langname            = 
+| geburtsname         = Martina Voss
+| geburtstag          = [[22. Dezember]] [[1967]] ({{Alter|1967|12|22}} Jahre)
+| geburtsort          = [[Duisburg]]
+| geburtsland         = [[Deutschland]]
+| größe               = 168 cm
+| position            = [[Mittelfeldspieler|Mittelfeld]], [[Stürmer (Fußball)|Sturm]]
+| jugendvereine_tabelle = 
+| vereine_tabelle = 
+{{Team-Station|1982–1989|[[KBC Duisburg]]|}}
+{{Team-Station|1989–1994|[[TSV Siegen]]|}}
+{{Team-Station|1994–2003|[[FCR 2001 Duisburg]]|mind. 41 (11)}}
+| nationalmannschaft_tabelle = 
+{{Team-Station|1984–2000|[[Deutsche Fußballnationalmannschaft der Frauen|Deutschland]]|125 (27)}}
+| trainer_tabelle = 
+{{Team-Station|2008–2011|FCR 2001 Duisburg}}
+{{Team-Station|2011–2012|[[FF USV Jena]]}}
+{{Team-Station|2012–2018|[[Schweizer Fussballnationalmannschaft der Frauen|Schweiz]]}}
+{{Team-Station|2012–2016|Credit Suisse Academy}}
+{{Team-Station|2018–2023|[[Deutsche Fußballnationalmannschaft der Frauen|Deutschland]]}}
+{{Team-Station|2026–|[[FC Zürich Frauen|FC Zürich]]}}
+}}
+
+== Erfolge ==
+; als Spielerin
+* 6 × Deutsche Meisterin: 1985, 1990, [[Fußball-Bundesliga 1990/91 (Frauen)|1991]], [[Fußball-Bundesliga 1991/92 (Frauen)|1992]], [[Fußball-Bundesliga 1993/94 (Frauen)|1994]], [[Fußball-Bundesliga 2000/01 (Frauen)|2000]]
+* 4 × Deutsche Pokalsiegerin: [[DFB-Pokal 1982/83 (Frauen)|1983]], [[DFB-Pokal 1988/89 (Frauen)|1989]], [[DFB-Pokal 1992/93 (Frauen)|1993]], [[DFB-Pokal 1997/98 (Frauen)|1998]]
+* 4 × Europameisterin: [[Fußball-Europameisterschaft der Frauen 1989|1989]], [[Fußball-Europameisterschaft der Frauen 1991|1991]], [[Fußball-Europameisterschaft der Frauen 1995|1995]] und [[Fußball-Europameisterschaft der Frauen 1997|1997]]
+* Vizeweltmeisterin [[Fußball-Weltmeisterschaft der Frauen 1995|1995]]
+
+; als Trainerin
+* DFB-Pokalsiegerin [[DFB-Pokal 2008/09 (Frauen)|2009]] und [[DFB-Pokal 2009/10 (Frauen)|2010]]
+* UEFA-Women’s-Cup-Siegerin [[UEFA Women’s Cup 2008/09|2009]]
+* Qualifikation zur [[Fußball-Weltmeisterschaft der Frauen 2015]] mit der Schweiz
+* Qualifikation zur [[Fußball-Europameisterschaft der Frauen 2017]] mit der Schweiz
+* [[Fußball-Europameisterschaft der Frauen 2022|Vizeeuropameisterin 2022]] mit Deutschland
+* Qualifikation zur [[Fußball-Weltmeisterschaft der Frauen 2023]] mit Deutschland

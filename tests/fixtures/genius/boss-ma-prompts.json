@@ -1,0 +1,2347 @@
+[
+  {
+    "id": "tq-aime-jacquet-1",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2001 mit als Verbandsverantwortlicher den Pokal?",
+    "answer": "Aimé Jacquet",
+    "fact": "2001 gewann Aimé Jacquet mit als Verbandsverantwortlicher den Pokal."
+  },
+  {
+    "id": "tq-aime-jacquet-2",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Aimé Jacquet 2001 den Pokal?",
+    "answer": "als Verbandsverantwortlicher",
+    "fact": "2001 gewann Aimé Jacquet mit als Verbandsverantwortlicher den Pokal."
+  },
+  {
+    "id": "tq-aime-jacquet-3",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Aimé Jacquet mit als Verbandsverantwortlicher den Pokal?",
+    "answer": "2001",
+    "fact": "2001 gewann Aimé Jacquet mit als Verbandsverantwortlicher den Pokal."
+  },
+  {
+    "id": "tq-aime-jacquet-4",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2003 mit als Verbandsverantwortlicher den Pokal?",
+    "answer": "Aimé Jacquet",
+    "fact": "2003 gewann Aimé Jacquet mit als Verbandsverantwortlicher den Pokal."
+  },
+  {
+    "id": "tq-aime-jacquet-5",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Aimé Jacquet 2003 den Pokal?",
+    "answer": "als Verbandsverantwortlicher",
+    "fact": "2003 gewann Aimé Jacquet mit als Verbandsverantwortlicher den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-27",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1980 mit Schottland die Meisterschaft?",
+    "answer": "Alex Ferguson",
+    "fact": "1980 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-28",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1980 die Meisterschaft?",
+    "answer": "Schottland",
+    "fact": "1980 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-29",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Alex Ferguson mit Schottland die Meisterschaft?",
+    "answer": "1980",
+    "fact": "1980 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-30",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1984 mit Schottland die Meisterschaft?",
+    "answer": "Alex Ferguson",
+    "fact": "1984 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-31",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1984 die Meisterschaft?",
+    "answer": "Schottland",
+    "fact": "1984 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-32",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1985 mit Schottland die Meisterschaft?",
+    "answer": "Alex Ferguson",
+    "fact": "1985 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-33",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1985 die Meisterschaft?",
+    "answer": "Schottland",
+    "fact": "1985 gewann Alex Ferguson mit Schottland die Meisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-34",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1982 mit Schottland den Pokal?",
+    "answer": "Alex Ferguson",
+    "fact": "1982 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-35",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1982 den Pokal?",
+    "answer": "Schottland",
+    "fact": "1982 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-36",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Alex Ferguson mit Schottland den Pokal?",
+    "answer": "1982",
+    "fact": "1982 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-37",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1983 mit Schottland den Pokal?",
+    "answer": "Alex Ferguson",
+    "fact": "1983 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-38",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1984 mit Schottland den Pokal?",
+    "answer": "Alex Ferguson",
+    "fact": "1984 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-39",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1984 den Pokal?",
+    "answer": "Schottland",
+    "fact": "1984 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-40",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1986 mit Schottland den Pokal?",
+    "answer": "Alex Ferguson",
+    "fact": "1986 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-41",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1986 den Pokal?",
+    "answer": "Schottland",
+    "fact": "1986 gewann Alex Ferguson mit Schottland den Pokal."
+  },
+  {
+    "id": "tq-alex-ferguson-42",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1986 mit Schottland den Ligapokal?",
+    "answer": "Alex Ferguson",
+    "fact": "1986 gewann Alex Ferguson mit Schottland den Ligapokal."
+  },
+  {
+    "id": "tq-alex-ferguson-43",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1986 den Ligapokal?",
+    "answer": "Schottland",
+    "fact": "1986 gewann Alex Ferguson mit Schottland den Ligapokal."
+  },
+  {
+    "id": "tq-alex-ferguson-44",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Alex Ferguson mit Schottland den Ligapokal?",
+    "answer": "1986",
+    "fact": "1986 gewann Alex Ferguson mit Schottland den Ligapokal."
+  },
+  {
+    "id": "tq-bob-paisley-16",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1981 mit ab 2018 den Europapokal der Landesmeister?",
+    "answer": "Bob Paisley",
+    "fact": "1981 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-bob-paisley-17",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Bob Paisley 1981 den Europapokal der Landesmeister?",
+    "answer": "ab 2018",
+    "fact": "1981 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-bob-paisley-18",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister?",
+    "answer": "1981",
+    "fact": "1981 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-bob-paisley-19",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2014 mit ab 2018 den Europapokal der Landesmeister?",
+    "answer": "Bob Paisley",
+    "fact": "2014 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-bob-paisley-20",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Bob Paisley 2014 den Europapokal der Landesmeister?",
+    "answer": "ab 2018",
+    "fact": "2014 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-bob-paisley-21",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2022 mit ab 2018 den Europapokal der Landesmeister?",
+    "answer": "Bob Paisley",
+    "fact": "2022 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-bob-paisley-22",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Bob Paisley 2022 den Europapokal der Landesmeister?",
+    "answer": "ab 2018",
+    "fact": "2022 gewann Bob Paisley mit ab 2018 den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-jose-mourinho-45",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2012 mit englisch die Meisterschaft?",
+    "answer": "José Mourinho",
+    "fact": "2012 gewann José Mourinho mit englisch die Meisterschaft."
+  },
+  {
+    "id": "tq-jose-mourinho-46",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann José Mourinho 2012 die Meisterschaft?",
+    "answer": "englisch",
+    "fact": "2012 gewann José Mourinho mit englisch die Meisterschaft."
+  },
+  {
+    "id": "tq-jose-mourinho-47",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann José Mourinho mit englisch die Meisterschaft?",
+    "answer": "2012",
+    "fact": "2012 gewann José Mourinho mit englisch die Meisterschaft."
+  },
+  {
+    "id": "tq-jose-mourinho-48",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2012 mit abgerufen am 22. Mai 2012 die Meisterschaft?",
+    "answer": "José Mourinho",
+    "fact": "2012 gewann José Mourinho mit abgerufen am 22. Mai 2012 die Meisterschaft."
+  },
+  {
+    "id": "tq-juergen-klopp-29",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 2004 mit FC Liverpool den Aufstieg in die Bundesliga?",
+    "answer": "Jürgen Klopp",
+    "fact": "2004 gewann Jürgen Klopp mit FC Liverpool den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-juergen-klopp-30",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Jürgen Klopp 2004 den Aufstieg in die Bundesliga?",
+    "answer": "FC Liverpool",
+    "fact": "2004 gewann Jürgen Klopp mit FC Liverpool den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-juergen-klopp-31",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Jürgen Klopp mit FC Liverpool den Aufstieg in die Bundesliga?",
+    "answer": "2004",
+    "fact": "2004 gewann Jürgen Klopp mit FC Liverpool den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-peter-neururer-2",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1992 mit VfL Bochum den Aufstieg in die Bundesliga?",
+    "answer": "Peter Neururer",
+    "fact": "1992 gewann Peter Neururer mit VfL Bochum den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-peter-neururer-3",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Peter Neururer 1992 den Aufstieg in die Bundesliga?",
+    "answer": "VfL Bochum",
+    "fact": "1992 gewann Peter Neururer mit VfL Bochum den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-peter-neururer-4",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Peter Neururer mit VfL Bochum den Aufstieg in die Bundesliga?",
+    "answer": "1992",
+    "fact": "1992 gewann Peter Neururer mit VfL Bochum den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-15",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1983 mit Schweden die Meisterschaft?",
+    "answer": "Sven-Göran Eriksson",
+    "fact": "1983 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-16",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Sven-Göran Eriksson 1983 die Meisterschaft?",
+    "answer": "Schweden",
+    "fact": "1983 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-17",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Sven-Göran Eriksson mit Schweden die Meisterschaft?",
+    "answer": "1983",
+    "fact": "1983 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-18",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1984 mit Schweden die Meisterschaft?",
+    "answer": "Sven-Göran Eriksson",
+    "fact": "1984 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-19",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Sven-Göran Eriksson 1984 die Meisterschaft?",
+    "answer": "Schweden",
+    "fact": "1984 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-20",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1991 mit Schweden die Meisterschaft?",
+    "answer": "Sven-Göran Eriksson",
+    "fact": "1991 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-21",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Sven-Göran Eriksson 1991 die Meisterschaft?",
+    "answer": "Schweden",
+    "fact": "1991 gewann Sven-Göran Eriksson mit Schweden die Meisterschaft."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-22",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1983 mit Schweden den Pokal?",
+    "answer": "Sven-Göran Eriksson",
+    "fact": "1983 gewann Sven-Göran Eriksson mit Schweden den Pokal."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-23",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Sven-Göran Eriksson 1983 den Pokal?",
+    "answer": "Schweden",
+    "fact": "1983 gewann Sven-Göran Eriksson mit Schweden den Pokal."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-24",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Sven-Göran Eriksson mit Schweden den Pokal?",
+    "answer": "1983",
+    "fact": "1983 gewann Sven-Göran Eriksson mit Schweden den Pokal."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-25",
+    "class": "VEREIN",
+    "prompt": "Welcher Trainer gewann 1989 mit Schweden den Supercup?",
+    "answer": "Sven-Göran Eriksson",
+    "fact": "1989 gewann Sven-Göran Eriksson mit Schweden den Supercup."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-26",
+    "class": "VEREIN",
+    "prompt": "Mit welchem Verein gewann Sven-Göran Eriksson 1989 den Supercup?",
+    "answer": "Schweden",
+    "fact": "1989 gewann Sven-Göran Eriksson mit Schweden den Supercup."
+  },
+  {
+    "id": "tq-sven-goran-eriksson-27",
+    "class": "VEREIN",
+    "prompt": "In welchem Jahr gewann Sven-Göran Eriksson mit Schweden den Supercup?",
+    "answer": "1989",
+    "fact": "1989 gewann Sven-Göran Eriksson mit Schweden den Supercup."
+  },
+  {
+    "id": "tq-albert-batteux-1",
+    "class": "NATIONALTEAM",
+    "prompt": "Welcher Trainer gewann 1958 als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "Albert Batteux",
+    "fact": "1958 gewann Albert Batteux als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-albert-batteux-2",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Albert Batteux als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "1958",
+    "fact": "1958 gewann Albert Batteux als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-bobby-robson-1",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Bobby Robson als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "1990",
+    "fact": "1990 gewann Bobby Robson als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-enzo-bearzot-3",
+    "class": "NATIONALTEAM",
+    "prompt": "Welcher Trainer gewann 1993 als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "Enzo Bearzot",
+    "fact": "1993 gewann Enzo Bearzot als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-juergen-klinsmann-6",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Jürgen Klinsmann als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "1990",
+    "fact": "1990 gewann Jürgen Klinsmann als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-juergen-klinsmann-8",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Jürgen Klinsmann als Nationaltrainer die Europameisterschaft?",
+    "answer": "1996",
+    "fact": "1996 gewann Jürgen Klinsmann als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-lothar-matthaeus-3",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Lothar Matthäus als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "1990",
+    "fact": "1990 gewann Lothar Matthäus als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-lothar-matthaeus-4",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Lothar Matthäus als Nationaltrainer die Europameisterschaft?",
+    "answer": "1980",
+    "fact": "1980 gewann Lothar Matthäus als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-4",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Matthias Sammer als Nationaltrainer die Europameisterschaft?",
+    "answer": "1996",
+    "fact": "1996 gewann Matthias Sammer als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-steffi-jones-4",
+    "class": "NATIONALTEAM",
+    "prompt": "In welchem Jahr gewann Steffi Jones als Nationaltrainer die Europameisterschaft?",
+    "answer": "1997",
+    "fact": "1997 gewann Steffi Jones als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-alex-ferguson-45",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1994 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "1994 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-46",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1994 die Premier League?",
+    "answer": "Schottland",
+    "fact": "1994 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-48",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1996 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "1996 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-49",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1996 die Premier League?",
+    "answer": "Schottland",
+    "fact": "1996 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-50",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1997 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "1997 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-51",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1997 die Premier League?",
+    "answer": "Schottland",
+    "fact": "1997 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-52",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1999 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "1999 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-53",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1999 die Premier League?",
+    "answer": "Schottland",
+    "fact": "1999 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-54",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2000 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2000 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-55",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2000 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2000 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-56",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2003 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2003 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-57",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2003 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2003 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-58",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2007 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2007 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-59",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2007 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2007 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-60",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2008 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2008 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-61",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2008 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2008 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-62",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2009 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2009 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-63",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2009 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2009 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-64",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2011 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2011 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-65",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2011 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2011 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-66",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2013 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2013 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-67",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2013 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2013 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-68",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1993 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "1993 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-69",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 1993 die Premier League?",
+    "answer": "Schottland",
+    "fact": "1993 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-70",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2001 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2001 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-71",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2001 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2001 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-72",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2005 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2005 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-73",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2005 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2005 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-74",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2006 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2006 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-75",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2006 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2006 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-76",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2012 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2012 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-77",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2012 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2012 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-78",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2023 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2023 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-79",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2023 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2023 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-80",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2024 mit Schottland die Premier League?",
+    "answer": "Alex Ferguson",
+    "fact": "2024 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-alex-ferguson-81",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Alex Ferguson 2024 die Premier League?",
+    "answer": "Schottland",
+    "fact": "2024 gewann Alex Ferguson mit Schottland die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-55",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1997 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "1997 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-56",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 1997 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "1997 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-57",
+    "class": "AUSZEICHNUNG",
+    "prompt": "In welchem Jahr gewann Arsène Wenger mit AS Monaco die Premier League?",
+    "answer": "1997",
+    "fact": "1997 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-58",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2001 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2001 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-59",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2001 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2001 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-60",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2003 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2003 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-61",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2003 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2003 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-62",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 1998 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "1998 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-63",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 1998 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "1998 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-64",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2002 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2002 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-65",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2002 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2002 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-66",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2004 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2004 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-67",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2004 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2004 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-68",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2000 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2000 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-69",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2000 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2000 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-70",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2007 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2007 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-71",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2007 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2007 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-72",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2011 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2011 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-73",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2011 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2011 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-74",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2012 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2012 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-75",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2012 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2012 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-76",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2013 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2013 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-77",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2013 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2013 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-78",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2015 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2015 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-79",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2015 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2015 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-80",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2023 mit AS Monaco die Premier League?",
+    "answer": "Arsène Wenger",
+    "fact": "2023 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-arsene-wenger-81",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Arsène Wenger 2023 die Premier League?",
+    "answer": "AS Monaco",
+    "fact": "2023 gewann Arsène Wenger mit AS Monaco die Premier League."
+  },
+  {
+    "id": "tq-roberto-mancini-36",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2010 mit Katar die Premier League?",
+    "answer": "Roberto Mancini",
+    "fact": "2010 gewann Roberto Mancini mit Katar die Premier League."
+  },
+  {
+    "id": "tq-roberto-mancini-37",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Roberto Mancini 2010 die Premier League?",
+    "answer": "Katar",
+    "fact": "2010 gewann Roberto Mancini mit Katar die Premier League."
+  },
+  {
+    "id": "tq-roberto-mancini-38",
+    "class": "AUSZEICHNUNG",
+    "prompt": "In welchem Jahr gewann Roberto Mancini mit Katar die Premier League?",
+    "answer": "2010",
+    "fact": "2010 gewann Roberto Mancini mit Katar die Premier League."
+  },
+  {
+    "id": "tq-roberto-mancini-39",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Welcher Trainer gewann 2011 mit Katar die Premier League?",
+    "answer": "Roberto Mancini",
+    "fact": "2011 gewann Roberto Mancini mit Katar die Premier League."
+  },
+  {
+    "id": "tq-roberto-mancini-40",
+    "class": "AUSZEICHNUNG",
+    "prompt": "Mit welchem Verein gewann Roberto Mancini 2011 die Premier League?",
+    "answer": "Katar",
+    "fact": "2011 gewann Roberto Mancini mit Katar die Premier League."
+  },
+  {
+    "id": "tq-alexander-zorniger-1",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2014 mit RB Leipzig den Aufstieg in die Bundesliga?",
+    "answer": "Alexander Zorniger",
+    "fact": "2014 gewann Alexander Zorniger mit RB Leipzig den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-alexander-zorniger-2",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Alexander Zorniger 2014 den Aufstieg in die Bundesliga?",
+    "answer": "RB Leipzig",
+    "fact": "2014 gewann Alexander Zorniger mit RB Leipzig den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-alexander-zorniger-3",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Alexander Zorniger mit RB Leipzig den Aufstieg in die Bundesliga?",
+    "answer": "2014",
+    "fact": "2014 gewann Alexander Zorniger mit RB Leipzig den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-alexander-zorniger-4",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2013 mit RB Leipzig die Meisterschaft?",
+    "answer": "Alexander Zorniger",
+    "fact": "2013 gewann Alexander Zorniger mit RB Leipzig die Meisterschaft."
+  },
+  {
+    "id": "tq-alexander-zorniger-5",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Alexander Zorniger 2013 die Meisterschaft?",
+    "answer": "RB Leipzig",
+    "fact": "2013 gewann Alexander Zorniger mit RB Leipzig die Meisterschaft."
+  },
+  {
+    "id": "tq-alexander-zorniger-6",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Alexander Zorniger mit RB Leipzig die Meisterschaft?",
+    "answer": "2013",
+    "fact": "2013 gewann Alexander Zorniger mit RB Leipzig die Meisterschaft."
+  },
+  {
+    "id": "tq-alexander-zorniger-7",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2013 mit RB Leipzig den Pokal?",
+    "answer": "Alexander Zorniger",
+    "fact": "2013 gewann Alexander Zorniger mit RB Leipzig den Pokal."
+  },
+  {
+    "id": "tq-alexander-zorniger-8",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Alexander Zorniger 2013 den Pokal?",
+    "answer": "RB Leipzig",
+    "fact": "2013 gewann Alexander Zorniger mit RB Leipzig den Pokal."
+  },
+  {
+    "id": "tq-alexander-zorniger-9",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Alexander Zorniger mit RB Leipzig den Pokal?",
+    "answer": "2013",
+    "fact": "2013 gewann Alexander Zorniger mit RB Leipzig den Pokal."
+  },
+  {
+    "id": "tq-antonio-conte-19",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2009 mit AS Bari die italienische Meisterschaft?",
+    "answer": "Antonio Conte",
+    "fact": "2009 gewann Antonio Conte mit AS Bari die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-antonio-conte-20",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Antonio Conte 2009 die italienische Meisterschaft?",
+    "answer": "AS Bari",
+    "fact": "2009 gewann Antonio Conte mit AS Bari die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-antonio-conte-21",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Antonio Conte mit AS Bari die italienische Meisterschaft?",
+    "answer": "2009",
+    "fact": "2009 gewann Antonio Conte mit AS Bari die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-armin-veh-14",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 1996 mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga?",
+    "answer": "Armin Veh",
+    "fact": "1996 gewann Armin Veh mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-15",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Armin Veh 1996 den Aufstieg in die Bundesliga?",
+    "answer": "SpVgg Greuther Fürth",
+    "fact": "1996 gewann Armin Veh mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-16",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Armin Veh mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga?",
+    "answer": "1996",
+    "fact": "1996 gewann Armin Veh mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-17",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 1997 mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga?",
+    "answer": "Armin Veh",
+    "fact": "1997 gewann Armin Veh mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-18",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Armin Veh 1997 den Aufstieg in die Bundesliga?",
+    "answer": "SpVgg Greuther Fürth",
+    "fact": "1997 gewann Armin Veh mit SpVgg Greuther Fürth den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-19",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2000 mit SSV Reutlingen den Aufstieg in die Bundesliga?",
+    "answer": "Armin Veh",
+    "fact": "2000 gewann Armin Veh mit SSV Reutlingen den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-20",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Armin Veh 2000 den Aufstieg in die Bundesliga?",
+    "answer": "SSV Reutlingen",
+    "fact": "2000 gewann Armin Veh mit SSV Reutlingen den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-21",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Armin Veh mit SSV Reutlingen den Aufstieg in die Bundesliga?",
+    "answer": "2000",
+    "fact": "2000 gewann Armin Veh mit SSV Reutlingen den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-carlo-ancelotti-26",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2024 mit Real Madrid den Pokal?",
+    "answer": "Carlo Ancelotti",
+    "fact": "2024 gewann Carlo Ancelotti mit Real Madrid den Pokal."
+  },
+  {
+    "id": "tq-carlo-ancelotti-27",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Carlo Ancelotti 2024 den Pokal?",
+    "answer": "Real Madrid",
+    "fact": "2024 gewann Carlo Ancelotti mit Real Madrid den Pokal."
+  },
+  {
+    "id": "tq-carlo-ancelotti-28",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Carlo Ancelotti mit Real Madrid den Pokal?",
+    "answer": "2024",
+    "fact": "2024 gewann Carlo Ancelotti mit Real Madrid den Pokal."
+  },
+  {
+    "id": "tq-diego-simeone-22",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2014 mit Atlético Madrid den Pokal?",
+    "answer": "Diego Simeone",
+    "fact": "2014 gewann Diego Simeone mit Atlético Madrid den Pokal."
+  },
+  {
+    "id": "tq-diego-simeone-23",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Diego Simeone 2014 den Pokal?",
+    "answer": "Atlético Madrid",
+    "fact": "2014 gewann Diego Simeone mit Atlético Madrid den Pokal."
+  },
+  {
+    "id": "tq-dieter-hecking-11",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2002 mit VfB Lübeck den Aufstieg in die Bundesliga?",
+    "answer": "Dieter Hecking",
+    "fact": "2002 gewann Dieter Hecking mit VfB Lübeck den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-dieter-hecking-12",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Dieter Hecking 2002 den Aufstieg in die Bundesliga?",
+    "answer": "VfB Lübeck",
+    "fact": "2002 gewann Dieter Hecking mit VfB Lübeck den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-dieter-hecking-13",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Dieter Hecking mit VfB Lübeck den Aufstieg in die Bundesliga?",
+    "answer": "2002",
+    "fact": "2002 gewann Dieter Hecking mit VfB Lübeck den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-felix-magath-24",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 1993 mit FC Bremerhaven die Meisterschaft?",
+    "answer": "Felix Magath",
+    "fact": "1993 gewann Felix Magath mit FC Bremerhaven die Meisterschaft."
+  },
+  {
+    "id": "tq-felix-magath-25",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Felix Magath 1993 die Meisterschaft?",
+    "answer": "FC Bremerhaven",
+    "fact": "1993 gewann Felix Magath mit FC Bremerhaven die Meisterschaft."
+  },
+  {
+    "id": "tq-felix-magath-26",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Felix Magath mit FC Bremerhaven die Meisterschaft?",
+    "answer": "1993",
+    "fact": "1993 gewann Felix Magath mit FC Bremerhaven die Meisterschaft."
+  },
+  {
+    "id": "tq-giovanni-trapattoni-6",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 1985 mit Juventus Turin den Pokal?",
+    "answer": "Giovanni Trapattoni",
+    "fact": "1985 gewann Giovanni Trapattoni mit Juventus Turin den Pokal."
+  },
+  {
+    "id": "tq-giovanni-trapattoni-7",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Giovanni Trapattoni 1985 den Pokal?",
+    "answer": "Juventus Turin",
+    "fact": "1985 gewann Giovanni Trapattoni mit Juventus Turin den Pokal."
+  },
+  {
+    "id": "tq-giovanni-trapattoni-8",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Giovanni Trapattoni mit Juventus Turin den Pokal?",
+    "answer": "1985",
+    "fact": "1985 gewann Giovanni Trapattoni mit Juventus Turin den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-26",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2001 mit TSG 1899 Hoffenheim die Meisterschaft?",
+    "answer": "Hansi Flick",
+    "fact": "2001 gewann Hansi Flick mit TSG 1899 Hoffenheim die Meisterschaft."
+  },
+  {
+    "id": "tq-hansi-flick-27",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Hansi Flick 2001 die Meisterschaft?",
+    "answer": "TSG 1899 Hoffenheim",
+    "fact": "2001 gewann Hansi Flick mit TSG 1899 Hoffenheim die Meisterschaft."
+  },
+  {
+    "id": "tq-hansi-flick-28",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Hansi Flick mit TSG 1899 Hoffenheim die Meisterschaft?",
+    "answer": "2001",
+    "fact": "2001 gewann Hansi Flick mit TSG 1899 Hoffenheim die Meisterschaft."
+  },
+  {
+    "id": "tq-hansi-flick-29",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2002 mit TSG 1899 Hoffenheim den Pokal?",
+    "answer": "Hansi Flick",
+    "fact": "2002 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-30",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Hansi Flick 2002 den Pokal?",
+    "answer": "TSG 1899 Hoffenheim",
+    "fact": "2002 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-32",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2003 mit TSG 1899 Hoffenheim den Pokal?",
+    "answer": "Hansi Flick",
+    "fact": "2003 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-33",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Hansi Flick 2003 den Pokal?",
+    "answer": "TSG 1899 Hoffenheim",
+    "fact": "2003 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-34",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2004 mit TSG 1899 Hoffenheim den Pokal?",
+    "answer": "Hansi Flick",
+    "fact": "2004 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-35",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Hansi Flick 2004 den Pokal?",
+    "answer": "TSG 1899 Hoffenheim",
+    "fact": "2004 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-36",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2005 mit TSG 1899 Hoffenheim den Pokal?",
+    "answer": "Hansi Flick",
+    "fact": "2005 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-hansi-flick-37",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Hansi Flick 2005 den Pokal?",
+    "answer": "TSG 1899 Hoffenheim",
+    "fact": "2005 gewann Hansi Flick mit TSG 1899 Hoffenheim den Pokal."
+  },
+  {
+    "id": "tq-heiko-herrlich-1",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2017 mit SSV Jahn Regensburg den Aufstieg in die Bundesliga?",
+    "answer": "Heiko Herrlich",
+    "fact": "2017 gewann Heiko Herrlich mit SSV Jahn Regensburg den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-heiko-herrlich-2",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Heiko Herrlich 2017 den Aufstieg in die Bundesliga?",
+    "answer": "SSV Jahn Regensburg",
+    "fact": "2017 gewann Heiko Herrlich mit SSV Jahn Regensburg den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-heiko-herrlich-3",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Heiko Herrlich mit SSV Jahn Regensburg den Aufstieg in die Bundesliga?",
+    "answer": "2017",
+    "fact": "2017 gewann Heiko Herrlich mit SSV Jahn Regensburg den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-heiko-herrlich-4",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2016 mit SSV Jahn Regensburg die Meisterschaft?",
+    "answer": "Heiko Herrlich",
+    "fact": "2016 gewann Heiko Herrlich mit SSV Jahn Regensburg die Meisterschaft."
+  },
+  {
+    "id": "tq-heiko-herrlich-5",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Heiko Herrlich 2016 die Meisterschaft?",
+    "answer": "SSV Jahn Regensburg",
+    "fact": "2016 gewann Heiko Herrlich mit SSV Jahn Regensburg die Meisterschaft."
+  },
+  {
+    "id": "tq-heiko-herrlich-6",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Heiko Herrlich mit SSV Jahn Regensburg die Meisterschaft?",
+    "answer": "2016",
+    "fact": "2016 gewann Heiko Herrlich mit SSV Jahn Regensburg die Meisterschaft."
+  },
+  {
+    "id": "tq-heiko-herrlich-7",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2012 mit SpVgg Unterhaching den Pokal?",
+    "answer": "Heiko Herrlich",
+    "fact": "2012 gewann Heiko Herrlich mit SpVgg Unterhaching den Pokal."
+  },
+  {
+    "id": "tq-heiko-herrlich-8",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Heiko Herrlich 2012 den Pokal?",
+    "answer": "SpVgg Unterhaching",
+    "fact": "2012 gewann Heiko Herrlich mit SpVgg Unterhaching den Pokal."
+  },
+  {
+    "id": "tq-heiko-herrlich-9",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Heiko Herrlich mit SpVgg Unterhaching den Pokal?",
+    "answer": "2012",
+    "fact": "2012 gewann Heiko Herrlich mit SpVgg Unterhaching den Pokal."
+  },
+  {
+    "id": "tq-horst-hrubesch-5",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2009 als Nationaltrainer die Europameisterschaft?",
+    "answer": "Horst Hrubesch",
+    "fact": "2009 gewann Horst Hrubesch als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-horst-hrubesch-6",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Horst Hrubesch als Nationaltrainer die Europameisterschaft?",
+    "answer": "2009",
+    "fact": "2009 gewann Horst Hrubesch als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-horst-hrubesch-7",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2008 als Nationaltrainer die Europameisterschaft?",
+    "answer": "Horst Hrubesch",
+    "fact": "2008 gewann Horst Hrubesch als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-norbert-meier-7",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2009 mit Fortuna Düsseldorf den Aufstieg in die Bundesliga?",
+    "answer": "Norbert Meier",
+    "fact": "2009 gewann Norbert Meier mit Fortuna Düsseldorf den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-norbert-meier-8",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Norbert Meier 2009 den Aufstieg in die Bundesliga?",
+    "answer": "Fortuna Düsseldorf",
+    "fact": "2009 gewann Norbert Meier mit Fortuna Düsseldorf den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-norbert-meier-9",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2015 mit Arminia Bielefeld den Aufstieg in die Bundesliga?",
+    "answer": "Norbert Meier",
+    "fact": "2015 gewann Norbert Meier mit Arminia Bielefeld den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-norbert-meier-10",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Norbert Meier 2015 den Aufstieg in die Bundesliga?",
+    "answer": "Arminia Bielefeld",
+    "fact": "2015 gewann Norbert Meier mit Arminia Bielefeld den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-norbert-meier-11",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Norbert Meier mit Arminia Bielefeld den Aufstieg in die Bundesliga?",
+    "answer": "2015",
+    "fact": "2015 gewann Norbert Meier mit Arminia Bielefeld den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-ottmar-hitzfeld-34",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 1984 mit SC Zug die Meisterschaft?",
+    "answer": "Ottmar Hitzfeld",
+    "fact": "1984 gewann Ottmar Hitzfeld mit SC Zug die Meisterschaft."
+  },
+  {
+    "id": "tq-ottmar-hitzfeld-35",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Ottmar Hitzfeld 1984 die Meisterschaft?",
+    "answer": "SC Zug",
+    "fact": "1984 gewann Ottmar Hitzfeld mit SC Zug die Meisterschaft."
+  },
+  {
+    "id": "tq-ottmar-hitzfeld-36",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Ottmar Hitzfeld mit SC Zug die Meisterschaft?",
+    "answer": "1984",
+    "fact": "1984 gewann Ottmar Hitzfeld mit SC Zug die Meisterschaft."
+  },
+  {
+    "id": "tq-otto-rehhagel-48",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 1989 mit Werder Bremen den Pokal?",
+    "answer": "Otto Rehhagel",
+    "fact": "1989 gewann Otto Rehhagel mit Werder Bremen den Pokal."
+  },
+  {
+    "id": "tq-otto-rehhagel-49",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Otto Rehhagel 1989 den Pokal?",
+    "answer": "Werder Bremen",
+    "fact": "1989 gewann Otto Rehhagel mit Werder Bremen den Pokal."
+  },
+  {
+    "id": "tq-peter-bosz-11",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2005 mit Heracles Almelo die niederländische Meisterschaft?",
+    "answer": "Peter Bosz",
+    "fact": "2005 gewann Peter Bosz mit Heracles Almelo die niederländische Meisterschaft."
+  },
+  {
+    "id": "tq-peter-bosz-12",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Peter Bosz 2005 die niederländische Meisterschaft?",
+    "answer": "Heracles Almelo",
+    "fact": "2005 gewann Peter Bosz mit Heracles Almelo die niederländische Meisterschaft."
+  },
+  {
+    "id": "tq-peter-bosz-13",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Peter Bosz mit Heracles Almelo die niederländische Meisterschaft?",
+    "answer": "2005",
+    "fact": "2005 gewann Peter Bosz mit Heracles Almelo die niederländische Meisterschaft."
+  },
+  {
+    "id": "tq-silvia-neid-3",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2004 als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "Silvia Neid",
+    "fact": "2004 gewann Silvia Neid als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-silvia-neid-4",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Silvia Neid als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "2004",
+    "fact": "2004 gewann Silvia Neid als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-silvia-neid-5",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2000 als Nationaltrainer die Europameisterschaft?",
+    "answer": "Silvia Neid",
+    "fact": "2000 gewann Silvia Neid als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-silvia-neid-6",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Silvia Neid als Nationaltrainer die Europameisterschaft?",
+    "answer": "2000",
+    "fact": "2000 gewann Silvia Neid als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-silvia-neid-7",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2002 als Nationaltrainer die Europameisterschaft?",
+    "answer": "Silvia Neid",
+    "fact": "2002 gewann Silvia Neid als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-steffen-baumgart-4",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2018 mit SC Paderborn 07 den Aufstieg in die Bundesliga?",
+    "answer": "Steffen Baumgart",
+    "fact": "2018 gewann Steffen Baumgart mit SC Paderborn 07 den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-steffen-baumgart-5",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Steffen Baumgart 2018 den Aufstieg in die Bundesliga?",
+    "answer": "SC Paderborn 07",
+    "fact": "2018 gewann Steffen Baumgart mit SC Paderborn 07 den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-steffen-baumgart-6",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2017 mit SC Paderborn 07 den Pokal?",
+    "answer": "Steffen Baumgart",
+    "fact": "2017 gewann Steffen Baumgart mit SC Paderborn 07 den Pokal."
+  },
+  {
+    "id": "tq-steffen-baumgart-7",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Steffen Baumgart 2017 den Pokal?",
+    "answer": "SC Paderborn 07",
+    "fact": "2017 gewann Steffen Baumgart mit SC Paderborn 07 den Pokal."
+  },
+  {
+    "id": "tq-steffen-baumgart-8",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Steffen Baumgart mit SC Paderborn 07 den Pokal?",
+    "answer": "2017",
+    "fact": "2017 gewann Steffen Baumgart mit SC Paderborn 07 den Pokal."
+  },
+  {
+    "id": "tq-steffen-baumgart-9",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2018 mit SC Paderborn 07 den Pokal?",
+    "answer": "Steffen Baumgart",
+    "fact": "2018 gewann Steffen Baumgart mit SC Paderborn 07 den Pokal."
+  },
+  {
+    "id": "tq-steffen-baumgart-10",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Steffen Baumgart 2018 den Pokal?",
+    "answer": "SC Paderborn 07",
+    "fact": "2018 gewann Steffen Baumgart mit SC Paderborn 07 den Pokal."
+  },
+  {
+    "id": "tq-vincent-kompany-12",
+    "class": "EBENE",
+    "prompt": "Welcher Trainer gewann 2023 mit FC Burnley die Premier League?",
+    "answer": "Vincent Kompany",
+    "fact": "2023 gewann Vincent Kompany mit FC Burnley die Premier League."
+  },
+  {
+    "id": "tq-vincent-kompany-13",
+    "class": "EBENE",
+    "prompt": "Mit welchem Verein gewann Vincent Kompany 2023 die Premier League?",
+    "answer": "FC Burnley",
+    "fact": "2023 gewann Vincent Kompany mit FC Burnley die Premier League."
+  },
+  {
+    "id": "tq-vincent-kompany-14",
+    "class": "EBENE",
+    "prompt": "In welchem Jahr gewann Vincent Kompany mit FC Burnley die Premier League?",
+    "answer": "2023",
+    "fact": "2023 gewann Vincent Kompany mit FC Burnley die Premier League."
+  },
+  {
+    "id": "tq-armin-veh-4",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 2006 mit VfB Stuttgart die Meisterschaft?",
+    "answer": "Armin Veh",
+    "fact": "2006 gewann Armin Veh mit VfB Stuttgart die Meisterschaft."
+  },
+  {
+    "id": "tq-armin-veh-5",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Armin Veh 2006 die Meisterschaft?",
+    "answer": "VfB Stuttgart",
+    "fact": "2006 gewann Armin Veh mit VfB Stuttgart die Meisterschaft."
+  },
+  {
+    "id": "tq-armin-veh-6",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Armin Veh mit VfB Stuttgart die Meisterschaft?",
+    "answer": "2006",
+    "fact": "2006 gewann Armin Veh mit VfB Stuttgart die Meisterschaft."
+  },
+  {
+    "id": "tq-armin-veh-9",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 2011 mit Eintracht Frankfurt den Aufstieg in die Bundesliga?",
+    "answer": "Armin Veh",
+    "fact": "2011 gewann Armin Veh mit Eintracht Frankfurt den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-10",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Armin Veh 2011 den Aufstieg in die Bundesliga?",
+    "answer": "Eintracht Frankfurt",
+    "fact": "2011 gewann Armin Veh mit Eintracht Frankfurt den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-armin-veh-11",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Armin Veh mit Eintracht Frankfurt den Aufstieg in die Bundesliga?",
+    "answer": "2011",
+    "fact": "2011 gewann Armin Veh mit Eintracht Frankfurt den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-arrigo-sacchi-2",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1987 mit AC Mailand die italienische Meisterschaft?",
+    "answer": "Arrigo Sacchi",
+    "fact": "1987 gewann Arrigo Sacchi mit AC Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-arrigo-sacchi-3",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Arrigo Sacchi 1987 die italienische Meisterschaft?",
+    "answer": "AC Mailand",
+    "fact": "1987 gewann Arrigo Sacchi mit AC Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-arrigo-sacchi-4",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Arrigo Sacchi mit AC Mailand die italienische Meisterschaft?",
+    "answer": "1987",
+    "fact": "1987 gewann Arrigo Sacchi mit AC Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-arrigo-sacchi-7",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1988 mit AC Mailand den Europapokal der Landesmeister?",
+    "answer": "Arrigo Sacchi",
+    "fact": "1988 gewann Arrigo Sacchi mit AC Mailand den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-arrigo-sacchi-8",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Arrigo Sacchi 1988 den Europapokal der Landesmeister?",
+    "answer": "AC Mailand",
+    "fact": "1988 gewann Arrigo Sacchi mit AC Mailand den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-arrigo-sacchi-9",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Arrigo Sacchi mit AC Mailand den Europapokal der Landesmeister?",
+    "answer": "1988",
+    "fact": "1988 gewann Arrigo Sacchi mit AC Mailand den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-fernando-santos-1",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1998 mit FC Porto die Meisterschaft?",
+    "answer": "Fernando Santos",
+    "fact": "1998 gewann Fernando Santos mit FC Porto die Meisterschaft."
+  },
+  {
+    "id": "tq-fernando-santos-2",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Fernando Santos 1998 die Meisterschaft?",
+    "answer": "FC Porto",
+    "fact": "1998 gewann Fernando Santos mit FC Porto die Meisterschaft."
+  },
+  {
+    "id": "tq-fernando-santos-3",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Fernando Santos mit FC Porto die Meisterschaft?",
+    "answer": "1998",
+    "fact": "1998 gewann Fernando Santos mit FC Porto die Meisterschaft."
+  },
+  {
+    "id": "tq-fernando-santos-6",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1999 mit FC Porto den Pokal?",
+    "answer": "Fernando Santos",
+    "fact": "1999 gewann Fernando Santos mit FC Porto den Pokal."
+  },
+  {
+    "id": "tq-fernando-santos-7",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Fernando Santos 1999 den Pokal?",
+    "answer": "FC Porto",
+    "fact": "1999 gewann Fernando Santos mit FC Porto den Pokal."
+  },
+  {
+    "id": "tq-fernando-santos-18",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 2001 mit AEK Athen den Pokal?",
+    "answer": "Fernando Santos",
+    "fact": "2001 gewann Fernando Santos mit AEK Athen den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-1",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1963 mit Inter Mailand den Europapokal der Landesmeister?",
+    "answer": "Helenio Herrera",
+    "fact": "1963 gewann Helenio Herrera mit Inter Mailand den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-helenio-herrera-2",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1963 den Europapokal der Landesmeister?",
+    "answer": "Inter Mailand",
+    "fact": "1963 gewann Helenio Herrera mit Inter Mailand den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-helenio-herrera-3",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Helenio Herrera mit Inter Mailand den Europapokal der Landesmeister?",
+    "answer": "1963",
+    "fact": "1963 gewann Helenio Herrera mit Inter Mailand den Europapokal der Landesmeister."
+  },
+  {
+    "id": "tq-helenio-herrera-13",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1949 mit Atlético Madrid die spanische Meisterschaft?",
+    "answer": "Helenio Herrera",
+    "fact": "1949 gewann Helenio Herrera mit Atlético Madrid die spanische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-14",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1949 die spanische Meisterschaft?",
+    "answer": "Atlético Madrid",
+    "fact": "1949 gewann Helenio Herrera mit Atlético Madrid die spanische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-20",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1958 mit FC Barcelona die spanische Meisterschaft?",
+    "answer": "Helenio Herrera",
+    "fact": "1958 gewann Helenio Herrera mit FC Barcelona die spanische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-21",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1958 die spanische Meisterschaft?",
+    "answer": "FC Barcelona",
+    "fact": "1958 gewann Helenio Herrera mit FC Barcelona die spanische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-22",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Helenio Herrera mit FC Barcelona die spanische Meisterschaft?",
+    "answer": "1958",
+    "fact": "1958 gewann Helenio Herrera mit FC Barcelona die spanische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-27",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1958 mit FC Barcelona den Pokal?",
+    "answer": "Helenio Herrera",
+    "fact": "1958 gewann Helenio Herrera mit FC Barcelona den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-28",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1958 den Pokal?",
+    "answer": "FC Barcelona",
+    "fact": "1958 gewann Helenio Herrera mit FC Barcelona den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-29",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Helenio Herrera mit FC Barcelona den Pokal?",
+    "answer": "1958",
+    "fact": "1958 gewann Helenio Herrera mit FC Barcelona den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-30",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1980 mit FC Barcelona den Pokal?",
+    "answer": "Helenio Herrera",
+    "fact": "1980 gewann Helenio Herrera mit FC Barcelona den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-31",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1980 den Pokal?",
+    "answer": "FC Barcelona",
+    "fact": "1980 gewann Helenio Herrera mit FC Barcelona den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-36",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1962 mit Inter Mailand die italienische Meisterschaft?",
+    "answer": "Helenio Herrera",
+    "fact": "1962 gewann Helenio Herrera mit Inter Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-37",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1962 die italienische Meisterschaft?",
+    "answer": "Inter Mailand",
+    "fact": "1962 gewann Helenio Herrera mit Inter Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-39",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1964 mit Inter Mailand die italienische Meisterschaft?",
+    "answer": "Helenio Herrera",
+    "fact": "1964 gewann Helenio Herrera mit Inter Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-40",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1964 die italienische Meisterschaft?",
+    "answer": "Inter Mailand",
+    "fact": "1964 gewann Helenio Herrera mit Inter Mailand die italienische Meisterschaft."
+  },
+  {
+    "id": "tq-helenio-herrera-47",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1968 mit Inter Mailand den Pokal?",
+    "answer": "Helenio Herrera",
+    "fact": "1968 gewann Helenio Herrera mit Inter Mailand den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-48",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Helenio Herrera 1968 den Pokal?",
+    "answer": "Inter Mailand",
+    "fact": "1968 gewann Helenio Herrera mit Inter Mailand den Pokal."
+  },
+  {
+    "id": "tq-helenio-herrera-49",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Helenio Herrera mit Inter Mailand den Pokal?",
+    "answer": "1968",
+    "fact": "1968 gewann Helenio Herrera mit Inter Mailand den Pokal."
+  },
+  {
+    "id": "tq-marcello-lippi-7",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1994 mit Juventus Turin die Meisterschaft?",
+    "answer": "Marcello Lippi",
+    "fact": "1994 gewann Marcello Lippi mit Juventus Turin die Meisterschaft."
+  },
+  {
+    "id": "tq-marcello-lippi-8",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Marcello Lippi 1994 die Meisterschaft?",
+    "answer": "Juventus Turin",
+    "fact": "1994 gewann Marcello Lippi mit Juventus Turin die Meisterschaft."
+  },
+  {
+    "id": "tq-marcello-lippi-10",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1996 mit Juventus Turin die Meisterschaft?",
+    "answer": "Marcello Lippi",
+    "fact": "1996 gewann Marcello Lippi mit Juventus Turin die Meisterschaft."
+  },
+  {
+    "id": "tq-marcello-lippi-11",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Marcello Lippi 1996 die Meisterschaft?",
+    "answer": "Juventus Turin",
+    "fact": "1996 gewann Marcello Lippi mit Juventus Turin die Meisterschaft."
+  },
+  {
+    "id": "tq-marcello-lippi-14",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 2001 mit Juventus Turin die Meisterschaft?",
+    "answer": "Marcello Lippi",
+    "fact": "2001 gewann Marcello Lippi mit Juventus Turin die Meisterschaft."
+  },
+  {
+    "id": "tq-marcello-lippi-15",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Marcello Lippi 2001 die Meisterschaft?",
+    "answer": "Juventus Turin",
+    "fact": "2001 gewann Marcello Lippi mit Juventus Turin die Meisterschaft."
+  },
+  {
+    "id": "tq-marcello-lippi-24",
+    "class": "GEISTERJAHR",
+    "prompt": "Welcher Trainer gewann 1994 mit Juventus Turin die Coppa Italia?",
+    "answer": "Marcello Lippi",
+    "fact": "1994 gewann Marcello Lippi mit Juventus Turin die Coppa Italia."
+  },
+  {
+    "id": "tq-marcello-lippi-25",
+    "class": "GEISTERJAHR",
+    "prompt": "Mit welchem Verein gewann Marcello Lippi 1994 die Coppa Italia?",
+    "answer": "Juventus Turin",
+    "fact": "1994 gewann Marcello Lippi mit Juventus Turin die Coppa Italia."
+  },
+  {
+    "id": "tq-marcello-lippi-26",
+    "class": "GEISTERJAHR",
+    "prompt": "In welchem Jahr gewann Marcello Lippi mit Juventus Turin die Coppa Italia?",
+    "answer": "1994",
+    "fact": "1994 gewann Marcello Lippi mit Juventus Turin die Coppa Italia."
+  },
+  {
+    "id": "tq-bo-svensson-1",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2001 mit mit dem FC Kopenhagen die Meisterschaft?",
+    "answer": "Bo Svensson",
+    "fact": "2001 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-2",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bo Svensson 2001 die Meisterschaft?",
+    "answer": "mit dem FC Kopenhagen",
+    "fact": "2001 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-3",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft?",
+    "answer": "2001",
+    "fact": "2001 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-4",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2003 mit mit dem FC Kopenhagen die Meisterschaft?",
+    "answer": "Bo Svensson",
+    "fact": "2003 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-5",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bo Svensson 2003 die Meisterschaft?",
+    "answer": "mit dem FC Kopenhagen",
+    "fact": "2003 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-6",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2004 mit mit dem FC Kopenhagen die Meisterschaft?",
+    "answer": "Bo Svensson",
+    "fact": "2004 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-7",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bo Svensson 2004 die Meisterschaft?",
+    "answer": "mit dem FC Kopenhagen",
+    "fact": "2004 gewann Bo Svensson mit mit dem FC Kopenhagen die Meisterschaft."
+  },
+  {
+    "id": "tq-bo-svensson-8",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2004 mit mit dem FC Kopenhagen den Pokal?",
+    "answer": "Bo Svensson",
+    "fact": "2004 gewann Bo Svensson mit mit dem FC Kopenhagen den Pokal."
+  },
+  {
+    "id": "tq-bo-svensson-9",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bo Svensson 2004 den Pokal?",
+    "answer": "mit dem FC Kopenhagen",
+    "fact": "2004 gewann Bo Svensson mit mit dem FC Kopenhagen den Pokal."
+  },
+  {
+    "id": "tq-bo-svensson-10",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Bo Svensson mit mit dem FC Kopenhagen den Pokal?",
+    "answer": "2004",
+    "fact": "2004 gewann Bo Svensson mit mit dem FC Kopenhagen den Pokal."
+  },
+  {
+    "id": "tq-bo-svensson-11",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2009 mit 1. FSV Mainz 05 den Aufstieg in die Bundesliga?",
+    "answer": "Bo Svensson",
+    "fact": "2009 gewann Bo Svensson mit 1. FSV Mainz 05 den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-bo-svensson-12",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bo Svensson 2009 den Aufstieg in die Bundesliga?",
+    "answer": "1. FSV Mainz 05",
+    "fact": "2009 gewann Bo Svensson mit 1. FSV Mainz 05 den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-bo-svensson-13",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Bo Svensson mit 1. FSV Mainz 05 den Aufstieg in die Bundesliga?",
+    "answer": "2009",
+    "fact": "2009 gewann Bo Svensson mit 1. FSV Mainz 05 den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-bruno-labbadia-3",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1991 mit FC Bayern München die Meisterschaft?",
+    "answer": "Bruno Labbadia",
+    "fact": "1991 gewann Bruno Labbadia mit FC Bayern München die Meisterschaft."
+  },
+  {
+    "id": "tq-bruno-labbadia-4",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bruno Labbadia 1991 die Meisterschaft?",
+    "answer": "FC Bayern München",
+    "fact": "1991 gewann Bruno Labbadia mit FC Bayern München die Meisterschaft."
+  },
+  {
+    "id": "tq-bruno-labbadia-5",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Bruno Labbadia mit FC Bayern München die Meisterschaft?",
+    "answer": "1991",
+    "fact": "1991 gewann Bruno Labbadia mit FC Bayern München die Meisterschaft."
+  },
+  {
+    "id": "tq-bruno-labbadia-6",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bruno Labbadia 1994 die Meisterschaft?",
+    "answer": "FC Bayern München",
+    "fact": "1994 gewann Bruno Labbadia mit FC Bayern München die Meisterschaft."
+  },
+  {
+    "id": "tq-bruno-labbadia-7",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1999 mit Arminia Bielefeld den Aufstieg in die Bundesliga?",
+    "answer": "Bruno Labbadia",
+    "fact": "1999 gewann Bruno Labbadia mit Arminia Bielefeld den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-bruno-labbadia-8",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Bruno Labbadia 1999 den Aufstieg in die Bundesliga?",
+    "answer": "Arminia Bielefeld",
+    "fact": "1999 gewann Bruno Labbadia mit Arminia Bielefeld den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-bruno-labbadia-9",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Bruno Labbadia mit Arminia Bielefeld den Aufstieg in die Bundesliga?",
+    "answer": "1999",
+    "fact": "1999 gewann Bruno Labbadia mit Arminia Bielefeld den Aufstieg in die Bundesliga."
+  },
+  {
+    "id": "tq-gareth-southgate-3",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1996 mit Aston Villa den Ligapokal?",
+    "answer": "Gareth Southgate",
+    "fact": "1996 gewann Gareth Southgate mit Aston Villa den Ligapokal."
+  },
+  {
+    "id": "tq-gareth-southgate-4",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Gareth Southgate 1996 den Ligapokal?",
+    "answer": "Aston Villa",
+    "fact": "1996 gewann Gareth Southgate mit Aston Villa den Ligapokal."
+  },
+  {
+    "id": "tq-gareth-southgate-5",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Gareth Southgate mit Aston Villa den Ligapokal?",
+    "answer": "1996",
+    "fact": "1996 gewann Gareth Southgate mit Aston Villa den Ligapokal."
+  },
+  {
+    "id": "tq-gareth-southgate-6",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2004 mit FC Middlesbrough den Ligapokal?",
+    "answer": "Gareth Southgate",
+    "fact": "2004 gewann Gareth Southgate mit FC Middlesbrough den Ligapokal."
+  },
+  {
+    "id": "tq-gareth-southgate-7",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Gareth Southgate 2004 den Ligapokal?",
+    "answer": "FC Middlesbrough",
+    "fact": "2004 gewann Gareth Southgate mit FC Middlesbrough den Ligapokal."
+  },
+  {
+    "id": "tq-gareth-southgate-8",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Gareth Southgate mit FC Middlesbrough den Ligapokal?",
+    "answer": "2004",
+    "fact": "2004 gewann Gareth Southgate mit FC Middlesbrough den Ligapokal."
+  },
+  {
+    "id": "tq-lothar-matthaeus-5",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Lothar Matthäus 1991 die Europa League?",
+    "answer": "Inter Mailand",
+    "fact": "1991 gewann Lothar Matthäus mit Inter Mailand die Europa League."
+  },
+  {
+    "id": "tq-lothar-matthaeus-6",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Lothar Matthäus mit Inter Mailand die Europa League?",
+    "answer": "1991",
+    "fact": "1991 gewann Lothar Matthäus mit Inter Mailand die Europa League."
+  },
+  {
+    "id": "tq-lothar-matthaeus-7",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Lothar Matthäus 1996 die Europa League?",
+    "answer": "FC Bayern München",
+    "fact": "1996 gewann Lothar Matthäus mit FC Bayern München die Europa League."
+  },
+  {
+    "id": "tq-lothar-matthaeus-8",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Lothar Matthäus mit FC Bayern München die Europa League?",
+    "answer": "1996",
+    "fact": "1996 gewann Lothar Matthäus mit FC Bayern München die Europa League."
+  },
+  {
+    "id": "tq-lothar-matthaeus-9",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1989 mit ohne Einsatz den Supercup?",
+    "answer": "Lothar Matthäus",
+    "fact": "1989 gewann Lothar Matthäus mit ohne Einsatz den Supercup."
+  },
+  {
+    "id": "tq-lothar-matthaeus-10",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Lothar Matthäus 1989 den Supercup?",
+    "answer": "ohne Einsatz",
+    "fact": "1989 gewann Lothar Matthäus mit ohne Einsatz den Supercup."
+  },
+  {
+    "id": "tq-lothar-matthaeus-11",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Lothar Matthäus mit ohne Einsatz den Supercup?",
+    "answer": "1989",
+    "fact": "1989 gewann Lothar Matthäus mit ohne Einsatz den Supercup."
+  },
+  {
+    "id": "tq-lothar-matthaeus-18",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1988 als Nationaltrainer die Europameisterschaft?",
+    "answer": "Lothar Matthäus",
+    "fact": "1988 gewann Lothar Matthäus als Nationaltrainer die Europameisterschaft."
+  },
+  {
+    "id": "tq-luis-aragones-5",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1974 mit Atlético Madrid die Klub-Weltmeisterschaft?",
+    "answer": "Luis Aragonés",
+    "fact": "1974 gewann Luis Aragonés mit Atlético Madrid die Klub-Weltmeisterschaft."
+  },
+  {
+    "id": "tq-luis-aragones-6",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Luis Aragonés 1974 die Klub-Weltmeisterschaft?",
+    "answer": "Atlético Madrid",
+    "fact": "1974 gewann Luis Aragonés mit Atlético Madrid die Klub-Weltmeisterschaft."
+  },
+  {
+    "id": "tq-luis-aragones-7",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Luis Aragonés mit Atlético Madrid die Klub-Weltmeisterschaft?",
+    "answer": "1974",
+    "fact": "1974 gewann Luis Aragonés mit Atlético Madrid die Klub-Weltmeisterschaft."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-2",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1983 mit als Spielerin den Pokal?",
+    "answer": "Martina Voss-Tecklenburg",
+    "fact": "1983 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-3",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Martina Voss-Tecklenburg 1983 den Pokal?",
+    "answer": "als Spielerin",
+    "fact": "1983 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-4",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal?",
+    "answer": "1983",
+    "fact": "1983 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-5",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1989 mit als Spielerin den Pokal?",
+    "answer": "Martina Voss-Tecklenburg",
+    "fact": "1989 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-6",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Martina Voss-Tecklenburg 1989 den Pokal?",
+    "answer": "als Spielerin",
+    "fact": "1989 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-7",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1993 mit als Spielerin den Pokal?",
+    "answer": "Martina Voss-Tecklenburg",
+    "fact": "1993 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-8",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Martina Voss-Tecklenburg 1993 den Pokal?",
+    "answer": "als Spielerin",
+    "fact": "1993 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-9",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1998 mit als Spielerin den Pokal?",
+    "answer": "Martina Voss-Tecklenburg",
+    "fact": "1998 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-martina-voss-tecklenburg-10",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Martina Voss-Tecklenburg 1998 den Pokal?",
+    "answer": "als Spielerin",
+    "fact": "1998 gewann Martina Voss-Tecklenburg mit als Spielerin den Pokal."
+  },
+  {
+    "id": "tq-matthias-sammer-5",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1997 die Champions League?",
+    "answer": "Borussia Dortmund",
+    "fact": "1997 gewann Matthias Sammer mit Borussia Dortmund die Champions League."
+  },
+  {
+    "id": "tq-matthias-sammer-6",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit Borussia Dortmund die Champions League?",
+    "answer": "1997",
+    "fact": "1997 gewann Matthias Sammer mit Borussia Dortmund die Champions League."
+  },
+  {
+    "id": "tq-matthias-sammer-7",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1997 mit Borussia Dortmund die Klub-Weltmeisterschaft?",
+    "answer": "Matthias Sammer",
+    "fact": "1997 gewann Matthias Sammer mit Borussia Dortmund die Klub-Weltmeisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-8",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1997 die Klub-Weltmeisterschaft?",
+    "answer": "Borussia Dortmund",
+    "fact": "1997 gewann Matthias Sammer mit Borussia Dortmund die Klub-Weltmeisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-9",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit Borussia Dortmund die Klub-Weltmeisterschaft?",
+    "answer": "1997",
+    "fact": "1997 gewann Matthias Sammer mit Borussia Dortmund die Klub-Weltmeisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-10",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1992 die Meisterschaft?",
+    "answer": "VfB Stuttgart",
+    "fact": "1992 gewann Matthias Sammer mit VfB Stuttgart die Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-11",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit VfB Stuttgart die Meisterschaft?",
+    "answer": "1992",
+    "fact": "1992 gewann Matthias Sammer mit VfB Stuttgart die Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-12",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1995 die Meisterschaft?",
+    "answer": "Borussia Dortmund",
+    "fact": "1995 gewann Matthias Sammer mit Borussia Dortmund die Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-13",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit Borussia Dortmund die Meisterschaft?",
+    "answer": "1995",
+    "fact": "1995 gewann Matthias Sammer mit Borussia Dortmund die Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-14",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1996 die Meisterschaft?",
+    "answer": "Borussia Dortmund",
+    "fact": "1996 gewann Matthias Sammer mit Borussia Dortmund die Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-15",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1995 den Supercup?",
+    "answer": "Borussia Dortmund",
+    "fact": "1995 gewann Matthias Sammer mit Borussia Dortmund den Supercup."
+  },
+  {
+    "id": "tq-matthias-sammer-16",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit Borussia Dortmund den Supercup?",
+    "answer": "1995",
+    "fact": "1995 gewann Matthias Sammer mit Borussia Dortmund den Supercup."
+  },
+  {
+    "id": "tq-matthias-sammer-17",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1996 den Supercup?",
+    "answer": "Borussia Dortmund",
+    "fact": "1996 gewann Matthias Sammer mit Borussia Dortmund den Supercup."
+  },
+  {
+    "id": "tq-matthias-sammer-18",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1989 mit Dynamo Dresden die DDR-Meisterschaft?",
+    "answer": "Matthias Sammer",
+    "fact": "1989 gewann Matthias Sammer mit Dynamo Dresden die DDR-Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-19",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1989 die DDR-Meisterschaft?",
+    "answer": "Dynamo Dresden",
+    "fact": "1989 gewann Matthias Sammer mit Dynamo Dresden die DDR-Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-20",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit Dynamo Dresden die DDR-Meisterschaft?",
+    "answer": "1989",
+    "fact": "1989 gewann Matthias Sammer mit Dynamo Dresden die DDR-Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-21",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1990 mit Dynamo Dresden die DDR-Meisterschaft?",
+    "answer": "Matthias Sammer",
+    "fact": "1990 gewann Matthias Sammer mit Dynamo Dresden die DDR-Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-22",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1990 die DDR-Meisterschaft?",
+    "answer": "Dynamo Dresden",
+    "fact": "1990 gewann Matthias Sammer mit Dynamo Dresden die DDR-Meisterschaft."
+  },
+  {
+    "id": "tq-matthias-sammer-23",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 1990 mit Dynamo Dresden den Pokal?",
+    "answer": "Matthias Sammer",
+    "fact": "1990 gewann Matthias Sammer mit Dynamo Dresden den Pokal."
+  },
+  {
+    "id": "tq-matthias-sammer-24",
+    "class": "SPIELER",
+    "prompt": "Mit welchem Verein gewann Matthias Sammer 1990 den Pokal?",
+    "answer": "Dynamo Dresden",
+    "fact": "1990 gewann Matthias Sammer mit Dynamo Dresden den Pokal."
+  },
+  {
+    "id": "tq-matthias-sammer-25",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Matthias Sammer mit Dynamo Dresden den Pokal?",
+    "answer": "1990",
+    "fact": "1990 gewann Matthias Sammer mit Dynamo Dresden den Pokal."
+  },
+  {
+    "id": "tq-steffi-jones-2",
+    "class": "SPIELER",
+    "prompt": "Welcher Trainer gewann 2003 als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "Steffi Jones",
+    "fact": "2003 gewann Steffi Jones als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-steffi-jones-3",
+    "class": "SPIELER",
+    "prompt": "In welchem Jahr gewann Steffi Jones als Nationaltrainer die Weltmeisterschaft?",
+    "answer": "2003",
+    "fact": "2003 gewann Steffi Jones als Nationaltrainer die Weltmeisterschaft."
+  },
+  {
+    "id": "tq-juergen-klopp-8",
+    "class": "DUPLIKAT",
+    "prompt": "Mit welchem Verein gewann Jürgen Klopp 2019 die Champions League?",
+    "answer": "FC Liverpool",
+    "fact": "2019 gewann Jürgen Klopp mit FC Liverpool die Champions League."
+  },
+  {
+    "id": "tq-jupp-heynckes-9",
+    "class": "DUPLIKAT",
+    "prompt": "Mit welchem Verein gewann Jupp Heynckes 1998 die Champions League?",
+    "answer": "Real Madrid",
+    "fact": "1998 gewann Jupp Heynckes mit Real Madrid die Champions League."
+  },
+  {
+    "id": "tq-louis-van-gaal-6",
+    "class": "DUPLIKAT",
+    "prompt": "Mit welchem Verein gewann Louis van Gaal 1995 die Champions League?",
+    "answer": "Ajax Amsterdam",
+    "fact": "1995 gewann Louis van Gaal mit Ajax Amsterdam die Champions League."
+  }
+]

@@ -1,0 +1,39 @@
+{{Infobox Fußballspieler
+| kurzname = Jürgen Klinsmann
+| bildname = Jürgen Klinsmann 14021113000678638425063004371092 64131.jpg
+| bildunterschrift = Jürgen Klinsmann (2024)
+| langname =
+| geburtstag = [[30. Juli]] [[1964]]
+| geburtsort = [[Göppingen]]
+| geburtsland = [[Deutschland]]
+| größe = 181 cm
+| position = [[Stürmer (Fußball)|Sturm]]
+| jugendvereine_tabelle =
+{{Team-Station|1972–1974|TB Gingen}}
+{{Team-Station|1974–1978|[[SC Geislingen]]}}
+{{Team-Station|1978–1981|[[Stuttgarter Kickers#Jugendfußball|Stuttgarter Kickers]]}}
+| vereine_tabelle =
+{{Team-Station|1981–1984|[[Stuttgarter Kickers]]|61 (22)}}
+{{Team-Station|1984–1989|[[VfB Stuttgart]]|156 (79)}}
+{{Team-Station|1989–1992|[[Inter Mailand]]|95 (34)}}
+{{Team-Station|1992–1994|[[AS Monaco]]|65 (29)}}
+{{Team-Station|1994–1995|[[Tottenham Hotspur]]|41 (20)}}
+{{Team-Station|1995–1997|[[FC Bayern München]]|65 (31)}}
+{{Team-Station|1997–1998|[[Sampdoria Genua]]|8 {{0}}(2)}}
+{{Team-Station|1998     |[[Tottenham Hotspur]]|15 {{0}}(9)|leihe=1}}
+{{Team-Station|2003     |[[Orange County Blue Star]]|8 {{0}}(5)}}
+| nationalmannschaft_tabelle =
+{{Team-Station|1980–1981|[[Deutsche Fußballnationalmannschaft (U-16-Junioren)|Deutschland U16]]|3 {{0}}(0)}}
+{{Team-Station|1984–1985|[[Deutsche Fußballnationalmannschaft (U-21-Männer)|Deutschland U21]]|8 {{0}}(3)}}
+{{Team-Station|1987–1988|[[Deutsche Fußballolympiamannschaft|Deutschland Olympiaauswahl]]|14 {{0}}(8)}}
+{{Team-Station|1987–1998|[[Deutsche Fußballnationalmannschaft|Deutschland]]|108 (47)}}
+| trainer_tabelle =
+{{Team-Station|2004–2006|[[Deutsche Fußballnationalmannschaft|Deutschland]]}}
+{{Team-Station|2008–2009|[[FC Bayern München]]}}
+{{Team-Station|2011–2016|[[Fußballnationalmannschaft der Vereinigten Staaten|USA]]}}
+{{Team-Station|2019–2020|[[Hertha BSC]]}}
+{{Team-Station|2023–2024    |[[Südkoreanische Fußballnationalmannschaft|Südkorea]]}}
+}}
+
+== Erfolge ==
+=== Als Spieler ===
