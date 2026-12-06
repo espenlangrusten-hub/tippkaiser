@@ -9,6 +9,8 @@ name: Dagsrapport kl. 18
 # 15:50 UTC is 17:50 in summer and 16:50 in winter, 16:50 UTC is 18:50 and 17:50. A run
 # that lands in the ten minutes before 18:00 waits for it; one more than twenty minutes
 # early is the other season's run and stops; a late one sends at once.
+# 20:50 UTC (21:50 Oslo in winter, 22:50 in summer) is a same-day reserve if the earlier
+# runs were skipped or delayed.
 #
 # Needs only the public vars the site build already uses (NEXT_PUBLIC_API_URL and the
 # anon key) - no copy of ADMIN_KEY or the Resend key.
@@ -17,6 +19,7 @@ on:
   schedule:
     - cron: "50 15 * * *"
     - cron: "50 16 * * *"
+    - cron: "50 20 * * *"
   workflow_dispatch:
 
 permissions:
