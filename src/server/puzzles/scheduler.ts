@@ -113,11 +113,22 @@ function hash(str: string): number {
  * Extend the schedule for a game from `fromDate` for `days` days, keeping existing
  * (locked or already scheduled) entries. Returns the number of new entries.
  */
-export async function extendSchedule(db: Db, game: GameId, fromDate: string, days: number): Promise<{ added: number; exhaustedAt: string | null }> {
+export async function extendSchedule(db: Db, game: GameId, fromDate: string, days: number, opts?: { fillGaps?: boolean }): Promise<{ added: number; exhaustedAt: string | null }> {
   const today = osloDateKey();
   const todayRows = fromDate <= today ? await db.select({ date: s.schedule.date }).from(s.schedule)
     .where(and(eq(s.schedule.game, game), eq(s.schedule.date, today))) : [];
   const startDate = todayRows.length ? addDays(today, 1) : fromDate;
+  // --fill-gaps: also visit missing dates in [fromDate, today] (e.g. 1.–5.12 when
+  // 6.12 already has a row). Rebuild still starts at startDate, so today's row is never deleted.
+  const iterateFrom = opts?.fillGaps && fromDate < startDate ? fromDate : startDate;
+  let lead = 0;
+  if (iterateFrom < startDate) {
+    let d = iterateFrom;
+    while (d < startDate) {
+      lead += 1;
+      d = addDays(d, 1);
+    }
+  }
   const policy = await getRotationPolicy(db);
   const all = await db.select().from(s.puzzles).where(and(eq(s.puzzles.game, game), eq(s.puzzles.enabled, true), eq(s.puzzles.eligible, true)));
   const eligible = all.filter((p) => policy.statuses.includes(String((p.payload as { status?: string }).status ?? "verified")));
@@ -183,15 +194,15 @@ export async function extendSchedule(db: Db, game: GameId, fromDate: string, day
   let exhaustedAt: string | null = null;
   const pending: { game: GameId; date: string; number: number; puzzleId: string }[] = [];
 
-  // Recent = the 14 scheduled days before startDate, in order.
-  const recentRows = existing.filter((e) => e.date < startDate).slice(-RECENT_DAYS);
+  // Recent = the 14 scheduled days before the first date we might write, in order.
+  const recentRows = existing.filter((e) => e.date < iterateFrom).slice(-RECENT_DAYS);
   const recent: Recent[] = recentRows.map((e) => {
     const p = puzzleById.get(e.puzzleId);
     return p ? { fingerprint: p.fingerprint, era: p.era, tags: p.tags, difficulty: p.difficulty, payload: p.payload } : { fingerprint: "", era: null, tags: [], difficulty: 3, payload: {} };
   });
 
-  for (let i = 0; i < days; i++) {
-    const date = addDays(startDate, i);
+  for (let i = 0; i < days + lead; i++) {
+    const date = addDays(iterateFrom, i);
     const ex = byDate.get(date);
     if (ex) {
       const p = puzzleById.get(ex.puzzleId);

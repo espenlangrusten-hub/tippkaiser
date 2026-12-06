@@ -1,0 +1,137 @@
+{
+  "id": "1998-06-15-ger-usa",
+  "date": "1998-06-15",
+  "competition": "world-cup",
+  "stage": "Gruppe F",
+  "opponent": "USA",
+  "opponentCode": "USA",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Parc des Princes",
+  "city": "Paris",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_F",
+      "title": "1998 FIFA World Cup Group F – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-usa-15-june-1998-265578/",
+      "title": "1998-06-15 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "CB"
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "RWB",
+      "off": 70
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "LWB"
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "DM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "AM",
+      "off": 50
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "AM",
+      "off": 89
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Dietmar Hamann",
+      "pos": "MF",
+      "on": 50
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "DF",
+      "on": 70
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "DF",
+      "on": 89
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Andreas Möller",
+      "minute": 9,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 65,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1998 FIFA World Cup Group F",
+    "mustMention": [
+      "Köpke",
+      "Wörns",
+      "Thon",
+      "Kohler",
+      "Reuter",
+      "Heinrich",
+      "Jeremies",
+      "Häßler",
+      "Möller",
+      "Klinsmann",
+      "Bierhoff",
+      "USA"
+    ]
+  }
+}

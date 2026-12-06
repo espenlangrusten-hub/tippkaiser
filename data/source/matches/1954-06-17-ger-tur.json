@@ -1,0 +1,136 @@
+{
+  "id": "1954-06-17-ger-tur",
+  "date": "1954-06-17",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Türkei",
+  "opponentCode": "TUR",
+  "norwayHome": true,
+  "score": [
+    4,
+    1
+  ],
+  "venue": "Wankdorfstadion",
+  "city": "Bern",
+  "manager": "Sepp Herberger",
+  "formation": "2-3-5",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "title": "1954 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-turkey-17-june-1954-226382/",
+      "title": "1954-06-17 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Turek",
+      "pos": "GK"
+    },
+    {
+      "name": "Fritz Laband",
+      "pos": "RB"
+    },
+    {
+      "name": "Werner Kohlmeyer",
+      "pos": "LB"
+    },
+    {
+      "name": "Josef Posipal",
+      "pos": "CM"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl Mai",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernhard Klodt",
+      "pos": "RW"
+    },
+    {
+      "name": "Max Morlock",
+      "pos": "SS"
+    },
+    {
+      "name": "Ottmar Walter",
+      "pos": "CF"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "SS",
+      "captain": true
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Hans Schäfer",
+      "minute": 14,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Bernhard Klodt",
+      "minute": 52,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Fritz Walter",
+      "minute": 60,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Max Morlock",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Mamat",
+      "minute": 2,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1954 FIFA World Cup Group 2",
+    "mustMention": [
+      "Turek",
+      "Laband",
+      "Kohlmeyer",
+      "Posipal",
+      "Eckel",
+      "Mai",
+      "Klodt",
+      "Morlock",
+      "Walter",
+      "Walter",
+      "Schäfer",
+      "Türkei"
+    ]
+  }
+}

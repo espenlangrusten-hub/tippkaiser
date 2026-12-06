@@ -1,0 +1,78 @@
+{
+  "id": "1998-09-02-mlt-ger",
+  "date": "1998-09-02",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Malta",
+  "opponentCode": "MLT",
+  "norwayHome": false,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Erich Ribbeck",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/malta-v-germany-02-september-1998-265763/",
+      "title": "1998-09-02 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "DF"
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "DF"
+    },
+    {
+      "name": "Marko Rehmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF"
+    },
+    {
+      "name": "Stefan Beinlich",
+      "pos": "MF"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "MF"
+    },
+    {
+      "name": "Jorg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Olaf Marschall",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

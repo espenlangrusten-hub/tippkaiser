@@ -1,0 +1,79 @@
+{
+  "id": "1997-09-06-ger-por",
+  "date": "1997-09-06",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Portugal",
+  "opponentCode": "POR",
+  "norwayHome": true,
+  "score": [
+    1,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-portugal-06-september-1997-247549/",
+      "title": "1997-09-06 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "DF"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Hässler",
+      "pos": "MF"
+    },
+    {
+      "name": "Jorg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Jurgen Klinsmann",
+      "pos": "FW",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

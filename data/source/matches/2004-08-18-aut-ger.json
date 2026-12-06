@@ -1,0 +1,78 @@
+{
+  "id": "2004-08-18-aut-ger",
+  "date": "2004-08-18",
+  "competition": "friendly",
+  "opponent": "Österreich",
+  "opponentCode": "AUT",
+  "norwayHome": false,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Jürgen Klinsmann",
+  "formation": "4-5-1",
+  "importance": 2,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/austria-v-germany-18-august-2004-253615/",
+      "title": "2004-08-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Thomas Mandl",
+      "pos": "GK"
+    },
+    {
+      "name": "Anton Ehmann",
+      "pos": "DF"
+    },
+    {
+      "name": "Martin Hiden",
+      "pos": "DF"
+    },
+    {
+      "name": "Markus Katzer",
+      "pos": "DF"
+    },
+    {
+      "name": "Martin Stranzl",
+      "pos": "DF"
+    },
+    {
+      "name": "Martin Amerhauser",
+      "pos": "MF"
+    },
+    {
+      "name": "René Aufhauser",
+      "pos": "MF"
+    },
+    {
+      "name": "Andreas Ivanschitz",
+      "pos": "MF"
+    },
+    {
+      "name": "Dietmar Kühbauer",
+      "pos": "MF"
+    },
+    {
+      "name": "Markus Schopp",
+      "pos": "MF"
+    },
+    {
+      "name": "Roland Kollmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "stage": "Freundschaftsspiel"
+}

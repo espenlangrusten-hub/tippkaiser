@@ -1,0 +1,125 @@
+{
+  "id": "1970-06-20-ger-uru",
+  "date": "1970-06-20",
+  "competition": "world-cup",
+  "stage": "Spiel um Platz 3",
+  "opponent": "Uruguay",
+  "opponentCode": "URU",
+  "norwayHome": true,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Estadio Azteca",
+  "city": "Mexico City",
+  "manager": "Helmut Schön",
+  "formation": "4-2-4",
+  "importance": 4,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_knockout_stage",
+      "title": "1970 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/uruguay-v-germany-20-june-1970-231042/",
+      "title": "1970-06-20 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Horst Wolter",
+      "pos": "GK"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "DF"
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "DF"
+    },
+    {
+      "name": "Bernd Patzke",
+      "pos": "DF"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "DF",
+      "off": 46
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "MF"
+    },
+    {
+      "name": "Klaus Fichtel",
+      "pos": "MF"
+    },
+    {
+      "name": "Reinhard Libuda",
+      "pos": "RW",
+      "off": 73
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Sigfried Held",
+      "pos": "LW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Max Lorenz",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Hannes Löhr",
+      "pos": "FW",
+      "on": 73
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Wolfgang Overath",
+      "minute": 26,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1970 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Wolter",
+      "Vogts",
+      "Weber",
+      "Patzke",
+      "Schnellinger",
+      "Overath",
+      "Fichtel",
+      "Libuda",
+      "Müller",
+      "Seeler",
+      "Held",
+      "Uruguay"
+    ]
+  }
+}

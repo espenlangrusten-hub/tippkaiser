@@ -1,0 +1,160 @@
+{
+  "id": "1958-06-28-fra-ger",
+  "date": "1958-06-28",
+  "competition": "world-cup",
+  "stage": "Spiel um Platz 3",
+  "opponent": "Frankreich",
+  "opponentCode": "FRA",
+  "norwayHome": false,
+  "score": [
+    3,
+    6
+  ],
+  "venue": "Ullevi",
+  "city": "Gothenburg",
+  "manager": "Sepp Herberger",
+  "formation": "3-2-5",
+  "importance": 4,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_knockout_stage",
+      "title": "1958 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/france-v-west-germany-28-june-1958-227146/",
+      "title": "1958-06-28 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Heinz Kwiatkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Georg Stollenwerk",
+      "pos": "RB"
+    },
+    {
+      "name": "Heinz Wewers",
+      "pos": "CB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "LB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "CM"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "CM"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "RW"
+    },
+    {
+      "name": "Hans Sturm",
+      "pos": "SS"
+    },
+    {
+      "name": "Alfred Kelbassa",
+      "pos": "CF"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "SS",
+      "captain": true
+    },
+    {
+      "name": "Hans Cieslarczyk",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Hans Cieslarczyk",
+      "minute": 18,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 52,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Hans Schäfer",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Fontaine",
+      "minute": 16,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Fontaine",
+      "minute": 36,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Fontaine",
+      "minute": 78,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Fontaine",
+      "minute": 89,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Kopa",
+      "minute": 27,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Douis",
+      "minute": 50,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1958 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Kwiatkowski",
+      "Stollenwerk",
+      "Wewers",
+      "Erhardt",
+      "Schnellinger",
+      "Szymaniak",
+      "Rahn",
+      "Sturm",
+      "Kelbassa",
+      "Schäfer",
+      "Cieslarczyk",
+      "Frankreich"
+    ]
+  }
+}

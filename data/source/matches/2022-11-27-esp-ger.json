@@ -1,0 +1,149 @@
+{
+  "id": "2022-11-27-esp-ger",
+  "date": "2022-11-27",
+  "competition": "world-cup",
+  "stage": "Gruppe E",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": false,
+  "score": [
+    1,
+    1
+  ],
+  "venue": "Al Bayt Stadium",
+  "city": "Al Khor",
+  "manager": "Hansi Flick",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E",
+      "title": "2022 FIFA World Cup Group E – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/spain-v-germany-27-november-2022-376122/",
+      "title": "2022-11-27 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Thilo Kehrer",
+      "pos": "RB",
+      "off": 70
+    },
+    {
+      "name": "Niklas Süle",
+      "pos": "CB"
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "CB"
+    },
+    {
+      "name": "David Raum",
+      "pos": "LB",
+      "off": 87
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "CM"
+    },
+    {
+      "name": "Leon Goretzka",
+      "pos": "CM"
+    },
+    {
+      "name": "Serge Gnabry",
+      "pos": "RW",
+      "off": 85
+    },
+    {
+      "name": "İlkay Gündoğan",
+      "pos": "AM",
+      "off": 70
+    },
+    {
+      "name": "Jamal Musiala",
+      "pos": "LW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "CF",
+      "off": 70
+    }
+  ],
+  "subs": [
+    {
+      "name": "Niclas Füllkrug",
+      "pos": "FW",
+      "on": 70
+    },
+    {
+      "name": "Lukas Klostermann",
+      "pos": "DF",
+      "on": 70
+    },
+    {
+      "name": "Leroy Sané",
+      "pos": "MF",
+      "on": 70
+    },
+    {
+      "name": "Jonas Hofmann",
+      "pos": "MF",
+      "on": 85
+    },
+    {
+      "name": "Nico Schlotterbeck",
+      "pos": "DF",
+      "on": 87
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Niclas Füllkrug",
+      "minute": 83,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Morata",
+      "minute": 62,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "2022 FIFA World Cup Group E",
+    "mustMention": [
+      "Neuer",
+      "Kehrer",
+      "Süle",
+      "Rüdiger",
+      "Raum",
+      "Kimmich",
+      "Goretzka",
+      "Gnabry",
+      "Gündoğan",
+      "Musiala",
+      "Müller",
+      "Spanien"
+    ]
+  }
+}

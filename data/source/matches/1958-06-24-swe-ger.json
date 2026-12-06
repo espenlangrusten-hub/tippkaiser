@@ -1,0 +1,130 @@
+{
+  "id": "1958-06-24-swe-ger",
+  "date": "1958-06-24",
+  "competition": "world-cup",
+  "stage": "Halbfinale",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": false,
+  "score": [
+    1,
+    3
+  ],
+  "venue": "Ullevi",
+  "city": "Gothenburg",
+  "manager": "Sepp Herberger",
+  "formation": "2-3-5",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_knockout_stage",
+      "title": "1958 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/sweden-v-germany-24-june-1958-227145/",
+      "title": "1958-06-24 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Fritz Herkenrath",
+      "pos": "GK"
+    },
+    {
+      "name": "Georg Stollenwerk",
+      "pos": "RB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "CM"
+    },
+    {
+      "name": "Erich Juskowiak",
+      "pos": "LB"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "CM"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "CM"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "RW"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "SS"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "SS",
+      "captain": true
+    },
+    {
+      "name": "Hans Cieslarczyk",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Hans Schäfer",
+      "minute": 24,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Skoglund",
+      "minute": 32,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Gren",
+      "minute": 81,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hamrin",
+      "minute": 88,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1958 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Herkenrath",
+      "Stollenwerk",
+      "Erhardt",
+      "Juskowiak",
+      "Eckel",
+      "Szymaniak",
+      "Rahn",
+      "Walter",
+      "Seeler",
+      "Schäfer",
+      "Cieslarczyk",
+      "Schweden"
+    ]
+  }
+}

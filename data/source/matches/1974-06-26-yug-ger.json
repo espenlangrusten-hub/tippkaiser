@@ -1,0 +1,131 @@
+{
+  "id": "1974-06-26-yug-ger",
+  "date": "1974-06-26",
+  "competition": "world-cup",
+  "stage": "Gruppe B",
+  "opponent": "Jugoslawien",
+  "opponentCode": "YUG",
+  "norwayHome": false,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Rheinstadion",
+  "city": "Düsseldorf",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_B",
+      "title": "1974 FIFA World Cup Group B – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-yugoslavia-26-june-1974-232892/",
+      "title": "1974-06-26 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Hans-Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Herbert Wimmer",
+      "pos": "CM",
+      "off": 73
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "RW",
+      "off": 78
+    },
+    {
+      "name": "Dieter Herzog",
+      "pos": "LW"
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM",
+      "on": 73
+    },
+    {
+      "name": "Heinz Flohe",
+      "pos": "MF",
+      "on": 78
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Paul Breitner",
+      "minute": 39,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 82,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1974 FIFA World Cup Group B",
+    "mustMention": [
+      "Maier",
+      "Beckenbauer",
+      "Vogts",
+      "Schwarzenbeck",
+      "Breitner",
+      "Wimmer",
+      "Bonhof",
+      "Overath",
+      "Hölzenbein",
+      "Herzog",
+      "Müller",
+      "Jugoslawien"
+    ]
+  }
+}

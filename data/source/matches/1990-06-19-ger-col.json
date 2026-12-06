@@ -1,0 +1,107 @@
+{
+  "id": "1990-06-19-ger-col",
+  "date": "1990-06-19",
+  "competition": "world-cup",
+  "stage": "Gruppe D",
+  "opponent": "Kolumbien",
+  "opponentCode": "COL",
+  "norwayHome": true,
+  "score": [
+    1,
+    1
+  ],
+  "venue": "San Siro",
+  "city": "Milan",
+  "manager": "Franz Beckenbauer",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_D",
+      "title": "1990 FIFA World Cup Group D – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-colombia-19-june-1990-242440/",
+      "title": "1990-06-19 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Klaus Augenthaler",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "DF"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF",
+      "off": 88
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Uwe Bein",
+      "pos": "MF",
+      "off": 46
+    },
+    {
+      "name": "Hans Pflügler",
+      "pos": "DF"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "verify": {
+    "subject": "1990 FIFA World Cup Group D",
+    "mustMention": [
+      "Illgner",
+      "Augenthaler",
+      "Berthold",
+      "Buchwald",
+      "Reuter",
+      "Häßler",
+      "Matthäus",
+      "Bein",
+      "Pflügler",
+      "Völler",
+      "Klinsmann",
+      "Kolumbien"
+    ]
+  }
+}

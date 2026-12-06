@@ -1,0 +1,78 @@
+{
+  "id": "2019-11-16-ger-blr",
+  "date": "2019-11-16",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Belarus",
+  "opponentCode": "BLR",
+  "norwayHome": true,
+  "score": [
+    4,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-belarus-16-november-2019-363656/",
+      "title": "2019-11-16 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Matthias Ginter",
+      "pos": "DF"
+    },
+    {
+      "name": "Nico Schulz",
+      "pos": "DF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Lukas Klostermann",
+      "pos": "MF"
+    },
+    {
+      "name": "Robin Koch",
+      "pos": "MF"
+    },
+    {
+      "name": "Ilkay Gündogan",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Serge Gnabry",
+      "pos": "MF"
+    },
+    {
+      "name": "Leon Goretzka",
+      "pos": "MF"
+    },
+    {
+      "name": "Timo Werner",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

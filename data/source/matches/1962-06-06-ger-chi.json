@@ -1,0 +1,118 @@
+{
+  "id": "1962-06-06-ger-chi",
+  "date": "1962-06-06",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Chile",
+  "opponentCode": "CHI",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "manager": "Sepp Herberger",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_Group_2",
+      "title": "1962 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/chile-v-west-germany-06-june-1962-228151/",
+      "title": "1962-06-06 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Wolfgang Fahrian",
+      "pos": "GK"
+    },
+    {
+      "name": "Hans Nowak",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "DM"
+    },
+    {
+      "name": "Willi Giesemann",
+      "pos": "CM"
+    },
+    {
+      "name": "Albert Brülls",
+      "pos": "CM"
+    },
+    {
+      "name": "Engelbert Kraus",
+      "pos": "CF"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "CF",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Horst Szymaniak",
+      "minute": 21,
+      "kind": "pen"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 82,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1962 FIFA World Cup Group 2",
+    "mustMention": [
+      "Fahrian",
+      "Nowak",
+      "Schulz",
+      "Erhardt",
+      "Schnellinger",
+      "Szymaniak",
+      "Giesemann",
+      "Brülls",
+      "Kraus",
+      "Seeler",
+      "Schäfer",
+      "Chile"
+    ]
+  }
+}

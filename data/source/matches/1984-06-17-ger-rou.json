@@ -1,0 +1,137 @@
+{
+  "id": "1984-06-17-ger-rou",
+  "date": "1984-06-17",
+  "competition": "euro",
+  "stage": "Gruppe 2",
+  "opponent": "Rumänien",
+  "opponentCode": "ROU",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Stade Félix-Bollaert",
+  "city": "Lens",
+  "manager": "Jupp Derwall",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1984_Group_2",
+      "title": "UEFA Euro 1984 Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-romania-17-june-1984-238505/",
+      "title": "1984-06-17 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB",
+      "off": 80
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "CB"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM"
+    },
+    {
+      "name": "Norbert Meier",
+      "pos": "CM",
+      "off": 65
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "RW",
+      "captain": true
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "LW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 65
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "DF",
+      "on": 80
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 25,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 66,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Coraș",
+      "minute": 46,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1984 Group 2",
+    "mustMention": [
+      "Schumacher",
+      "Stielike",
+      "Förster",
+      "Förster",
+      "Briegel",
+      "Matthäus",
+      "Meier",
+      "Brehme",
+      "Rummenigge",
+      "Völler",
+      "Allofs",
+      "Rumänien"
+    ]
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "id": "1972-06-18-ger-urs",
+  "date": "1972-06-18",
+  "competition": "euro",
+  "stage": "Finale",
+  "opponent": "Sowjetunion",
+  "opponentCode": "URS",
+  "norwayHome": true,
+  "score": [
+    3,
+    0
+  ],
+  "venue": "Heysel Stadium",
+  "city": "Brussels",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 5,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1972_Final",
+      "title": "UEFA Euro 1972 Final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-ussr-18-june-1972-231969/",
+      "title": "1972-06-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "RB"
+    },
+    {
+      "name": "Hans-Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Herbert Wimmer",
+      "pos": "DM"
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM"
+    },
+    {
+      "name": "Günter Netzer",
+      "pos": "CM"
+    },
+    {
+      "name": "Jupp Heynckes",
+      "pos": "RW"
+    },
+    {
+      "name": "Erwin Kremers",
+      "pos": "LW"
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 27,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 58,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Herbert Wimmer",
+      "minute": 52,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1972 Final",
+    "mustMention": [
+      "Maier",
+      "Beckenbauer",
+      "Höttges",
+      "Schwarzenbeck",
+      "Breitner",
+      "Wimmer",
+      "Hoeneß",
+      "Netzer",
+      "Heynckes",
+      "Kremers",
+      "Müller",
+      "Sowjetunion"
+    ]
+  }
+}

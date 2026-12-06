@@ -1,0 +1,107 @@
+{
+  "id": "1982-06-29-ger-eng",
+  "date": "1982-06-29",
+  "competition": "world-cup",
+  "stage": "Gruppe B",
+  "opponent": "England",
+  "opponentCode": "ENG",
+  "norwayHome": true,
+  "score": [
+    0,
+    0
+  ],
+  "venue": "Santiago Bernabéu",
+  "city": "Madrid",
+  "manager": "Jupp Derwall",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_B",
+      "title": "1982 FIFA World Cup Group B – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/england-v-germany-29-june-1982-237261/",
+      "title": "1982-06-29 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "DF"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF"
+    },
+    {
+      "name": "Wolfgang Dremmler",
+      "pos": "MF"
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "MF"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "MF"
+    },
+    {
+      "name": "Hansi Müller",
+      "pos": "MF",
+      "off": 73
+    },
+    {
+      "name": "Uwe Reinders",
+      "pos": "FW",
+      "off": 62
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "verify": {
+    "subject": "1982 FIFA World Cup Group B",
+    "mustMention": [
+      "Schumacher",
+      "Stielike",
+      "Kaltz",
+      "Förster",
+      "Briegel",
+      "Dremmler",
+      "Förster",
+      "Breitner",
+      "Müller",
+      "Reinders",
+      "Rummenigge",
+      "England"
+    ]
+  }
+}

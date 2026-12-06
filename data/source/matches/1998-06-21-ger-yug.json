@@ -1,0 +1,124 @@
+{
+  "id": "1998-06-21-ger-yug",
+  "date": "1998-06-21",
+  "competition": "world-cup",
+  "stage": "Gruppe F",
+  "opponent": "Jugoslawien",
+  "opponentCode": "YUG",
+  "norwayHome": true,
+  "score": [
+    2,
+    2
+  ],
+  "venue": "Stade Félix-Bollaert",
+  "city": "Lens",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_F",
+      "title": "1998 FIFA World Cup Group F – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-yugoslavia-21-june-1998-265592/",
+      "title": "1998-06-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "CB"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "RWB"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "LWB",
+      "off": 66
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "CM"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "CM",
+      "off": 46
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "AM",
+      "off": 57
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "FW",
+      "on": 57
+    },
+    {
+      "name": "Michael Tarnat",
+      "pos": "DF",
+      "on": 66
+    }
+  ],
+  "goals": [],
+  "verify": {
+    "subject": "1998 FIFA World Cup Group F",
+    "mustMention": [
+      "Köpke",
+      "Thon",
+      "Wörns",
+      "Kohler",
+      "Heinrich",
+      "Ziege",
+      "Jeremies",
+      "Hamann",
+      "Möller",
+      "Klinsmann",
+      "Bierhoff",
+      "Jugoslawien"
+    ]
+  }
+}

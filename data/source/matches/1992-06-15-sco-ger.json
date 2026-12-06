@@ -1,0 +1,130 @@
+{
+  "id": "1992-06-15-sco-ger",
+  "date": "1992-06-15",
+  "competition": "euro",
+  "stage": "Gruppe 2",
+  "opponent": "Schottland",
+  "opponentCode": "SCO",
+  "norwayHome": false,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Idrottsparken",
+  "city": "Norrköping",
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1992_Group_2",
+      "title": "UEFA Euro 1992 Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/scotland-v-germany-15-june-1992-243593/",
+      "title": "1992-06-15 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Binz",
+      "pos": "CB"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "RM"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "CM"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LM",
+      "captain": true
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    },
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "CF",
+      "off": 67
+    }
+  ],
+  "subs": [
+    {
+      "name": "Stefan Reuter",
+      "pos": "DF",
+      "on": 67
+    },
+    {
+      "name": "Michael Schulz",
+      "pos": "DF",
+      "on": 75
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Riedle",
+      "minute": 29,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Stefan Effenberg",
+      "minute": 47,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1992 Group 2",
+    "mustMention": [
+      "Illgner",
+      "Binz",
+      "Buchwald",
+      "Kohler",
+      "Häßler",
+      "Effenberg",
+      "Sammer",
+      "Möller",
+      "Brehme",
+      "Klinsmann",
+      "Riedle",
+      "Schottland"
+    ]
+  }
+}

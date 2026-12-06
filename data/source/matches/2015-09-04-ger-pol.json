@@ -1,0 +1,79 @@
+{
+  "id": "2015-09-04-ger-pol",
+  "date": "2015-09-04",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Polen",
+  "opponentCode": "POL",
+  "norwayHome": true,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-6-1",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-poland-04-september-2015-317509/",
+      "title": "2015-09-04 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Jonas Hector",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Emre Can",
+      "pos": "MF"
+    },
+    {
+      "name": "Karim Bellarabi",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Götze",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

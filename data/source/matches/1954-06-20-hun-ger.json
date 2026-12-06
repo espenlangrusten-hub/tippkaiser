@@ -1,0 +1,172 @@
+{
+  "id": "1954-06-20-hun-ger",
+  "date": "1954-06-20",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Ungarn",
+  "opponentCode": "HUN",
+  "norwayHome": false,
+  "score": [
+    3,
+    8
+  ],
+  "venue": "St. Jakob Stadium",
+  "city": "Basel",
+  "manager": "Sepp Herberger",
+  "formation": "2-3-5",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_Group_2",
+      "title": "1954 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/hungary-v-west-germany-20-june-1954-226389/",
+      "title": "1954-06-20 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Heinz Kwiatkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Hans Bauer",
+      "pos": "RB"
+    },
+    {
+      "name": "Werner Kohlmeyer",
+      "pos": "LB"
+    },
+    {
+      "name": "Josef Posipal",
+      "pos": "CM"
+    },
+    {
+      "name": "Werner Liebrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Paul Mebus",
+      "pos": "MF"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "RW"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "SS"
+    },
+    {
+      "name": "Alfred Pfaff",
+      "pos": "CF"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "SS",
+      "captain": true
+    },
+    {
+      "name": "Richard Herrmann",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Alfred Pfaff",
+      "minute": 25,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 77,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Richard Herrmann",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Kocsis",
+      "minute": 3,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Kocsis",
+      "minute": 21,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Kocsis",
+      "minute": 69,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Kocsis",
+      "minute": 78,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Puskás",
+      "minute": 17,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hidegkuti",
+      "minute": 52,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hidegkuti",
+      "minute": 54,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "J. Tóth",
+      "minute": 75,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1954 FIFA World Cup Group 2",
+    "mustMention": [
+      "Kwiatkowski",
+      "Bauer",
+      "Kohlmeyer",
+      "Posipal",
+      "Liebrich",
+      "Mebus",
+      "Rahn",
+      "Eckel",
+      "Pfaff",
+      "Walter",
+      "Herrmann",
+      "Ungarn"
+    ]
+  }
+}

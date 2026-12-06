@@ -1,0 +1,78 @@
+{
+  "id": "1997-06-07-ukr-ger",
+  "date": "1997-06-07",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Ukraine",
+  "opponentCode": "UKR",
+  "norwayHome": false,
+  "score": [
+    0,
+    0
+  ],
+  "manager": "Berti Vogts",
+  "formation": "2-6-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/ukraine-v-germany-07-june-1997-247545/",
+      "title": "1997-06-07 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF"
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "MF"
+    },
+    {
+      "name": "Jorg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF"
+    },
+    {
+      "name": "Dariusz Wosz",
+      "pos": "MF"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF"
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "FW"
+    },
+    {
+      "name": "Jurgen Klinsmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

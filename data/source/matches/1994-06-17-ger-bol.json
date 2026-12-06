@@ -1,0 +1,125 @@
+{
+  "id": "1994-06-17-ger-bol",
+  "date": "1994-06-17",
+  "competition": "world-cup",
+  "stage": "Gruppe C",
+  "opponent": "Bolivien",
+  "opponentCode": "BOL",
+  "norwayHome": true,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Soldier Field",
+  "city": "Chicago",
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_Group_C",
+      "title": "1994 FIFA World Cup Group C – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-bolivia-17-june-1994-245119/",
+      "title": "1994-06-17 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "CB"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "CM"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM",
+      "off": 83
+    },
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "FW",
+      "off": 60
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF",
+      "on": 83
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF",
+      "on": 60
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 61,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1994 FIFA World Cup Group C",
+    "mustMention": [
+      "Illgner",
+      "Berthold",
+      "Matthäus",
+      "Kohler",
+      "Effenberg",
+      "Sammer",
+      "Brehme",
+      "Möller",
+      "Häßler",
+      "Riedle",
+      "Klinsmann",
+      "Bolivien"
+    ]
+  }
+}

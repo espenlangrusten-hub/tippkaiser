@@ -1,0 +1,130 @@
+{
+  "id": "1978-06-18-ned-ger",
+  "date": "1978-06-18",
+  "competition": "world-cup",
+  "stage": "Gruppe A",
+  "opponent": "Niederlande",
+  "opponentCode": "NED",
+  "norwayHome": false,
+  "score": [
+    2,
+    2
+  ],
+  "venue": "Estadio Chateau Carreras",
+  "city": "Córdoba",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_A",
+      "title": "1978 FIFA World Cup Group A – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-netherlands-18-june-1978-234780/",
+      "title": "1978-06-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "CB"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB",
+      "captain": true
+    },
+    {
+      "name": "Rolf Rüssmann",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "LB"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "MF"
+    },
+    {
+      "name": "Erich Beer",
+      "pos": "MF"
+    },
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "MF"
+    },
+    {
+      "name": "Rüdiger Abramczik",
+      "pos": "FW"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW"
+    },
+    {
+      "name": "Dieter Müller",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Rüdiger Abramczik",
+      "minute": 3,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Dieter Müller",
+      "minute": 70,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Haan",
+      "minute": 27,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "R. van de Kerkhof",
+      "minute": 82,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1978 FIFA World Cup Group A",
+    "mustMention": [
+      "Maier",
+      "Kaltz",
+      "Vogts",
+      "Rüssmann",
+      "Dietz",
+      "Bonhof",
+      "Beer",
+      "Hölzenbein",
+      "Abramczik",
+      "Rummenigge",
+      "Müller",
+      "Niederlande"
+    ]
+  }
+}

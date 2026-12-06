@@ -1,0 +1,79 @@
+{
+  "id": "2001-09-01-ger-eng",
+  "date": "2001-09-01",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "England",
+  "opponentCode": "ENG",
+  "norwayHome": true,
+  "score": [
+    1,
+    5
+  ],
+  "manager": "Rudi Völler",
+  "formation": "4-4-2",
+  "importance": 4,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-england-01-september-2001-271082/",
+      "title": "2001-09-01 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "DF"
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "DF"
+    },
+    {
+      "name": "Marko Rehmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF"
+    },
+    {
+      "name": "Jörg Böhme",
+      "pos": "MF"
+    },
+    {
+      "name": "Sebastian Deisler",
+      "pos": "MF"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "MF"
+    },
+    {
+      "name": "Carsten Jancker",
+      "pos": "FW"
+    },
+    {
+      "name": "Oliver Neuville",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

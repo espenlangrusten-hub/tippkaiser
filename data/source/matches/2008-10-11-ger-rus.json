@@ -1,0 +1,78 @@
+{
+  "id": "2008-10-11-ger-rus",
+  "date": "2008-10-11",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Russland",
+  "opponentCode": "RUS",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-russia-11-october-2008-283691/",
+      "title": "2008-10-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Rene Adler",
+      "pos": "GK"
+    },
+    {
+      "name": "Arne Friedrich",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Heiko Westermann",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Hitzlsperger",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Piotr Trochowski",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Łukasz Podolski",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

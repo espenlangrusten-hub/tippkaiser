@@ -1,0 +1,137 @@
+{
+  "id": "1998-07-04-ger-cro",
+  "date": "1998-07-04",
+  "competition": "world-cup",
+  "stage": "Viertelfinale",
+  "opponent": "Kroatien",
+  "opponentCode": "CRO",
+  "norwayHome": true,
+  "score": [
+    0,
+    3
+  ],
+  "venue": "Stade de Gerland",
+  "city": "Lyon",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_knockout_stage",
+      "title": "1998 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-croatia-04-july-1998-265643/",
+      "title": "1998-07-04 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "RWB"
+    },
+    {
+      "name": "Michael Tarnat",
+      "pos": "LWB"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "DM",
+      "off": 79
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "DM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "AM",
+      "off": 69
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true
+    }
+  ],
+  "subs": [
+    {
+      "name": "Ulf Kirsten",
+      "pos": "FW",
+      "on": 69
+    },
+    {
+      "name": "Olaf Marschall",
+      "pos": "FW",
+      "on": 79
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Jarni",
+      "minute": 45,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Vlaović",
+      "minute": 80,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Šuker",
+      "minute": 85,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1998 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Köpke",
+      "Matthäus",
+      "Wörns",
+      "Kohler",
+      "Heinrich",
+      "Tarnat",
+      "Hamann",
+      "Jeremies",
+      "Häßler",
+      "Bierhoff",
+      "Klinsmann",
+      "Kroatien"
+    ]
+  }
+}

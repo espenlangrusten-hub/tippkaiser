@@ -1,0 +1,79 @@
+{
+  "id": "1995-11-15-ger-bul",
+  "date": "1995-11-15",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Bulgarien",
+  "opponentCode": "BUL",
+  "norwayHome": true,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-bulgaria-15-november-1995-246119/",
+      "title": "1995-11-15 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF"
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "MF"
+    },
+    {
+      "name": "Steffen Freund",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Hässler",
+      "pos": "MF"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF"
+    },
+    {
+      "name": "Jurgen Klinsmann",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Stefan Kuntz",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

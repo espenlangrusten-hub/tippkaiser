@@ -1,0 +1,119 @@
+{
+  "id": "1986-06-17-mar-ger",
+  "date": "1986-06-17",
+  "competition": "world-cup",
+  "stage": "Achtelfinale",
+  "opponent": "Marokko",
+  "opponentCode": "MAR",
+  "norwayHome": false,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Estadio Universitario",
+  "city": "San Nicolás de los Garza",
+  "manager": "Franz Beckenbauer",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_knockout_stage",
+      "title": "1986 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/morocco-v-germany-17-june-1986-239916/",
+      "title": "1986-06-17 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "RWB"
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "AM",
+      "captain": true
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LWB"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF",
+      "off": 46
+    }
+  ],
+  "subs": [
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 46
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Lothar Matthäus",
+      "minute": 88,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1986 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Schumacher",
+      "Jakobs",
+      "Förster",
+      "Eder",
+      "Berthold",
+      "Magath",
+      "Matthäus",
+      "Rummenigge",
+      "Briegel",
+      "Allofs",
+      "Völler",
+      "Marokko"
+    ]
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "id": "2022-12-01-crc-ger",
+  "date": "2022-12-01",
+  "competition": "world-cup",
+  "stage": "Gruppe E",
+  "opponent": "Costa Rica",
+  "opponentCode": "CRC",
+  "norwayHome": false,
+  "score": [
+    4,
+    2
+  ],
+  "venue": "Al Bayt Stadium",
+  "city": "Al Khor",
+  "manager": "Hansi Flick",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E",
+      "title": "2022 FIFA World Cup Group E – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/costa-rica-v-germany-01-december-2022-376123/",
+      "title": "2022-12-01 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "RB"
+    },
+    {
+      "name": "Niklas Süle",
+      "pos": "CB",
+      "off": 90
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "CB"
+    },
+    {
+      "name": "David Raum",
+      "pos": "LB",
+      "off": 66
+    },
+    {
+      "name": "Leon Goretzka",
+      "pos": "CM",
+      "off": 46
+    },
+    {
+      "name": "İlkay Gündoğan",
+      "pos": "CM",
+      "off": 55
+    },
+    {
+      "name": "Leroy Sané",
+      "pos": "RW"
+    },
+    {
+      "name": "Jamal Musiala",
+      "pos": "AM"
+    },
+    {
+      "name": "Serge Gnabry",
+      "pos": "LW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "CF",
+      "off": 66
+    }
+  ],
+  "subs": [
+    {
+      "name": "Lukas Klostermann",
+      "pos": "DF",
+      "on": 46
+    },
+    {
+      "name": "Niclas Füllkrug",
+      "pos": "FW",
+      "on": 55
+    },
+    {
+      "name": "Kai Havertz",
+      "pos": "FW",
+      "on": 66
+    },
+    {
+      "name": "Mario Götze",
+      "pos": "MF",
+      "on": 66
+    },
+    {
+      "name": "Matthias Ginter",
+      "pos": "DF",
+      "on": 90
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Serge Gnabry",
+      "minute": 10,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Kai Havertz",
+      "minute": 73,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Kai Havertz",
+      "minute": 85,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Niclas Füllkrug",
+      "minute": 89,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Tejeda",
+      "minute": 58,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Vargas",
+      "minute": 70,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "2022 FIFA World Cup Group E",
+    "mustMention": [
+      "Neuer",
+      "Kimmich",
+      "Süle",
+      "Rüdiger",
+      "Raum",
+      "Goretzka",
+      "Gündoğan",
+      "Sané",
+      "Musiala",
+      "Gnabry",
+      "Müller",
+      "Costa Rica"
+    ]
+  }
+}

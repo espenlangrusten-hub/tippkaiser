@@ -1,0 +1,79 @@
+{
+  "id": "2007-10-13-irl-ger",
+  "date": "2007-10-13",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Irland",
+  "opponentCode": "IRL",
+  "norwayHome": false,
+  "score": [
+    0,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/republic-of-ireland-v-germany-13-october-2007-278828/",
+      "title": "2007-10-13 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Shay Given",
+      "pos": "GK"
+    },
+    {
+      "name": "Richard Dunne",
+      "pos": "DF"
+    },
+    {
+      "name": "Steve Finnan",
+      "pos": "DF"
+    },
+    {
+      "name": "Stephen Kelly",
+      "pos": "DF"
+    },
+    {
+      "name": "Joey O'Brien",
+      "pos": "DF"
+    },
+    {
+      "name": "Lee Carsley",
+      "pos": "MF"
+    },
+    {
+      "name": "Kevin Kilbane",
+      "pos": "MF"
+    },
+    {
+      "name": "Andy Reid",
+      "pos": "MF"
+    },
+    {
+      "name": "Kevin Doyle",
+      "pos": "FW"
+    },
+    {
+      "name": "Robbie Keane",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Andy Keogh",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

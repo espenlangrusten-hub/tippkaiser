@@ -1,0 +1,129 @@
+{
+  "id": "1986-06-29-arg-ger",
+  "date": "1986-06-29",
+  "competition": "world-cup",
+  "stage": "Finale",
+  "opponent": "Argentinien",
+  "opponentCode": "ARG",
+  "norwayHome": false,
+  "score": [
+    2,
+    3
+  ],
+  "venue": "Estadio Azteca",
+  "city": "Mexico City",
+  "manager": "Franz Beckenbauer",
+  "formation": "5-3-2",
+  "importance": 5,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_final",
+      "title": "1986 FIFA World Cup final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/argentina-v-germany-29-june-1986-239928/",
+      "title": "1986-06-29 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "CB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "RWB"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LWB"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM"
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "AM",
+      "off": 62
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF",
+      "off": 46
+    }
+  ],
+  "subs": [
+    {
+      "name": "Luis Islas",
+      "pos": "GK"
+    },
+    {
+      "name": "Néstor Clausen",
+      "pos": "DF"
+    },
+    {
+      "name": "Oscar Garré",
+      "pos": "DF"
+    },
+    {
+      "name": "Pedro Pasculli",
+      "pos": "FW"
+    },
+    {
+      "name": "Marcelo Trobbiani",
+      "pos": "MF",
+      "on": 90
+    }
+  ],
+  "goals": [],
+  "verify": {
+    "subject": "1986 FIFA World Cup final",
+    "mustMention": [
+      "Schumacher",
+      "Jakobs",
+      "Brehme",
+      "Förster",
+      "Berthold",
+      "Briegel",
+      "Eder",
+      "Matthäus",
+      "Magath",
+      "Rummenigge",
+      "Allofs",
+      "Argentinien"
+    ]
+  }
+}

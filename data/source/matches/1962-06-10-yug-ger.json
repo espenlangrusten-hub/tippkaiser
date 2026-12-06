@@ -1,0 +1,112 @@
+{
+  "id": "1962-06-10-yug-ger",
+  "date": "1962-06-10",
+  "competition": "world-cup",
+  "stage": "Viertelfinale",
+  "opponent": "Jugoslawien",
+  "opponentCode": "YUG",
+  "norwayHome": false,
+  "score": [
+    0,
+    1
+  ],
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "manager": "Sepp Herberger",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_knockout_stage",
+      "title": "1962 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/yugoslavia-v-west-germany-10-june-1962-228160/",
+      "title": "1962-06-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Wolfgang Fahrian",
+      "pos": "GK"
+    },
+    {
+      "name": "Hans Nowak",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "CM"
+    },
+    {
+      "name": "Willi Giesemann",
+      "pos": "CM"
+    },
+    {
+      "name": "Albert Brülls",
+      "pos": "RW"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "CF"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "LW",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Radaković",
+      "minute": 85,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1962 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Fahrian",
+      "Nowak",
+      "Schulz",
+      "Erhardt",
+      "Schnellinger",
+      "Szymaniak",
+      "Giesemann",
+      "Brülls",
+      "Haller",
+      "Seeler",
+      "Schäfer",
+      "Jugoslawien"
+    ]
+  }
+}

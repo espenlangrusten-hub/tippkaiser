@@ -1,0 +1,131 @@
+{
+  "id": "1988-06-17-ger-esp",
+  "date": "1988-06-17",
+  "competition": "euro",
+  "stage": "Gruppe 1",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Olympiastadion",
+  "city": "Munich",
+  "manager": "Franz Beckenbauer",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1988_Group_1",
+      "title": "UEFA Euro 1988 Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-spain-17-june-1988-241166/",
+      "title": "1988-06-17 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Eike Immel",
+      "pos": "GK"
+    },
+    {
+      "name": "Matthias Herget",
+      "pos": "CB"
+    },
+    {
+      "name": "Uli Borowka",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "RM"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "CM",
+      "off": 62
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "LM"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "off": 83
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Wolfram Wuttke",
+      "pos": "MF",
+      "on": 62
+    },
+    {
+      "name": "Frank Mill",
+      "pos": "FW",
+      "on": 83
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 29,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 51,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1988 Group 1",
+    "mustMention": [
+      "Immel",
+      "Herget",
+      "Borowka",
+      "Kohler",
+      "Brehme",
+      "Littbarski",
+      "Matthäus",
+      "Thon",
+      "Rolff",
+      "Klinsmann",
+      "Völler",
+      "Spanien"
+    ]
+  }
+}

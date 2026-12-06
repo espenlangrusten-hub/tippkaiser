@@ -1,0 +1,130 @@
+{
+  "id": "1966-07-23-ger-uru",
+  "date": "1966-07-23",
+  "competition": "world-cup",
+  "stage": "Viertelfinale",
+  "opponent": "Uruguay",
+  "opponentCode": "URU",
+  "norwayHome": true,
+  "score": [
+    4,
+    0
+  ],
+  "venue": "Hillsborough Stadium",
+  "city": "Sheffield",
+  "manager": "Helmut Schön",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage",
+      "title": "1966 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-uruguay-23-july-1966-229466/",
+      "title": "1966-07-23 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Hans Tilkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "MF"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "MF"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "RW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Siggi Held",
+      "pos": "CF"
+    },
+    {
+      "name": "Lothar Emmerich",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Helmut Haller",
+      "minute": 11,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Haller",
+      "minute": 83,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Franz Beckenbauer",
+      "minute": 70,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 75,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1966 FIFA World Cup knockout stage",
+    "mustMention": [
+      "Tilkowski",
+      "Höttges",
+      "Schulz",
+      "Weber",
+      "Schnellinger",
+      "Beckenbauer",
+      "Overath",
+      "Haller",
+      "Seeler",
+      "Held",
+      "Emmerich",
+      "Uruguay"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "id": "1978-06-14-ita-ger",
+  "date": "1978-06-14",
+  "competition": "world-cup",
+  "stage": "Gruppe A",
+  "opponent": "Italien",
+  "opponentCode": "ITA",
+  "norwayHome": false,
+  "score": [
+    0,
+    0
+  ],
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "manager": "Helmut Schön",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_A",
+      "title": "1978 FIFA World Cup Group A – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-italy-14-june-1978-234767/",
+      "title": "1978-06-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "CB"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB",
+      "captain": true
+    },
+    {
+      "name": "Rolf Rüssmann",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "LB"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "MF"
+    },
+    {
+      "name": "Herbert Zimmerman",
+      "pos": "MF",
+      "off": 53
+    },
+    {
+      "name": "Heinz Flohe",
+      "pos": "MF",
+      "off": 68
+    },
+    {
+      "name": "Bernd Hoelzenbein",
+      "pos": "MF"
+    },
+    {
+      "name": "Klaus Fischer",
+      "pos": "FW"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Harald Konopka",
+      "pos": "DF",
+      "on": 53
+    },
+    {
+      "name": "Erich Beer",
+      "pos": "MF",
+      "on": 68
+    }
+  ],
+  "goals": [],
+  "verify": {
+    "subject": "1978 FIFA World Cup Group A",
+    "mustMention": [
+      "Maier",
+      "Kaltz",
+      "Vogts",
+      "Rüssmann",
+      "Dietz",
+      "Bonhof",
+      "Zimmerman",
+      "Flohe",
+      "Hoelzenbein",
+      "Fischer",
+      "Rummenigge",
+      "Italien"
+    ]
+  }
+}

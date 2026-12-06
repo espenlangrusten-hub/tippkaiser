@@ -1,0 +1,149 @@
+{
+  "id": "1974-06-18-aus-ger",
+  "date": "1974-06-18",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "Australien",
+  "opponentCode": "AUS",
+  "norwayHome": false,
+  "score": [
+    3,
+    0
+  ],
+  "venue": "Volksparkstadion",
+  "city": "Hamburg",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_1",
+      "title": "1974 FIFA World Cup Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-australia-18-june-1974-232873/",
+      "title": "1974-06-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Hans-Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernhard Cullmann",
+      "pos": "CM",
+      "off": 67
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "RW"
+    },
+    {
+      "name": "Jupp Heynckes",
+      "pos": "LW",
+      "off": 46
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Jim Milisavljevic",
+      "pos": "GK"
+    },
+    {
+      "name": "Harry Williams",
+      "pos": "DF"
+    },
+    {
+      "name": "Johnny Watkiss",
+      "pos": "MF"
+    },
+    {
+      "name": "Attila Abonyi",
+      "pos": "MF",
+      "on": 45
+    },
+    {
+      "name": "Peter Ollerton",
+      "pos": "MF",
+      "on": 61
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Wolfgang Overath",
+      "minute": 12,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Bernhard Cullmann",
+      "minute": 34,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 53,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1974 FIFA World Cup Group 1",
+    "mustMention": [
+      "Maier",
+      "Beckenbauer",
+      "Vogts",
+      "Schwarzenbeck",
+      "Breitner",
+      "Hoeneß",
+      "Cullmann",
+      "Overath",
+      "Grabowski",
+      "Heynckes",
+      "Müller",
+      "Australien"
+    ]
+  }
+}

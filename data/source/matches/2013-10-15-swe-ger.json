@@ -1,0 +1,78 @@
+{
+  "id": "2013-10-15-swe-ger",
+  "date": "2013-10-15",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": false,
+  "score": [
+    5,
+    3
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/sweden-v-germany-15-october-2013-304321/",
+      "title": "2013-10-15 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Marcell Jansen",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Max Kruse",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

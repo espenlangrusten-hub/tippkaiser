@@ -1,0 +1,78 @@
+{
+  "id": "2021-03-25-ger-isl",
+  "date": "2021-03-25",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Island",
+  "opponentCode": "ISL",
+  "norwayHome": true,
+  "score": [
+    3,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-iceland-25-march-2021-369874/",
+      "title": "2021-03-25 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Matthias Ginter",
+      "pos": "DF"
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "DF"
+    },
+    {
+      "name": "Emre Can",
+      "pos": "MF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Lukas Klostermann",
+      "pos": "MF"
+    },
+    {
+      "name": "Ilkay Gündogan",
+      "pos": "MF"
+    },
+    {
+      "name": "Serge Gnabry",
+      "pos": "MF"
+    },
+    {
+      "name": "Leon Goretzka",
+      "pos": "MF"
+    },
+    {
+      "name": "Kai Havertz",
+      "pos": "MF"
+    },
+    {
+      "name": "Leroy Sané",
+      "pos": "MF"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

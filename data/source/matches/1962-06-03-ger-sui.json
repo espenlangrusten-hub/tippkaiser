@@ -1,0 +1,124 @@
+{
+  "id": "1962-06-03-ger-sui",
+  "date": "1962-06-03",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Schweiz",
+  "opponentCode": "SUI",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Estadio Nacional",
+  "city": "Santiago",
+  "manager": "Sepp Herberger",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup_Group_2",
+      "title": "1962 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-switzerland-03-june-1962-228150/",
+      "title": "1962-06-03 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Wolfgang Fahrian",
+      "pos": "GK"
+    },
+    {
+      "name": "Hans Nowak",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Willi Koslowski",
+      "pos": "CM"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "CM"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "RW",
+      "captain": true
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "SS"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "SS"
+    },
+    {
+      "name": "Albert Brülls",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Albert Brülls",
+      "minute": 45,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 59,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Schneiter",
+      "minute": 73,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1962 FIFA World Cup Group 2",
+    "mustMention": [
+      "Fahrian",
+      "Nowak",
+      "Schulz",
+      "Erhardt",
+      "Schnellinger",
+      "Koslowski",
+      "Szymaniak",
+      "Schäfer",
+      "Seeler",
+      "Haller",
+      "Brülls",
+      "Schweiz"
+    ]
+  }
+}

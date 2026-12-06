@@ -1,0 +1,125 @@
+{
+  "id": "1982-06-16-ger-alg",
+  "date": "1982-06-16",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Algerien",
+  "opponentCode": "ALG",
+  "norwayHome": true,
+  "score": [
+    1,
+    2
+  ],
+  "venue": "El Molinón",
+  "city": "Gijón",
+  "manager": "Jupp Derwall",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_2",
+      "title": "1982 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/algeria-v-germany-16-june-1982-237221/",
+      "title": "1982-06-16 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "DF"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF"
+    },
+    {
+      "name": "Wolfgang Dremmler",
+      "pos": "MF"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "MF"
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "MF",
+      "off": 83
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Horst Hrubesch",
+      "pos": "FW"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Rummenigge",
+      "minute": 67,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Madjer",
+      "minute": 54,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Belloumi",
+      "minute": 68,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1982 FIFA World Cup Group 2",
+    "mustMention": [
+      "Schumacher",
+      "Stielike",
+      "Kaltz",
+      "Förster",
+      "Briegel",
+      "Dremmler",
+      "Breitner",
+      "Magath",
+      "Rummenigge",
+      "Hrubesch",
+      "Littbarski",
+      "Algerien"
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "id": "1988-06-14-ger-den",
+  "date": "1988-06-14",
+  "competition": "euro",
+  "stage": "Gruppe 1",
+  "opponent": "Dänemark",
+  "opponentCode": "DEN",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Parkstadion",
+  "city": "Gelsenkirchen",
+  "manager": "Franz Beckenbauer",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1988_Group_1",
+      "title": "UEFA Euro 1988 Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-denmark-14-june-1988-241158/",
+      "title": "1988-06-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Eike Immel",
+      "pos": "GK"
+    },
+    {
+      "name": "Matthias Herget",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "CB",
+      "off": 33
+    },
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "RM"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LM"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF",
+      "off": 74
+    }
+  ],
+  "subs": [
+    {
+      "name": "Uli Borowka",
+      "pos": "DF",
+      "on": 33
+    },
+    {
+      "name": "Frank Mill",
+      "pos": "FW",
+      "on": 74
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 10,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Olaf Thon",
+      "minute": 85,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1988 Group 1",
+    "mustMention": [
+      "Immel",
+      "Herget",
+      "Kohler",
+      "Buchwald",
+      "Rolff",
+      "Littbarski",
+      "Matthäus",
+      "Thon",
+      "Brehme",
+      "Klinsmann",
+      "Völler",
+      "Dänemark"
+    ]
+  }
+}

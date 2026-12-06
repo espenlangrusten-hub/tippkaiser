@@ -1,0 +1,79 @@
+{
+  "id": "2014-09-07-ger-sco",
+  "date": "2014-09-07",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Schottland",
+  "opponentCode": "SCO",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "2-6-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-scotland-07-september-2014-312645/",
+      "title": "2014-09-07 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Benedikt Höwedes",
+      "pos": "DF"
+    },
+    {
+      "name": "Erik Durm",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Götze",
+      "pos": "MF"
+    },
+    {
+      "name": "Christoph Kramer",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Marco Reus",
+      "pos": "MF"
+    },
+    {
+      "name": "Sebastian Rudy",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

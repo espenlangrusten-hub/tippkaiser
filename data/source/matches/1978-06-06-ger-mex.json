@@ -1,0 +1,142 @@
+{
+  "id": "1978-06-06-ger-mex",
+  "date": "1978-06-06",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Mexiko",
+  "opponentCode": "MEX",
+  "norwayHome": true,
+  "score": [
+    6,
+    0
+  ],
+  "venue": "Estadio Chateau Carreras",
+  "city": "Córdoba",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_2",
+      "title": "1978 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/mexico-v-germany-06-june-1978-234744/",
+      "title": "1978-06-06 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "CB"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB",
+      "captain": true
+    },
+    {
+      "name": "Rolf Rüssmann",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "LB"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "MF"
+    },
+    {
+      "name": "Heinz Flohe",
+      "pos": "MF"
+    },
+    {
+      "name": "Hansi Müller",
+      "pos": "MF"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW"
+    },
+    {
+      "name": "Dieter Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "Klaus Fischer",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Dieter Müller",
+      "minute": 15,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Dieter Müller",
+      "minute": 30,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Rummenigge",
+      "minute": 38,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Rummenigge",
+      "minute": 73,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Heinz Flohe",
+      "minute": 44,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Heinz Flohe",
+      "minute": 89,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1978 FIFA World Cup Group 2",
+    "mustMention": [
+      "Maier",
+      "Kaltz",
+      "Vogts",
+      "Rüssmann",
+      "Dietz",
+      "Bonhof",
+      "Flohe",
+      "Müller",
+      "Rummenigge",
+      "Müller",
+      "Fischer",
+      "Mexiko"
+    ]
+  }
+}

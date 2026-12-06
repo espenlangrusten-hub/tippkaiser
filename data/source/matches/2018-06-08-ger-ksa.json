@@ -1,0 +1,79 @@
+{
+  "id": "2018-06-08-ger-ksa",
+  "date": "2018-06-08",
+  "competition": "friendly",
+  "opponent": "Saudi-Arabien",
+  "opponentCode": "KSA",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-5-2",
+  "importance": 2,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-saudi-arabia-08-june-2018-357675/",
+      "title": "2018-06-08 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Jonas Hector",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Marco Reus",
+      "pos": "MF"
+    },
+    {
+      "name": "Julian Draxler",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "Timo Werner",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "stage": "Freundschaftsspiel"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "1974-07-03-pol-ger",
+  "date": "1974-07-03",
+  "competition": "world-cup",
+  "stage": "Gruppe B",
+  "opponent": "Polen",
+  "opponentCode": "POL",
+  "norwayHome": false,
+  "score": [
+    1,
+    0
+  ],
+  "venue": "Waldstadion",
+  "city": "Frankfurt",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_B",
+      "title": "1974 FIFA World Cup Group B – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-poland-03-july-1974-232906/",
+      "title": "1974-07-03 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Hans-Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "RW"
+    },
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "LW"
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 76,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1974 FIFA World Cup Group B",
+    "mustMention": [
+      "Maier",
+      "Beckenbauer",
+      "Vogts",
+      "Schwarzenbeck",
+      "Breitner",
+      "Hoeneß",
+      "Bonhof",
+      "Overath",
+      "Grabowski",
+      "Hölzenbein",
+      "Müller",
+      "Polen"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "2006-03-22-ger-usa",
+  "date": "2006-03-22",
+  "competition": "friendly",
+  "opponent": "USA",
+  "opponentCode": "USA",
+  "norwayHome": true,
+  "score": [
+    4,
+    1
+  ],
+  "manager": "Jürgen Klinsmann",
+  "formation": "4-3-3",
+  "importance": 2,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-usa-22-march-2006-272947/",
+      "title": "2006-03-22 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Arne Friedrich",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Christoph Metzelder",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF"
+    },
+    {
+      "name": "Sebastian Kehl",
+      "pos": "MF"
+    },
+    {
+      "name": "Bernd Schneider",
+      "pos": "MF"
+    },
+    {
+      "name": "Gerald Asamoah",
+      "pos": "FW"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Łukasz Podolski",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "stage": "Freundschaftsspiel"
+}

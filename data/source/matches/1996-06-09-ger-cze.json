@@ -1,0 +1,137 @@
+{
+  "id": "1996-06-09-ger-cze",
+  "date": "1996-06-09",
+  "competition": "euro",
+  "stage": "Gruppe C",
+  "opponent": "Tschechien",
+  "opponentCode": "CZE",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Old Trafford",
+  "city": "Manchester",
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1996_Group_C",
+      "title": "UEFA Euro 1996 Group C – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-czech-republic-09-june-1996-246603/",
+      "title": "1996-06-09 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB",
+      "captain": true,
+      "off": 14
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "DM"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "RM"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "LM"
+    },
+    {
+      "name": "Fredi Bobic",
+      "pos": "SS",
+      "off": 65
+    },
+    {
+      "name": "Stefan Kuntz",
+      "pos": "CF",
+      "off": 83
+    }
+  ],
+  "subs": [
+    {
+      "name": "Markus Babbel",
+      "pos": "DF",
+      "on": 14
+    },
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF",
+      "on": 65
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW",
+      "on": 83
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Christian Ziege",
+      "minute": 26,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Andreas Möller",
+      "minute": 32,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1996 Group C",
+    "mustMention": [
+      "Köpke",
+      "Sammer",
+      "Helmer",
+      "Kohler",
+      "Eilts",
+      "Reuter",
+      "Möller",
+      "Häßler",
+      "Ziege",
+      "Bobic",
+      "Kuntz",
+      "Tschechien"
+    ]
+  }
+}

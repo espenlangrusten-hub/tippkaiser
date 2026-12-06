@@ -1,0 +1,149 @@
+{
+  "id": "1994-06-27-ger-kor",
+  "date": "1994-06-27",
+  "competition": "world-cup",
+  "stage": "Gruppe C",
+  "opponent": "Südkorea",
+  "opponentCode": "KOR",
+  "norwayHome": true,
+  "score": [
+    3,
+    2
+  ],
+  "venue": "Cotton Bowl",
+  "city": "Dallas",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_Group_C",
+      "title": "1994 FIFA World Cup Group C – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-korea-republic-27-june-1994-245147/",
+      "title": "1994-06-27 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF"
+    },
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "FW"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB",
+      "captain": true,
+      "off": 64
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "MF",
+      "off": 75
+    }
+  ],
+  "subs": [
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF",
+      "on": 75
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF",
+      "on": 64
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 12,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 37,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Karl-Heinz Riedle",
+      "minute": 20,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hwang Sun-hong",
+      "minute": 52,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hong Myung-bo",
+      "minute": 63,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1994 FIFA World Cup Group C",
+    "mustMention": [
+      "Illgner",
+      "Brehme",
+      "Kohler",
+      "Buchwald",
+      "Häßler",
+      "Riedle",
+      "Matthäus",
+      "Berthold",
+      "Sammer",
+      "Klinsmann",
+      "Effenberg",
+      "Südkorea"
+    ]
+  }
+}

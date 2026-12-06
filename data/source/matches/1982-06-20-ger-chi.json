@@ -1,0 +1,107 @@
+{
+  "id": "1982-06-20-ger-chi",
+  "date": "1982-06-20",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Chile",
+  "opponentCode": "CHI",
+  "norwayHome": true,
+  "score": [
+    4,
+    1
+  ],
+  "venue": "El Molinón",
+  "city": "Gijón",
+  "manager": "Jupp Derwall",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup_Group_2",
+      "title": "1982 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/chile-v-germany-20-june-1982-237236/",
+      "title": "1982-06-20 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "DF"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Wolfgang Dremmler",
+      "pos": "MF"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "MF",
+      "off": 61
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "MF"
+    },
+    {
+      "name": "Horst Hrubesch",
+      "pos": "FW"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "FW",
+      "off": 79
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "verify": {
+    "subject": "1982 FIFA World Cup Group 2",
+    "mustMention": [
+      "Schumacher",
+      "Stielike",
+      "Kaltz",
+      "Förster",
+      "Briegel",
+      "Rummenigge",
+      "Dremmler",
+      "Breitner",
+      "Magath",
+      "Hrubesch",
+      "Littbarski",
+      "Chile"
+    ]
+  }
+}

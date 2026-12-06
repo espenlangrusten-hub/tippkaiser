@@ -1,0 +1,78 @@
+{
+  "id": "2002-08-21-bul-ger",
+  "date": "2002-08-21",
+  "competition": "friendly",
+  "opponent": "Bulgarien",
+  "opponentCode": "BUL",
+  "norwayHome": false,
+  "score": [
+    2,
+    2
+  ],
+  "manager": "Rudi Völler",
+  "formation": "2-6-2",
+  "importance": 2,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/bulgaria-v-germany-21-august-2002-249344/",
+      "title": "2002-08-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Zdravko Zdravkov",
+      "pos": "GK"
+    },
+    {
+      "name": "Rosen Kirilov",
+      "pos": "DF"
+    },
+    {
+      "name": "Ivailo Petkov",
+      "pos": "DF"
+    },
+    {
+      "name": "Krasimir Balakov",
+      "pos": "MF"
+    },
+    {
+      "name": "Radostin Kishishev",
+      "pos": "MF"
+    },
+    {
+      "name": "Predrag Pažin",
+      "pos": "MF"
+    },
+    {
+      "name": "Georgi Peev",
+      "pos": "MF"
+    },
+    {
+      "name": "Milen Petkov",
+      "pos": "MF"
+    },
+    {
+      "name": "Stilian Petrov",
+      "pos": "MF"
+    },
+    {
+      "name": "Dimitar Berbatov",
+      "pos": "FW"
+    },
+    {
+      "name": "Martin Petrov",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [],
+  "stage": "Freundschaftsspiel"
+}

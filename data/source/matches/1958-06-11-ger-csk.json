@@ -1,0 +1,130 @@
+{
+  "id": "1958-06-11-ger-csk",
+  "date": "1958-06-11",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "Tschechoslowakei",
+  "opponentCode": "CSK",
+  "norwayHome": true,
+  "score": [
+    2,
+    2
+  ],
+  "venue": "Olympiastadion",
+  "city": "Helsingborg",
+  "manager": "Sepp Herberger",
+  "formation": "4-1-5",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_Group_1",
+      "title": "1958 FIFA World Cup Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-czechoslovakia-11-june-1958-227121/",
+      "title": "1958-06-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Fritz Herkenrath",
+      "pos": "GK"
+    },
+    {
+      "name": "Georg Stollenwerk",
+      "pos": "DF"
+    },
+    {
+      "name": "Erich Juskowiak",
+      "pos": "DF"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "DF"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "DF"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "MF"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "FW"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "FW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "FW"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Bernhard Klodt",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Hans Schäfer",
+      "minute": 60,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 71,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Dvořák",
+      "minute": 24,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Zikán",
+      "minute": 42,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1958 FIFA World Cup Group 1",
+    "mustMention": [
+      "Herkenrath",
+      "Stollenwerk",
+      "Juskowiak",
+      "Schnellinger",
+      "Erhardt",
+      "Szymaniak",
+      "Rahn",
+      "Walter",
+      "Seeler",
+      "Schäfer",
+      "Klodt",
+      "Tschechoslowakei"
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "id": "1958-06-15-ger-nir",
+  "date": "1958-06-15",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "Nordirland",
+  "opponentCode": "NIR",
+  "norwayHome": true,
+  "score": [
+    2,
+    2
+  ],
+  "venue": "Malmö Stadion",
+  "city": "Malmö",
+  "manager": "Sepp Herberger",
+  "formation": "3-2-5",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_Group_1",
+      "title": "1958 FIFA World Cup Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/northern-ireland-v-west-germany-15-june-1958-227131/",
+      "title": "1958-06-15 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Fritz Herkenrath",
+      "pos": "GK"
+    },
+    {
+      "name": "Georg Stollenwerk",
+      "pos": "DF"
+    },
+    {
+      "name": "Erich Juskowiak",
+      "pos": "DF"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "DF"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "MF"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "MF"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "FW"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "FW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "FW"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Bernhard Klodt",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 20,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 78,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "McParland",
+      "minute": 18,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "McParland",
+      "minute": 60,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1958 FIFA World Cup Group 1",
+    "mustMention": [
+      "Herkenrath",
+      "Stollenwerk",
+      "Juskowiak",
+      "Erhardt",
+      "Eckel",
+      "Szymaniak",
+      "Rahn",
+      "Walter",
+      "Seeler",
+      "Schäfer",
+      "Klodt",
+      "Nordirland"
+    ]
+  }
+}

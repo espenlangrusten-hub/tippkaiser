@@ -1,0 +1,149 @@
+{
+  "id": "1980-06-14-ger-ned",
+  "date": "1980-06-14",
+  "competition": "euro",
+  "stage": "Gruppe 1",
+  "opponent": "Niederlande",
+  "opponentCode": "NED",
+  "norwayHome": true,
+  "score": [
+    3,
+    2
+  ],
+  "venue": "Stadio San Paolo",
+  "city": "Naples",
+  "manager": "Jupp Derwall",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1980_Group_1",
+      "title": "UEFA Euro 1980 Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-netherlands-14-june-1980-235921/",
+      "title": "1980-06-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "CB",
+      "captain": true,
+      "off": 73
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "RWB"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "LWB"
+    },
+    {
+      "name": "Bernd Schuster",
+      "pos": "CM"
+    },
+    {
+      "name": "Hansi Müller",
+      "pos": "CM",
+      "off": 65
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "AM"
+    },
+    {
+      "name": "Horst Hrubesch",
+      "pos": "CF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Felix Magath",
+      "pos": "MF",
+      "on": 65
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "on": 73
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Klaus Allofs",
+      "minute": 20,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Klaus Allofs",
+      "minute": 60,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Klaus Allofs",
+      "minute": 65,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Rep",
+      "minute": 79,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "W. van de Kerkhof",
+      "minute": 85,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1980 Group 1",
+    "mustMention": [
+      "Schumacher",
+      "Dietz",
+      "Stielike",
+      "Förster",
+      "Kaltz",
+      "Briegel",
+      "Schuster",
+      "Müller",
+      "Rummenigge",
+      "Hrubesch",
+      "Allofs",
+      "Niederlande"
+    ]
+  }
+}

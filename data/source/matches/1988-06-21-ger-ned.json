@@ -1,0 +1,137 @@
+{
+  "id": "1988-06-21-ger-ned",
+  "date": "1988-06-21",
+  "competition": "euro",
+  "stage": "Halbfinale",
+  "opponent": "Niederlande",
+  "opponentCode": "NED",
+  "norwayHome": true,
+  "score": [
+    1,
+    2
+  ],
+  "venue": "Volksparkstadion",
+  "city": "Hamburg",
+  "manager": "Franz Beckenbauer",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1988_knockout_stage",
+      "title": "UEFA Euro 1988 knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-netherlands-21-june-1988-241191/",
+      "title": "1988-06-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Eike Immel",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Borowka",
+      "pos": "RB"
+    },
+    {
+      "name": "Matthias Herget",
+      "pos": "CB",
+      "off": 44
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LB"
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "RM"
+    },
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Frank Mill",
+      "pos": "LM",
+      "off": 79
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Hans Pflügler",
+      "pos": "DF",
+      "on": 44
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 79
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Lothar Matthäus",
+      "minute": 55,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "R. Koeman",
+      "minute": 74,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Van Basten",
+      "minute": 88,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1988 knockout stage",
+    "mustMention": [
+      "Immel",
+      "Borowka",
+      "Herget",
+      "Kohler",
+      "Brehme",
+      "Thon",
+      "Rolff",
+      "Matthäus",
+      "Mill",
+      "Völler",
+      "Klinsmann",
+      "Niederlande"
+    ]
+  }
+}

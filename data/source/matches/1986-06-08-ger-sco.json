@@ -1,0 +1,137 @@
+{
+  "id": "1986-06-08-ger-sco",
+  "date": "1986-06-08",
+  "competition": "world-cup",
+  "stage": "Gruppe E",
+  "opponent": "Schottland",
+  "opponentCode": "SCO",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Estadio La Corregidora",
+  "city": "Querétaro",
+  "manager": "Franz Beckenbauer",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup_Group_E",
+      "title": "1986 FIFA World Cup Group E – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-scotland-08-june-1986-239896/",
+      "title": "1986-06-08 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF",
+      "off": 63
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF"
+    },
+    {
+      "name": "Norbert Eder",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Klaus Augenthaler",
+      "pos": "DF"
+    },
+    {
+      "name": "Felix Magath",
+      "pos": "MF"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "off": 75
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "FW"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "DF",
+      "on": 63
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW",
+      "on": 75
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 23,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Klaus Allofs",
+      "minute": 49,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Strachan",
+      "minute": 18,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1986 FIFA World Cup Group E",
+    "mustMention": [
+      "Schumacher",
+      "Briegel",
+      "Förster",
+      "Eder",
+      "Berthold",
+      "Augenthaler",
+      "Magath",
+      "Matthäus",
+      "Littbarski",
+      "Allofs",
+      "Völler",
+      "Schottland"
+    ]
+  }
+}

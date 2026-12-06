@@ -1,0 +1,142 @@
+{
+  "id": "1966-07-30-eng-ger",
+  "date": "1966-07-30",
+  "competition": "world-cup",
+  "stage": "Finale",
+  "opponent": "England",
+  "opponentCode": "ENG",
+  "norwayHome": false,
+  "score": [
+    2,
+    4
+  ],
+  "venue": "Wembley Stadium",
+  "city": "London",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 5,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_final",
+      "title": "1966 FIFA World Cup final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/england-v-germany-30-july-1966-229470/",
+      "title": "1966-07-30 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Hans Tilkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "RB"
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "CM"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Emmerich",
+      "pos": "LW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Sigfried Held",
+      "pos": "CF"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Helmut Haller",
+      "minute": 12,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Wolfgang Weber",
+      "minute": 89,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hurst",
+      "minute": 18,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hurst",
+      "minute": 101,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hurst",
+      "minute": 120,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Peters",
+      "minute": 78,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1966 FIFA World Cup final",
+    "mustMention": [
+      "Tilkowski",
+      "Schulz",
+      "Höttges",
+      "Weber",
+      "Schnellinger",
+      "Haller",
+      "Beckenbauer",
+      "Overath",
+      "Emmerich",
+      "Seeler",
+      "Held",
+      "England"
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "id": "1966-07-12-ger-sui",
+  "date": "1966-07-12",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Schweiz",
+  "opponentCode": "SUI",
+  "norwayHome": true,
+  "score": [
+    5,
+    0
+  ],
+  "venue": "Hillsborough Stadium",
+  "city": "Sheffield",
+  "manager": "Helmut Schön",
+  "formation": "5-2-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2",
+      "title": "1966 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/switzerland-v-germany-12-july-1966-229441/",
+      "title": "1966-07-12 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Hans Tilkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "CM"
+    },
+    {
+      "name": "Albert Brülls",
+      "pos": "RW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Sigfried Held",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Sigfried Held",
+      "minute": 16,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Haller",
+      "minute": 21,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Haller",
+      "minute": 77,
+      "kind": "pen"
+    },
+    {
+      "team": "norway",
+      "name": "Franz Beckenbauer",
+      "minute": 40,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Franz Beckenbauer",
+      "minute": 52,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1966 FIFA World Cup Group 2",
+    "mustMention": [
+      "Tilkowski",
+      "Höttges",
+      "Schulz",
+      "Weber",
+      "Schnellinger",
+      "Beckenbauer",
+      "Overath",
+      "Haller",
+      "Brülls",
+      "Seeler",
+      "Held",
+      "Schweiz"
+    ]
+  }
+}

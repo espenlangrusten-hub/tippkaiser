@@ -1,0 +1,78 @@
+{
+  "id": "2009-10-10-rus-ger",
+  "date": "2009-10-10",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Russland",
+  "opponentCode": "RUS",
+  "norwayHome": false,
+  "score": [
+    1,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/russia-v-germany-10-october-2009-288939/",
+      "title": "2009-10-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Igor Akinfeev",
+      "pos": "GK"
+    },
+    {
+      "name": "Alexander Anyukov",
+      "pos": "DF"
+    },
+    {
+      "name": "Vassili Berezutskiy",
+      "pos": "DF"
+    },
+    {
+      "name": "Sergei Ignashevich",
+      "pos": "DF"
+    },
+    {
+      "name": "Yuri Zhirkov",
+      "pos": "DF"
+    },
+    {
+      "name": "Vladimir Bystrov",
+      "pos": "MF"
+    },
+    {
+      "name": "Igor Denisov",
+      "pos": "MF"
+    },
+    {
+      "name": "Igor Semshov",
+      "pos": "MF"
+    },
+    {
+      "name": "Konstantin Zyryonov",
+      "pos": "MF"
+    },
+    {
+      "name": "Andrei Arshavin",
+      "pos": "FW"
+    },
+    {
+      "name": "Alexander Kerzhakov",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

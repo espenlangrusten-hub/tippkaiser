@@ -1,0 +1,155 @@
+{
+  "id": "1974-06-30-ger-swe",
+  "date": "1974-06-30",
+  "competition": "world-cup",
+  "stage": "Gruppe B",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": true,
+  "score": [
+    4,
+    2
+  ],
+  "venue": "Rheinstadion",
+  "city": "Düsseldorf",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup_Group_B",
+      "title": "1974 FIFA World Cup Group B – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-sweden-30-june-1974-232895/",
+      "title": "1974-06-30 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Hans-Georg Schwarzenbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "Paul Breitner",
+      "pos": "LB"
+    },
+    {
+      "name": "Uli Hoeneß",
+      "pos": "CM"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CM"
+    },
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "RW",
+      "off": 83
+    },
+    {
+      "name": "Dieter Herzog",
+      "pos": "LW",
+      "off": 64
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "RW",
+      "on": 64
+    },
+    {
+      "name": "Heinz Flohe",
+      "pos": "LW",
+      "on": 83
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Wolfgang Overath",
+      "minute": 51,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rainer Bonhof",
+      "minute": 52,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Grabowski",
+      "minute": 76,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uli Hoeneß",
+      "minute": 89,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Edström",
+      "minute": 24,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Sandberg",
+      "minute": 53,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "1974 FIFA World Cup Group B",
+    "mustMention": [
+      "Maier",
+      "Beckenbauer",
+      "Vogts",
+      "Schwarzenbeck",
+      "Breitner",
+      "Hoeneß",
+      "Bonhof",
+      "Overath",
+      "Hölzenbein",
+      "Herzog",
+      "Müller",
+      "Schweden"
+    ]
+  }
+}

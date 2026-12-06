@@ -1,0 +1,125 @@
+{
+  "id": "1984-06-20-ger-esp",
+  "date": "1984-06-20",
+  "competition": "euro",
+  "stage": "Gruppe 2",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": true,
+  "score": [
+    0,
+    1
+  ],
+  "venue": "Parc des Princes",
+  "city": "Paris",
+  "manager": "Jupp Derwall",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:wikipedia-paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1984_Group_2",
+      "title": "UEFA Euro 1984 Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-spain-20-june-1984-238511/",
+      "title": "1984-06-20 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever kontrollert mot 11v11 (etternavn). Automatisk sammenstilling."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Harald Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "CB"
+    },
+    {
+      "name": "Bernd Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "CB"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "CB"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM"
+    },
+    {
+      "name": "Norbert Meier",
+      "pos": "CM",
+      "off": 60
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "CM",
+      "off": 76
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "RW",
+      "captain": true
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF"
+    },
+    {
+      "name": "Klaus Allofs",
+      "pos": "LW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Wolfgang Rolff",
+      "pos": "MF",
+      "on": 76
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 60
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Maceda",
+      "minute": 90,
+      "kind": "goal"
+    }
+  ],
+  "verify": {
+    "subject": "UEFA Euro 1984 Group 2",
+    "mustMention": [
+      "Schumacher",
+      "Stielike",
+      "Förster",
+      "Förster",
+      "Briegel",
+      "Matthäus",
+      "Meier",
+      "Brehme",
+      "Rummenigge",
+      "Völler",
+      "Allofs",
+      "Spanien"
+    ]
+  }
+}

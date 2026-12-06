@@ -1,0 +1,79 @@
+{
+  "id": "1995-10-11-wal-ger",
+  "date": "1995-10-11",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Wales",
+  "opponentCode": "WAL",
+  "norwayHome": false,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "2-6-2",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/wales-v-germany-11-october-1995-246056/",
+      "title": "1995-10-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "MF"
+    },
+    {
+      "name": "Steffen Freund",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Hässler",
+      "pos": "MF"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF"
+    },
+    {
+      "name": "Heiko Herrlich",
+      "pos": "FW"
+    },
+    {
+      "name": "Jurgen Klinsmann",
+      "pos": "FW",
+      "captain": true
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

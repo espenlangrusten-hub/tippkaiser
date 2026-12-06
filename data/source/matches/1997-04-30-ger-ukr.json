@@ -1,0 +1,78 @@
+{
+  "id": "1997-04-30-ger-ukr",
+  "date": "1997-04-30",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Ukraine",
+  "opponentCode": "UKR",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "manager": "Berti Vogts",
+  "formation": "2-5-3",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-ukraine-30-april-1997-247541/",
+      "title": "1997-04-30 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF"
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "MF"
+    },
+    {
+      "name": "Jorg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Dariusz Wosz",
+      "pos": "MF"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Fredi Bobic",
+      "pos": "FW"
+    },
+    {
+      "name": "Jurgen Klinsmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

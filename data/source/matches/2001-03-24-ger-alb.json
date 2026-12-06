@@ -1,0 +1,78 @@
+{
+  "id": "2001-03-24-ger-alb",
+  "date": "2001-03-24",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Albanien",
+  "opponentCode": "ALB",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Rudi Völler",
+  "formation": "2-5-3",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-albania-24-march-2001-271074/",
+      "title": "2001-03-24 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "DF"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "DF"
+    },
+    {
+      "name": "Sebastian Deisler",
+      "pos": "MF"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "MF"
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "MF"
+    },
+    {
+      "name": "Carsten Ramelow",
+      "pos": "MF"
+    },
+    {
+      "name": "Mehmet Scholl",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Marco Bode",
+      "pos": "FW"
+    },
+    {
+      "name": "Oliver Neuville",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

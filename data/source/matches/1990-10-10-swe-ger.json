@@ -1,0 +1,79 @@
+{
+  "id": "1990-10-10-swe-ger",
+  "date": "1990-10-10",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": false,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "4-5-1",
+  "importance": 3,
+  "tags": [
+    "import:11v11-paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/sweden-v-germany-10-october-1990-242592/",
+      "title": "1990-10-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat og trener fra 11v11. Kun én kilde for oppstillingen."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Thomas Ravelli",
+      "pos": "GK"
+    },
+    {
+      "name": "Jan Eriksson",
+      "pos": "DF"
+    },
+    {
+      "name": "Glenn Hysén",
+      "pos": "DF",
+      "captain": true
+    },
+    {
+      "name": "Roland Nilsson",
+      "pos": "DF"
+    },
+    {
+      "name": "Sulo Vaattovaara",
+      "pos": "DF"
+    },
+    {
+      "name": "Tomas Brolin",
+      "pos": "MF"
+    },
+    {
+      "name": "Klas Ingesson",
+      "pos": "MF"
+    },
+    {
+      "name": "Ulrik Jansson",
+      "pos": "MF"
+    },
+    {
+      "name": "Joakim Nilsson",
+      "pos": "MF"
+    },
+    {
+      "name": "Stefan Rehn",
+      "pos": "MF"
+    },
+    {
+      "name": "Stefan Pettersson",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}
