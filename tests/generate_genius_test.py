@@ -754,16 +754,17 @@ class RoundFourSpacing(unittest.TestCase):
         order = json.loads((src_path() / "trener-genius.json").read_text(encoding="utf-8"))
         coach_of = {q["id"]: q["coachId"] for q in quiz}
         live_reviews = [r for r in order if r["sourceId"] in live_ids]
-        # live entries come first and are the same objects as before (checked against origin/main when it is there)
-        self.assertEqual(order[:len(live_reviews)], live_reviews)
-        main = _main_file("trener-genius.json")
-        if main is not None:
-            self.assertEqual(order[:len(main)], main, "the live reviews changed")
-            main_q = _main_file("trenerquiz.json")
-            self.assertEqual(quiz[:len(main_q)], main_q, "the live questions changed")
-            main_rounds = P.build_rounds(main, {q["id"]: q["coachId"] for q in main_q})
-            self.assertEqual(len(main_rounds), 81)
-            self.assertEqual(P.build_rounds(order, coach_of)[:81], main_rounds)
+        live_quiz = [q for q in quiz if q["id"] in live_ids]
+        # The 333 live questions and their reviews stay a prefix; after the bank was
+        # merged to main, origin/main is no longer a copy of that prefix, so the
+        # comparison uses the live-bank-ids fixture (Boss QA: the 81 live rounds).
+        self.assertEqual(len(live_ids), 333)
+        self.assertEqual(len(live_quiz), 333)
+        self.assertEqual(quiz[:333], live_quiz, "the live questions are no longer the file prefix")
+        self.assertEqual(order[:len(live_reviews)], live_reviews, "the live reviews are no longer the file prefix")
+        live_rounds = P.build_rounds(live_reviews, {q["id"]: q["coachId"] for q in live_quiz})
+        self.assertEqual(len(live_rounds), 81)
+        self.assertEqual(P.build_rounds(order, coach_of)[:81], live_rounds)
         fact_of = {q["id"]: (q["coachId"], G.honour_group(q.get("honour", "")) if q.get("honour") else None, None) for q in quiz}
         rounds = P.build_rounds(order, coach_of)
         new = rounds[81:]
@@ -874,16 +875,6 @@ class RoundFiveSourceYearConflicts(unittest.TestCase):
 
 def src_path():
     return ROOT / "data/source"
-
-
-def _main_file(name):
-    """The file as on origin/main, or None when this checkout has no such ref (the unit tests must not need git)."""
-    import subprocess
-    try:
-        out = subprocess.run(["git", "show", f"origin/main:data/source/{name}"], cwd=ROOT, capture_output=True, check=True, timeout=20)
-        return json.loads(out.stdout.decode("utf-8"))
-    except Exception:
-        return None
 
 
 def _fact_key(q):
