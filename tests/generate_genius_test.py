@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import re
 import unittest
 from pathlib import Path
 
@@ -303,9 +304,12 @@ class RoundThreeQuestionRules(unittest.TestCase):
         self.assertEqual(who["prompt"], "Welche Trainerin gewann 1997 als Nationaltrainerin die Frauen-Europameisterschaft?")
 
     def test_obscure_cups_are_hard_to_place(self):
-        qs = build([fact(2012, "lc", de="den Ligapokal"), fact(2013, "league")])
+        qs = build([fact(2012, "lc", de="den Ligapokal"), fact(2013, "league", club="FC Bayern München"),
+                    fact(2014, "league", club="FC Red Bull Salzburg")])
         self.assertEqual([q["difficulty"] for q in qs if q["honour"] == "lc" and q["kind"] == "who"], [3])
-        self.assertEqual([q["difficulty"] for q in qs if q["honour"] == "league" and q["kind"] == "who"], [1])
+        by_year = {q["year"]: q["difficulty"] for q in qs if q["honour"] == "league" and q["kind"] == "who"}
+        self.assertEqual(by_year[2013], 1)   # a league title in a big-five league stays easy
+        self.assertEqual(by_year[2014], 2)   # a title elsewhere is moved up one level (Boss round 4, BØR 5)
 
     def test_distractor_years_must_exist_under_that_name(self):
         v = P.year_is_valid
@@ -423,3 +427,384 @@ class PublishedBankAfterBossRoundThree(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+# ---------------------------------------------------------------------------------------------------------------
+# Boss QA round 4 (PR #22, fbc2348): a distractor year that is also a true year, and the bare «Supercup».
+# ---------------------------------------------------------------------------------------------------------------
+
+def _fixture(name):
+    return json.loads((FIX / name).read_text(encoding="utf-8"))
+
+
+class RoundFourSourceYears(unittest.TestCase):
+    """Every year the sources list counts, not only the facts the strict parser could place."""
+
+    def test_both_years_are_read_when_a_season_link_hides_the_second(self):
+        de = """
+[[FC Schalke 04]]:
+* [[DFB-Pokal]] (2): [[DFB-Pokal 2000/01|2001]], [[DFB-Pokal 2001/02|2002]]
+"""
+        got = {(g, y) for g, y, _c in G.loose_honour_entries(de, "de")}
+        self.assertEqual(got, {("cup", 2001), ("cup", 2002)})
+
+    def test_boundary_year_keeps_its_club_and_the_alle_note_is_read(self):
+        section = """
+; Portugal
+<small>(alle FC Porto)</small>
+* [[Primeira Liga|Meister]] (2): [[Primeira Liga 2002/03|2003]], [[Primeira Liga 2003/04|2004]]
+"""
+        spells = [{"start": 2002, "end": 2004, "club": "FC Porto"}, {"start": 2004, "end": 2007, "club": "FC Chelsea"}]
+        fs = G.parse_honour_lines(section, "José Mourinho", spells=spells)
+        self.assertEqual({(f["year"], f["club"]) for f in fs if f["honour"] == "league"},
+                         {(2003, "FC Porto"), (2004, "FC Porto")})
+
+    def test_year_where_the_coach_changed_club_goes_to_the_club_named_on_the_line(self):
+        spells = [{"start": 2003, "end": 2007, "club": "FC Zürich"}, {"start": 2007, "end": 2009, "club": "Hertha BSC"}]
+        fs = G.parse_honour_lines("* 2007: Schweizer Meister (FC Zürich)", "Lucien Favre", spells=spells)
+        self.assertEqual([(f["year"], f["club"]) for f in fs], [(2007, "FC Zürich")])
+
+    def test_english_article_adds_the_year_the_german_one_lacks(self):
+        en = """
+===Manager===
+'''Guangzhou Evergrande'''
+*[[Chinese Super League]]: 2015, 2016, 2017
+*[[Chinese FA Cup]]: 2016
+'''Individual'''
+*Chinese Super League Manager of the Year: 2015
+===Player===
+'''Servette'''
+*[[Nationalliga A]]: 1985
+"""
+        got = {(g, y) for g, y, _c in G.loose_honour_entries(G.en_honours_section("== Honours ==" + en), "en")}
+        self.assertEqual({y for g, y in got if g == "league"}, {2015, 2016, 2017})
+        self.assertNotIn(("league", 1985), got)
+
+    def test_assistant_jobs_are_not_head_coach_spells_and_assistant_titles_are_not_titles(self):
+        wiki = """| trainer_tabelle =
+{{Team-Station|1986–1990|[[Deutsche Fußballnationalmannschaft|Deutschland]] (Assistent)}}
+{{Team-Station|1965–1970|[[Deutsche Fußballnationalmannschaft|Deutschland]] (Assistenz)}}
+{{Team-Station|1985–1990|[[Real Madrid Castilla]]}}
+{{Team-Station|1990–1993|[[FC Test]]}}
+}}"""
+        self.assertEqual([s["club"] for s in G.parse_trainer_spells(wiki)], ["FC Test"])
+        fs = G.parse_honour_lines("* Weltmeister: 1990 (als Co-Trainer)", "Test")
+        self.assertEqual(fs, [])
+
+    def test_national_team_job_is_not_junk_so_the_title_stays(self):
+        spells = [{"start": 2006, "end": 2021, "club": "Deutschland"}]
+        fs = G.parse_honour_lines("* [[Fußball-Weltmeisterschaft|Weltmeister]]: [[Fußball-Weltmeisterschaft 2014|2014]]", "Joachim Löw", spells=spells)
+        self.assertEqual([(f["year"], f["honour"], f["club"]) for f in fs], [(2014, "wc", "Nationalmannschaft")])
+
+
+class RoundFourQuestionRules(unittest.TestCase):
+    def setUp(self):
+        self._saved = (set(G.LIVE_KEYS), dict(G.LIVE_FACTS), set(G.EXISTING_PROMPTS))
+        G.LIVE_KEYS.clear()
+        G.LIVE_FACTS.clear()
+        G.EXISTING_PROMPTS.clear()
+
+    def tearDown(self):
+        G.LIVE_KEYS.clear()
+        G.LIVE_KEYS.update(self._saved[0])
+        G.LIVE_FACTS.clear()
+        G.LIVE_FACTS.update(self._saved[1])
+        G.EXISTING_PROMPTS.clear()
+        G.EXISTING_PROMPTS.update(self._saved[2])
+
+    def questions(self, facts_, loose=()):
+        text = " ".join(str(f["year"]) for f in facts_)
+        return G.questions_from_facts(facts_, "Test Trainer", "test-trainer", "Test Trainer", "Test Trainer", text, text, loose=loose)
+
+    def kinds(self, qs):
+        return {q["kind"] for q in qs}
+
+    def test_year_question_is_dropped_when_the_sources_list_a_second_year_the_bank_does_not_have(self):
+        f = fact(2001, "cup", club="FC Schalke 04", de="den DFB-Pokal")
+        self.assertIn("year", self.kinds(self.questions([f])))
+        loose = [("cup", 2001, "FC Schalke 04"), ("cup", 2002, "FC Schalke 04")]
+        self.assertNotIn("year", self.kinds(self.questions([f], loose)))
+
+    def test_a_source_year_without_a_club_counts_for_every_club(self):
+        f = fact(2016, "league", club="Guangzhou Evergrande")
+        self.assertNotIn("year", self.kinds(self.questions([f], [("league", 2016, None), ("league", 2017, None)])))
+
+    def test_a_title_with_another_club_does_not_block_the_year_question(self):
+        f = fact(2004, "league", club="FC Porto")
+        loose = [("league", 2004, "FC Porto"), ("league", 2010, "Inter Mailand")]
+        self.assertIn("year", self.kinds(self.questions([f, fact(2010, "league", club="Inter Mailand")], loose)))
+
+    def test_national_supercups_always_carry_their_nationality(self):
+        cases = [("AC Mailand", 2004, "den italienischen Supercup"), ("Real Madrid", 2001, "den spanischen Supercup"),
+                 ("FC Bayern München", 2016, "den deutschen Supercup"),
+                 ("Nottingham Forest", 1978, "den englischen Supercup (Charity Shield)"),
+                 ("Chelsea FC", 2009, "den englischen Supercup (Community Shield)")]
+        for club, year, label in cases:
+            qs = self.questions([fact(year, "sc", club=club, de="den Supercup")])
+            prompts = [q["prompt"] for q in qs]
+            self.assertTrue(prompts)
+            for p in prompts:
+                self.assertIn(label, p)
+                self.assertNotRegex(p, r"den Supercup\b")
+            self.assertTrue(all(q["honour_de"] == label for q in qs), club)
+
+    def test_unknown_country_falls_back_to_the_national_label_never_the_bare_word(self):
+        qs = self.questions([fact(2010, "sc", club="FC Unbekannt", de="den Supercup")])
+        for q in qs:
+            self.assertIn("den nationalen Supercup", q["prompt"])
+
+    def test_edition_year_is_not_mixed_with_calendar_year(self):
+        qs = self.questions([fact(2020, "fcwc", club="FC Bayern München", de="die Klub-Weltmeisterschaft")])
+        for q in qs:
+            self.assertIn("Ausgabe" if q["kind"] == "year" else "Ausgabe 2020", q["prompt"])
+        self.assertTrue(any("Februar 2021" in q["prompt"] for q in qs))
+        year_q = [q for q in qs if q["kind"] == "year"]
+        self.assertTrue(year_q and "Ausgabejahr" in year_q[0]["prompt"])
+        tk = self.questions([fact(2025, "sc", club="Fenerbahçe Istanbul", de="den Supercup")])
+        self.assertTrue(all("Ausgabe 2025" in q["prompt"] and "Januar 2026" in q["prompt"] for q in tk if q["kind"] != "year"))
+
+    def test_other_competitions_have_no_edition_note(self):
+        qs = self.questions([fact(2019, "fcwc", club="FC Liverpool", de="die Klub-Weltmeisterschaft")])
+        self.assertFalse(any("Ausgabe" in q["prompt"] for q in qs))
+
+    def test_obscure_league_titles_are_one_level_up_but_champions_league_stays_easy(self):
+        qs = self.questions([fact(2004, "cl", club="FC Porto", de="die Champions League"),
+                             fact(2012, "league", club="Dinamo Zagreb"),
+                             fact(2013, "league", club="Borussia Dortmund")])
+        who = {(q["honour"], q["year"]): q["difficulty"] for q in qs if q["kind"] == "who"}
+        self.assertEqual(who[("cl", 2004)], 1)
+        self.assertEqual(who[("league", 2012)], 2)
+        self.assertEqual(who[("league", 2013)], 1)
+
+    def test_women_titles_use_the_women_wording(self):
+        f = fact(2005, "euro", club="Nationalmannschaft", de="die Europameisterschaft")
+        f["women"] = True
+        qs = G.questions_from_facts([f], "Tina Theune", "tina-theune", "Tina Theune", "Tina Theune", "2005", "2005", female=True)
+        self.assertTrue(qs)
+        for q in qs:
+            self.assertIn("Frauen-Europameisterschaft", q["prompt"])
+        self.assertTrue(all(q.get("women_comp") for q in qs))
+
+
+class RoundFourDistractors(unittest.TestCase):
+    """Distractor years are never a true year (all years of the sources), coaches are in office, clubs from one country."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.source_years = _fixture("source-years.json")
+        cls.spells = _fixture("spells.json")
+        cls.boss = _fixture("boss-runde4-ma.json")
+
+    def setUp(self):
+        self._saved = (dict(P.SOURCE_YEARS), dict(P.SPELLS))
+        P.SOURCE_YEARS.clear()
+        P.SOURCE_YEARS.update(self.source_years)
+        P.SPELLS.clear()
+        P.SPELLS.update(self.spells)
+
+    def tearDown(self):
+        P.SOURCE_YEARS.clear()
+        P.SOURCE_YEARS.update(self._saved[0])
+        P.SPELLS.clear()
+        P.SPELLS.update(self._saved[1])
+
+    def test_fixture_matches_the_nine_boss_items(self):
+        self.assertEqual(len(self.boss), 9)
+        self.assertEqual({b["klasse"] for b in self.boss}, {"a", "b"})
+        for b in self.boss:
+            years = {y for g, y, _c in P._by_name(P.SOURCE_YEARS, b["coach"]) if g == b["group"]}
+            self.assertTrue(set(b["true_years"]) <= years, (b["id"], sorted(years)))
+
+    def test_distractor_picker_never_returns_another_true_year(self):
+        for b in self.boss:
+            year = int(b["answer"])
+            club = {"tq-huub-stevens-7": "FC Schalke 04", "tq-lucien-favre-6": "FC Zürich", "tq-jose-mourinho-20": "FC Porto",
+                    "tq-jose-mourinho-53": "Inter Mailand", "tq-luiz-felipe-scolari-3": "Guangzhou Evergrande"}.get(b["id"], "AC Mailand")
+            honour = {"cup": "cup", "league": "league", "sc": "sc"}[b["group"]]
+            q = {"id": b["id"], "coachId": b["id"], "coachName": b["coach"], "kind": "year", "answer": b["answer"], "year": year,
+                 "honour": honour, "club": club, "honour_de": "die Meisterschaft"}
+            out = P.pick_distractors(q, {}, [], [], {})
+            self.assertIsNotNone(out, b["id"])
+            true = P.source_group_years(b["coach"], b["group"])
+            for d in out:
+                self.assertNotIn(int(d), true, f"{b['id']}: distractor {d} is a true year {sorted(true)}")
+
+    def test_no_distractor_year_in_the_published_bank_is_a_true_year(self):
+        quiz, reviews, names, live_ids = _bank()
+        checked = 0
+        for q in quiz:
+            if q["id"] in live_ids or not q["prompt"].startswith(("In welchem Jahr", "In welchem Ausgabejahr")):
+                continue
+            r = reviews.get(q["id"])
+            if r is None:
+                continue
+            true = P.source_group_years(names[q["coachId"]], G.live_group(q["prompt"]))
+            if not true:
+                continue
+            checked += 1
+            for d in r["distractors"]:
+                self.assertNotIn(int(d), true - {int(q["answer"]["label"])}, f"{q['id']}: {q['prompt']} -> {d}")
+        self.assertGreater(checked, 100)
+
+    def test_year_questions_in_the_published_bank_have_exactly_one_true_year_in_the_sources(self):
+        quiz, _reviews, names, live_ids = _bank()
+        for q in quiz:
+            if q["id"] in live_ids or not q["prompt"].startswith(("In welchem Jahr", "In welchem Ausgabejahr")):
+                continue
+            if re.search(r"Nationaltrainer", q["prompt"]):
+                continue
+            entries = P._by_name(P.SOURCE_YEARS, names[q["coachId"]]) or []
+            group = G.live_group(q["prompt"])
+            _y, club, _k = G.parse_live_question(q, names[q["coachId"]])
+            mine = {y for g, y, c in entries if g == group and (c is None or not club or G.clubs_match(club, c))}
+            self.assertLessEqual(len(mine), 1, f"{q['id']}: {q['prompt']} {sorted(mine)}")
+
+    def test_the_nine_boss_items_are_gone_or_clean(self):
+        quiz, reviews, _names, _live = _bank()
+        by_pair = {}
+        for q in quiz:
+            by_pair.setdefault((G.fold(q["prompt"]), G.fold(q["answer"]["label"])), q)
+        for b in self.boss:
+            hit = by_pair.get((G.fold(b["prompt"]), G.fold(b["answer"])))
+            if hit is None:
+                continue
+            self.assertNotEqual(b["klasse"], "b", f"{b['id']} is back with the bare «Supercup»")
+            self.assertTrue(set(map(int, reviews[hit["id"]]["distractors"])).isdisjoint(b["true_years"]), b["id"])
+
+    def test_no_bare_supercup_in_the_new_bank(self):
+        quiz, _r, _n, live_ids = _bank()
+        for q in quiz:
+            if q["id"] in live_ids or "Supercup" not in q["prompt"] and "Super Cup" not in q["prompt"]:
+                continue
+            if "UEFA Super Cup" in q["prompt"]:
+                continue
+            self.assertNotRegex(q["prompt"], r"\b(den|die|der) (Supercup|Super Cup)\b", q["prompt"])
+
+    def test_who_distractors_were_head_coaches_in_that_year(self):
+        quiz, reviews, names, live_ids = _bank()
+        checked = 0
+        for q in quiz:
+            if q["id"] in live_ids or not q["prompt"].startswith(("Welcher Trainer", "Welche Trainerin")):
+                continue
+            m = re.search(r"\b(19\d\d|20\d\d)\b", q["prompt"])
+            if not m:
+                continue
+            year = int(m.group(1))
+            national = bool(re.search(r"Nationaltrainer", q["prompt"]))
+            for d in reviews[q["id"]]["distractors"]:
+                if P._by_name(P.SPELLS, d):
+                    checked += 1
+                    self.assertTrue(P.coach_active(d, year, {}), f"{q['id']}: {d} in {year}: {q['prompt']}")
+        self.assertGreater(checked, 500)
+
+    def test_mourinho_is_not_a_distractor_for_robson_at_porto_in_1994(self):
+        self.assertFalse(P.coach_active("José Mourinho", 1994, {}))
+        quiz, reviews, names, _live = _bank()
+        for q in quiz:
+            if "1994" in q["prompt"] and "Porto" in q["prompt"] and q["prompt"].startswith("Welcher Trainer"):
+                self.assertNotIn("José Mourinho", reviews[q["id"]]["distractors"], q["prompt"])
+
+    def test_new_status_is_never_verified_for_auto_checked_entries(self):
+        quiz, _r, _n, live_ids = _bank()
+        for q in quiz:
+            if q["id"] not in live_ids:
+                self.assertNotEqual(q["status"], "verified", q["id"])
+                self.assertEqual(q["status"], "single_source", q["id"])
+
+
+class RoundFourSpacing(unittest.TestCase):
+    """The shuffle before the round builder: coach spacing, fact spacing, live rounds byte-identical, runway."""
+
+    def synthetic(self, coaches=30, per_coach=8):
+        reviews, coach_of, fact_of = [], {}, {}
+        for c in range(coaches):
+            for k in range(per_coach):
+                sid = f"q-{c}-{k}"
+                level = (1, 2, 2, 3)[k % 4] if k < 4 else (2, 2, 3, 2)[k % 4]
+                reviews.append({"sourceId": sid, "difficulty": level, "distractors": ["a", "b", "c"]})
+                coach_of[sid] = f"coach-{c}"
+                fact_of[sid] = (f"coach-{c}", "league", 2000 + k // 2)   # two question types per fact
+        return reviews, coach_of, fact_of
+
+    def test_new_rounds_do_not_repeat_a_coach_back_to_back_and_keep_facts_apart(self):
+        reviews, coach_of, fact_of = self.synthetic()
+        live = [r for r in reviews if r["sourceId"] in {"q-0-0", "q-1-1", "q-2-2", "q-3-3"}]   # exactly one live round
+        new = [r for r in reviews if r not in live]
+        n_live = len(P.build_rounds(live, coach_of))
+        self.assertGreaterEqual(n_live, 1)
+        planned = P.plan_new_reviews(live, new, coach_of, fact_of)
+        self.assertEqual(planned[:len(live)], live)
+        self.assertEqual(sorted(r["sourceId"] for r in planned), sorted(r["sourceId"] for r in reviews))
+        rep = P.spacing_report(P.build_rounds(planned, coach_of), coach_of, fact_of, n_live)
+        plain = P.spacing_report(P.build_rounds(live + new, coach_of), coach_of, fact_of, n_live)
+        self.assertEqual(rep["roundsSharingACoachWithNext"], 0, rep)
+        self.assertGreaterEqual(rep["minCoachGap"], 2, rep)
+        self.assertLess(rep["factRepeatsCloserThan14"], plain["factRepeatsCloserThan14"] or 1, (rep, plain))
+        self.assertGreater(plain["roundsSharingACoachWithNext"], 0, "the unplanned order should be the bad one")
+
+    def test_live_rounds_do_not_change_whatever_the_new_order_is(self):
+        reviews, coach_of, fact_of = self.synthetic(coaches=12)
+        live, new = reviews[:40], reviews[40:]
+        before = P.build_rounds(live, coach_of)
+        after = P.build_rounds(P.plan_new_reviews(live, new, coach_of, fact_of), coach_of)
+        self.assertEqual(after[:len(before)], before)
+
+    def test_published_bank_keeps_the_81_live_rounds_and_spreads_the_new_ones(self):
+        quiz, reviews, _names, live_ids = _bank()
+        order = json.loads((src_path() / "trener-genius.json").read_text(encoding="utf-8"))
+        coach_of = {q["id"]: q["coachId"] for q in quiz}
+        live_reviews = [r for r in order if r["sourceId"] in live_ids]
+        # live entries come first and are the same objects as before (checked against origin/main when it is there)
+        self.assertEqual(order[:len(live_reviews)], live_reviews)
+        main = _main_file("trener-genius.json")
+        if main is not None:
+            self.assertEqual(order[:len(main)], main, "the live reviews changed")
+            main_q = _main_file("trenerquiz.json")
+            self.assertEqual(quiz[:len(main_q)], main_q, "the live questions changed")
+            main_rounds = P.build_rounds(main, {q["id"]: q["coachId"] for q in main_q})
+            self.assertEqual(len(main_rounds), 81)
+            self.assertEqual(P.build_rounds(order, coach_of)[:81], main_rounds)
+        fact_of = {q["id"]: (q["coachId"], G.honour_group(q.get("honour", "")) if q.get("honour") else None, None) for q in quiz}
+        rounds = P.build_rounds(order, coach_of)
+        new = rounds[81:]
+        self.assertGreaterEqual(len(new), 186, "the runway no longer reaches 30.6.2027 (27.12.2026 + 186 rounds)")
+        for a, b in zip(new, new[1:]):
+            self.assertFalse({coach_of[x] for x in a} & {coach_of[x] for x in b}, "same coach in two consecutive new rounds")
+        # the same fact (coach, kind of title, year) at least 14 rounds apart
+        last = {}
+        for i, r in enumerate(new):
+            for sid in r:
+                q = next(x for x in quiz if x["id"] == sid) if False else None
+        by_id = {q["id"]: q for q in quiz}
+        for i, r in enumerate(new):
+            for sid in r:
+                key = _fact_key(by_id[sid])
+                if key is None:
+                    continue
+                if key in last:
+                    self.assertGreaterEqual(i - last[key], 14, f"{key} again after {i - last[key]} rounds")
+                last[key] = i
+
+
+def src_path():
+    return ROOT / "data/source"
+
+
+def _main_file(name):
+    """The file as on origin/main, or None when this checkout has no such ref (the unit tests must not need git)."""
+    import subprocess
+    try:
+        out = subprocess.run(["git", "show", f"origin/main:data/source/{name}"], cwd=ROOT, capture_output=True, check=True, timeout=20)
+        return json.loads(out.stdout.decode("utf-8"))
+    except Exception:
+        return None
+
+
+def _fact_key(q):
+    year, _club, kind = G.parse_live_question(q, None)
+    if kind not in {"who", "club", "year"} or year is None:
+        return None
+    group = G.live_group(q["prompt"])
+    if group == "other":
+        return None
+    return (q["coachId"], group, year)

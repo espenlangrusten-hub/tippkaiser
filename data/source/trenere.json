@@ -1757,6 +1757,20 @@
     }
   },
   {
+    "id": "aime-jacquet",
+    "name": "Aimé Jacquet",
+    "nicknames": [],
+    "nationality": null,
+    "spells": [],
+    "honours": [],
+    "episodes": [],
+    "status": "recall",
+    "leads": [],
+    "verify": {
+      "subject": "Aimé Jacquet"
+    }
+  },
+  {
     "id": "luiz-felipe-scolari",
     "name": "Luiz Felipe Scolari",
     "nicknames": [],
@@ -1782,6 +1796,20 @@
     "leads": [],
     "verify": {
       "subject": "Matt Busby"
+    }
+  },
+  {
+    "id": "enzo-bearzot",
+    "name": "Enzo Bearzot",
+    "nicknames": [],
+    "nationality": null,
+    "spells": [],
+    "honours": [],
+    "episodes": [],
+    "status": "recall",
+    "leads": [],
+    "verify": {
+      "subject": "Enzo Bearzot"
     }
   },
   {
@@ -1880,6 +1908,20 @@
     "leads": [],
     "verify": {
       "subject": "Frank Rijkaard"
+    }
+  },
+  {
+    "id": "roberto-mancini",
+    "name": "Roberto Mancini",
+    "nicknames": [],
+    "nationality": null,
+    "spells": [],
+    "honours": [],
+    "episodes": [],
+    "status": "recall",
+    "leads": [],
+    "verify": {
+      "subject": "Roberto Mancini"
     }
   },
   {

@@ -166,7 +166,16 @@ def trainer_honours_section(wikitext: str) -> str:
 
 
 def strip_non_head_coach_clauses(text: str) -> str:
-    """Drop parenthetical/italic years credited as player or assistant, not head coach."""
+    """Drop parenthetical/italic years credited as player or assistant, not head coach.
+
+    «1990 (als Co-Trainer)»: the parenthesis belongs to the year before it, so that year goes too."""
+    text = re.sub(
+        r"(?:(?:\[\[[^\]|]*\|)?(?:19|20)\d{2}(?:/\d{2,4})?(?:\]\])?[\s,]*(?:und\s+)?)+"
+        r"\(\s*(?:als co-?trainer(?:in)?|als assistent(?:in)?|als spieler(?:in)?|als verbandsverantwortliche[rn]?)[^()]*\)",
+        " ",
+        text,
+        flags=re.I,
+    )
     text = re.sub(
         r"\([^()]*(?:als co-?trainer(?:in)?|als spieler(?:in)?|als verbandsverantwortliche[rn]?)[^()]*\)",
         " ",
@@ -244,6 +253,11 @@ def parse_trainer_spells(wikitext: str) -> list[dict]:
     m = re.search(r"\|\s*trainer_tabelle\s*=(.*?)(?:\n\s*\|\s*\w|\n\}\})", wikitext, re.S | re.I)
     block = m.group(1) if m else ""
     for sm in TEAM_STATION_RE.finditer(block):
+        end_cell = block.find("}}", sm.end())
+        cell = fold(sm.group(2) + (block[sm.end():end_cell] if end_cell != -1 else ""))
+        # Assistant, youth and amateur jobs are not head-coach jobs (Osieck was Beckenbauer's assistant in 1990).
+        if re.search(r"assisten[tz]|co-?trainer|jugend|\bu[-\s]?\d{2}\b|amateure|junioren|nachwuchs|interpreter|scout|castilla|\bii\b|\bam\.|zweite mannschaft|reserves|katalon", cell):
+            continue
         span = parse_year_span(sm.group(1))
         club = normalize_club(sm.group(2)) or plain_wiki(sm.group(2)).strip()
         if not span or not club or is_junk_club(club):
@@ -447,6 +461,11 @@ CLUB_ALIASES = {
     "atletico madrid": "Atlético Madrid", "sevilla": "FC Sevilla",
     "valencia": "FC Valencia", "napoli": "SSC Neapel", "roma": "AS Rom",
     "lazio": "Lazio Rom", "ss lazio": "Lazio Rom",
+    "bayern munich": "FC Bayern München", "inter milan": "Inter Mailand", "inter": "Inter Mailand",
+    "milan": "AC Mailand", "juventus fc": "Juventus Turin", "as roma": "AS Rom", "ssc napoli": "SSC Neapel",
+    "cologne": "1. FC Köln", "fc cologne": "1. FC Köln", "sporting cp": "Sporting Lissabon",
+    "paris saint germain": "Paris Saint-Germain", "atletico de madrid": "Atlético Madrid",
+    "bayer leverkusen": "Bayer 04 Leverkusen", "borussia monchengladbach": "Borussia Mönchengladbach",
     "deutsche fußballnationalmannschaft": "die deutsche Nationalmannschaft",
     "deutsche nationalmannschaft": "die deutsche Nationalmannschaft",
 }
@@ -562,6 +581,14 @@ MIXED_SPLIT_RX = re.compile(
     r"\s+und\s+(?=(?:[a-zäöüß]+ischer\s+)?(?:Pokalsieger|Meister|Supercupsieger|Ligapokalsieger)\b)"
 )
 
+def club_hint(plain: str) -> str | None:
+    """Club named inside the bullet itself: «2007: Schweizer Meister (FC Zürich)» or «… mit Borussia Dortmund»."""
+    m = re.search(r"\(([^()]{3,60})\)\s*$", plain) or re.search(r"\bmit (?:dem |der |den )?([A-ZÄÖÜ][^,;()]{2,50})$", plain)
+    if not m:
+        return None
+    c = normalize_club(m.group(1))
+    return c if c and not is_junk_club(c) else None
+
 def split_mixed_title_clauses(text: str) -> str:
     """«Club: türkischer Pokalsieger 1984/85 und türkischer Meister 1986/87» is two titles.
 
@@ -606,10 +633,29 @@ def parse_honour_lines(section: str, coach: str, spells: list[dict] | None = Non
                 cand = normalize_club(heading)
                 if cand and fold(cand) not in COUNTRIES_NOT_CLUBS and fold(cand) not in JUNK_CLUB:
                     default_club = cand
+            elif hf in COUNTRIES_NOT_CLUBS:
+                default_club = None  # a new country block: the previous «(alle X)» no longer applies
             continue
-        ctx = re.search(r"^\(alle (?:mit )?([^)]+)\)", line, re.I)
+        ctx = re.search(r"^\(alle (?:mit )?([^)]+)\)", plain_wiki(line), re.I)  # also «<small>(alle FC Porto)</small>»
         if ctx:
             default_club = normalize_club(ctx.group(1))
+            continue
+        # Plain club headings («[[FC Schalke 04]]:», «Hertha BSC:») set the club for the bullets below.
+        # Without this, a year on a spell boundary (Stevens 2002, Mourinho 2004) lost its club and the fact.
+        if not line.startswith(("*", "=", "{", "|", "<", "#")) and line.endswith(":") and len(line) < 90:
+            heading = plain_wiki(line[:-1])
+            hf = fold(heading)
+            if re.search(r"^als spieler|^als co-?trainer", hf) and not re.search(r"als (chef)?trainer|als nationaltrainer", hf):
+                skip_player_block = True
+                default_club = None
+            elif re.search(r"^als (chef)?trainer|^als nationaltrainer", hf):
+                skip_player_block = False
+            elif hf in COUNTRIES_NOT_CLUBS or "nationalmannschaft" in hf or "auszeichnung" in hf or not heading:
+                default_club = None
+            else:
+                cand = normalize_club(heading)
+                if cand and fold(cand) not in COUNTRIES_NOT_CLUBS and fold(cand) not in JUNK_CLUB:
+                    default_club = cand
             continue
         if not re.match(r"^\*", line):
             continue
@@ -662,7 +708,7 @@ def parse_honour_lines(section: str, coach: str, spells: list[dict] | None = Non
         if re.search(NON_TOP_TIER_RX, pl) and not re.search(r"ddr-oberliga", pl):
             continue
         # Titles as a player, not as coach (SPIELER).
-        if re.search(r"als spieler(in)?\b|im jugend|a-jugend|b-jugend|u-?1[679]|u-?19|u-?17|junioren(meister|pokal)|youth league", pl) and not re.search(r"als (chef)?trainer(in)?|als manager", pl):
+        if re.search(r"als spieler(in)?\b|im jugend|a-jugend|b-jugend|\bu[-\s]?(?:1[5-9]|2[0-3])\b|junioren(meister|pokal)|youth league", pl) and not re.search(r"als (chef)?trainer(in)?|als manager", pl):
             continue
         if re.search(r"technischer direktor|co-trainer|assistenztrainer|assistent trainer", pl):
             continue
@@ -689,6 +735,7 @@ def parse_honour_lines(section: str, coach: str, spells: list[dict] | None = Non
         pairs = parse_year_club_pairs(plain_wiki(tail), default_club)
         if not pairs:
             years = extract_years(plain)
+            hint = club_hint(plain)
             if years and spells:
                 inferred = []
                 for y in years:
@@ -697,8 +744,12 @@ def parse_honour_lines(section: str, coach: str, spells: list[dict] | None = Non
                         hits = [sp for sp in hits if is_national_team(sp["club"])]
                     else:
                         hits = [sp for sp in hits if not is_national_team(sp["club"])]
-                    if len({club_key(sp["club"]) for sp in hits}) == 1:
+                    if national and hits:
+                        inferred.append((y, "Nationalmannschaft"))  # the spell names the country, not a club
+                    elif len({club_key(sp["club"]) for sp in hits}) == 1:
                         inferred.append((y, hits[0]["club"]))
+                    elif hint and any(clubs_match(hint, sp["club"]) for sp in hits):
+                        inferred.append((y, next(sp["club"] for sp in hits if clubs_match(hint, sp["club"]))))
                     elif default_club:
                         inferred.append((y, default_club))
                     elif national:
@@ -743,9 +794,12 @@ def parse_honour_lines(section: str, coach: str, spells: list[dict] | None = Non
                 fh, hde_use = "ec1", "den Europapokal der Landesmeister"
             if fh == "cwc" and year > 1999:
                 continue
+            # A women's national-team title of a (male) coach: «Europameister der Frauen 1989».
+            women = fh in {"wc", "euro"} and bool(re.search(r"frauen", fold(plain)) or
+                                                   any("frauen" in fold(sp["club"]) for sp in (spells or []) if sp["start"] <= year <= sp["end"]))
             facts.append({
                 "coach": coach, "year": year, "club": club, "honour": fh,
-                "honour_de": hde_use, "difficulty": diff, "source_line": plain,
+                "honour_de": hde_use, "difficulty": diff, "source_line": plain, "women": women,
             })
     if spells:
         facts = [f for f in facts if honour_year_allowed(f, spells)]
@@ -789,6 +843,139 @@ LIVE_FACTS: dict = defaultdict(list)  # (coachId, group) -> [(year, club or None
 
 LEAGUE_HONOURS = {"league", "laliga", "seriea", "pl", "l1", "erediv", "at", "ch", "ddr", "tr", "sco", "por", "bel", "gre", "wleague"}
 CUP_HONOURS = {"cup", "wcup", "coppa", "facup", "fdgb"}
+
+# --- «All years in the sources» ----------------------------------------------------------------
+# The strict parser drops anything it cannot place (spell boundaries, unknown honour names). The
+# year rules (one right year per question, no distractor that is also true) must not depend on that,
+# so this second, deliberately generous reader collects every title year per honour group from the
+# German honours section and the English «Honours» section (Boss QA round 4).
+EN_GROUP_RULES = [
+    (r"uefa super cup|european super cup", "usc"),
+    (r"intercontinental|club world cup|world club cup|fifa club", "world"),
+    (r"afc champions", "acl"),
+    (r"cup winners|cupwinners", "cwc"),
+    (r"champions league|european cup|champion clubs", "ec"),
+    (r"uefa cup|europa league|fairs cup|conference league", "el"),
+    (r"confederations", "confed"),
+    (r"olympic", "oly"),
+    (r"super ?cup|supercopa|supercoppa|community shield|charity shield|supertaca|trophee des champions|cruyff shield|johan cruyff|super kupa|siege? des champions", "sc"),
+    (r"league cup|coupe de la ligue|ligapokal|efl cup|carabao|taca da liga|copa de la liga", "lc"),
+    (r"world cup", "wc"),
+    (r"european championship|uefa euro|nations league|africa cup|asian cup|copa america", "euro"),
+    (r"\bcup\b|copa|coupe|coppa|taca|pokal|beker|kupa|\bfa cup\b|\bkup\b", "cup"),
+    (r"league|liga|serie a|bundesliga|eredivisie|ligue 1|division|premiership|championship|super lig|nationalliga|scudetto|meister", "league"),
+]
+LOOSE_SKIP_RX = (r"promotion|aufstieg|runner|second place|silver|third place|bronze|finalist|vize|zweiter|dritter|vierter|fourth|"
+                 r"manager of|coach of|player of|trainer des|trainer der|award|auszeichnung|top scor|golden|individual|"
+                 r"hall of fame|order of|knight|officer|commander|record")
+
+def _strip_wiki_noise(s: str) -> str:
+    s = re.sub(r"<ref[^>]*?/>|<ref[^>]*>.*?</ref>", " ", s, flags=re.S)
+    s = re.sub(r"<!--.*?-->", " ", s, flags=re.S)
+    for _ in range(4):
+        s = re.sub(r"\{\{[^{}]*\}\}", " ", s)
+    return s
+
+def _years_loose(tail: str) -> list[int]:
+    """Season ranges («2005–06», «2005/06») give the end year; single years stay as they are."""
+    out: list[int] = []
+    consumed: list[tuple[int, int]] = []
+    for m in re.finditer(r"\b(19\d{2}|20\d{2})\s*[/–—-]\s*(\d{4}|\d{2})\b", tail):
+        start, b = int(m.group(1)), m.group(2)
+        end = int(b) if len(b) == 4 else (start // 100) * 100 + int(b)
+        if len(b) == 2 and end < start:
+            end += 100
+        if end - start > 1:  # a span of years («1996–2002»), not a season: keep both ends
+            out.extend([start, end])
+        else:
+            out.append(end)
+        consumed.append(m.span())
+    for m in re.finditer(r"\b(19[2-9]\d|20[0-2]\d)\b", tail):
+        if any(a <= m.start() and m.end() <= b for a, b in consumed):
+            continue
+        out.append(int(m.group(1)))
+    return [y for y in dict.fromkeys(out) if 1924 <= y <= 2026]
+
+def _group_of_label(label: str, lang: str) -> str | None:
+    lf = fold(label)
+    if lang == "en":
+        for rx, grp in EN_GROUP_RULES:
+            if re.search(rx, lf):
+                return grp
+        return None
+    for rx, hid, _hde, _d in HONOUR_PATTERNS:
+        if re.search(rx, lf):
+            if hid == "prom":
+                return None
+            return honour_group(hid)
+    return None
+
+def loose_honour_entries(text: str, lang: str) -> list[tuple[str, int, str | None]]:
+    """(group, year, club or None) for every title bullet in an honours section, without the strict filters."""
+    out: list[tuple[str, int, str | None]] = []
+    club = None
+    sec_skip = False    # inside a «Player» / «Assistant» section (set by == headings)
+    blk_skip = False    # inside a bold «Individual» block
+    for raw in _strip_wiki_noise(text).splitlines():
+        line = raw.strip()
+        if not line:
+            continue
+        hm = re.match(r"^=+\s*(.+?)\s*=+$", line)
+        if hm:
+            hl = fold(plain_wiki(hm.group(1)))
+            sec_skip = bool(re.search(r"assistant|co-?trainer|interpreter|player|spieler|youth|jugend|individual|auszeichnung|statistic|record|reference", hl))
+            blk_skip = False
+            club = None
+            continue
+        bold = re.match(r"^'{3}\s*(.+?)\s*'{3}:?$", line)
+        if line.startswith(";") or bold:
+            head = plain_wiki(bold.group(1) if bold else line.lstrip(";").strip())
+            hf = fold(head)
+            if re.search(r"individual|auszeichnung|^als spieler|player|assistant", hf):
+                blk_skip = True
+                club = None
+            else:
+                blk_skip = False
+                ctx = re.search(r"\(alle (?:mit )?([^)]+)\)", head, re.I)
+                club = (normalize_club(ctx.group(1)) if ctx else None) or (normalize_club(head) if hf not in COUNTRIES_NOT_CLUBS and hf not in {"international"} else None)
+            continue
+        pl = plain_wiki(line)
+        ctx = re.match(r"^\(alle (?:mit )?([^)]+)\)", pl, re.I)
+        if ctx:
+            club = normalize_club(ctx.group(1))
+            continue
+        if not line.startswith(("*", "#")):
+            if line.endswith(":") and len(line) < 90:
+                head = plain_wiki(line[:-1])
+                hf = fold(head)
+                club = None if (hf in COUNTRIES_NOT_CLUBS or not head or "auszeichnung" in hf) else normalize_club(head)
+            continue
+        if sec_skip or blk_skip:
+            continue
+        body = re.sub(r"^[*#]+\s*", "", pl)
+        if re.search(LOOSE_SKIP_RX, fold(body)):
+            continue
+        label, sep, tail = body.partition(":")
+        if not sep:
+            continue
+        grp = _group_of_label(label, lang)
+        if not grp:
+            continue
+        yrs = _years_loose(tail)
+        if not yrs:
+            continue
+        tail_c = re.sub(r"\s+", " ", tail).strip()
+        by_year = {}
+        for py, pc in parse_year_club_pairs(tail_c, club):
+            by_year.setdefault(py, pc)
+        hint = club_hint(tail_c)
+        for y in yrs:
+            out.append((grp, y, by_year.get(y) or hint or club))
+    return out
+
+def en_honours_section(wikitext: str) -> str:
+    m = re.search(r"^==\s*(?:Honou?rs|Titles|Achievements|Career honou?rs)\s*==\s*$(.*?)(?=^==[^=]|\Z)", wikitext or "", re.S | re.M | re.I)
+    return m.group(1) if m else ""
 
 def honour_group(h: str) -> str:
     if h in LEAGUE_HONOURS:
@@ -893,19 +1080,96 @@ def make_id(coach_id: str, n: int) -> str:
 
 FEMALE_NT_DE = {"wc": "die Frauen-Weltmeisterschaft", "euro": "die Frauen-Europameisterschaft"}
 
+# Country of a club by name fragment (folded). Used for national supercup names, difficulty and distractor pools.
+CLUB_COUNTRY_FRAGMENTS = {
+    "ger": ["bayern", "dortmund", "leverkusen", "leipzig", "monchengladbach", "frankfurt", "stuttgart", "werder", "bremen", "koln",
+            "schalke", "hamburger", "wolfsburg", "hoffenheim", "hertha", "kaiserslautern", "mainz", "freiburg", "augsburg", "union berlin",
+            "nurnberg", "hannover", "bochum", "duisburg", "bremerhaven", "rumeln", "niederkirchen", "jena", "siegen", "rheine", "dresden", "fortuna dusseldorf", "1860", "karlsruhe", "bielefeld"],
+    "eng": ["manchester", "liverpool", "arsenal", "chelsea", "tottenham", "derby county", "nottingham", "ipswich", "newcastle", "everton",
+            "aston villa", "leeds", "leicester", "blackburn", "west ham"],
+    "esp": ["real madrid", "barcelona", "atletico", "sevilla", "valencia", "villarreal", "deportivo", "athletic bilbao", "real sociedad", "betis"],
+    "ita": ["mailand", "milan", "inter", "juventus", "rom", "neapel", "lazio", "sampdoria", "florenz", "fiorentina", "parma", "torino", "turin", "atalanta", "bergamo", "genua", "udinese"],
+    "fra": ["paris saint", "olympique", "monaco", "lille", "bordeaux", "nantes", "saint-etienne", "rennes", "nizza", "lens", "auxerre"],
+    "ned": ["ajax", "psv", "feyenoord", "az alkmaar", "twente", "vitesse", "utrecht"],
+    "por": ["porto", "benfica", "sporting", "braga", "leiria"],
+    "tur": ["galatasaray", "fenerbahce", "besiktas", "trabzonspor", "bursaspor", "basaksehir", "kocaelispor"],
+    "sco": ["celtic", "rangers", "aberdeen", "hearts", "hibernian", "dundee", "midlothian"],
+    "aut": ["salzburg", "austria wien", "rapid wien", "sturm graz", "linzer", "lask", "wacker innsbruck", "austria salzburg"],
+    "sui": ["young boys", "zurich", "basel", "grasshopper", "aarau", "zug", "servette", "luzern", "sankt gallen", "yverdon"],
+    "bel": ["anderlecht", "brugge", "brugg", "standard", "genk", "gent"],
+    "gre": ["aek", "olympiakos", "panathinaikos", "paok"],
+    "swe": ["goteborg", "malmo", "aik"],
+    "nor": ["molde", "rosenborg", "valerenga", "brann"],
+    "srb": ["partizan", "roter stern", "crvena"],
+    "lux": ["dudelingen", "f91", "jeunesse esch"],
+    "chn": ["guangzhou", "shanghai", "beijing", "shandong"],
+    "jpn": ["urawa", "kashima", "nagoya", "sanfrecce", "gamba", "yokohama", "jubilo"],
+    "uae": ["al-ahli dubai", "al-ain", "al-wahda", "al-jazira", "al-shabab dubai"],
+    "cyp": ["apollon limassol", "anorthosis", "apoel", "omonia"],
+    "uzb": ["bunyodkor", "pakhtakor", "neftchi", "lokomotiv taschkent"],
+}
+SUPERCUP_ADJ = {
+    "ger": "deutschen", "eng": "englischen", "esp": "spanischen", "ita": "italienischen", "fra": "französischen",
+    "ned": "niederländischen", "por": "portugiesischen", "tur": "türkischen", "sco": "schottischen", "aut": "österreichischen",
+    "sui": "Schweizer", "bel": "belgischen", "gre": "griechischen", "swe": "schwedischen", "nor": "norwegischen",
+    "lux": "luxemburgischen", "chn": "chinesischen", "jpn": "japanischen", "uae": "emiratischen", "srb": "serbischen",
+    "cyp": "zyprischen", "uzb": "usbekischen",
+}
+BIG_FIVE = {"ger", "eng", "esp", "ita", "fra"}
+# Big-five clubs that are not household names: a who-question on their title is not «leicht».
+LESS_KNOWN_BIG_FIVE = ("derby county", "nottingham", "ipswich", "blackburn", "leicester", "leeds", "sunderland", "lens", "auxerre", "nantes")
+# Edition year and calendar year differ: (honour group, edition year) -> (country or None, when it was played)
+EDITION_NOTES = {
+    ("world", 2020, None): "Februar 2021",
+    ("world", 2021, None): "Februar 2022",
+    ("world", 2022, None): "Februar 2023",
+    ("sc", 2025, "tur"): "Januar 2026",
+}
+
+def club_country(club: str) -> str | None:
+    f = fold(club or "")
+    if not f or "nationalmannschaft" in f:
+        return None
+    for cc, frags in CLUB_COUNTRY_FRAGMENTS.items():
+        for frag in frags:
+            if re.search(r"\b" + re.escape(frag), f):
+                return cc
+    return None
+
+def supercup_label(club: str, year: int) -> str:
+    cc = club_country(club)
+    adj = SUPERCUP_ADJ.get(cc or "")
+    if not adj:
+        return "den nationalen Supercup"
+    if cc == "eng":
+        return f"den {adj} Supercup ({'Community' if year >= 2002 else 'Charity'} Shield)"
+    return f"den {adj} Supercup"
+
 def is_female_coach(lead: str) -> bool:
     head = fold(plain_wiki(lead or ""))[:700]
     return bool(re.search(r"fussball(spielerin|trainerin)|\btrainerin\b|nationaltrainerin|bundestrainerin", head))
 
-def club_years(coach_id: str, club: str, group: str, facts: list[dict]) -> set[int]:
-    """All years the coach won this kind of title with this club (new facts and live bank)."""
+def club_years(coach_id: str, club: str, group: str, facts: list[dict], loose=()) -> set[int]:
+    """All years the coach won this kind of title with this club.
+
+    Counts the parsed facts, the live bank and every year the sources list (`loose`: group, year, club).
+    A source year whose club cannot be matched to any known club of the coach counts for every club.
+    """
     years = {f["year"] for f in facts if honour_group(f["honour"]) == group and club_key(f["club"]) == club_key(club)}
+    known = {f["club"] for f in facts if f.get("club")}
     for y, lc in LIVE_FACTS.get((coach_id, group), []):
         if lc is None or club_key(lc) == club_key(club) or clubs_match(club, lc):
             years.add(y)
+        if lc:
+            known.add(lc)
+    for g, y, lc in loose:
+        if g != group:
+            continue
+        if lc is None or clubs_match(club, lc) or not any(clubs_match(k, lc) for k in known):
+            years.add(y)
     return years
 
-def questions_from_facts(facts, coach_name, coach_id, de_title, en_title, de_text, en_text, female=False):
+def questions_from_facts(facts, coach_name, coach_id, de_title, en_title, de_text, en_text, female=False, loose=()):
     out, used = [], set()
     who_word = "Welche Trainerin" if female else "Welcher Trainer"
     nt_word = "Nationaltrainerin" if female else "Nationaltrainer"
@@ -915,32 +1179,53 @@ def questions_from_facts(facts, coach_name, coach_id, de_title, en_title, de_tex
         nt = club == "Nationalmannschaft" or is_national_team(club)
         if not mentions(de_text, str(year)) and not mentions(f["source_line"], str(year)):
             continue
-        # Same coach, same year: «Supercup» and «Pokal» must say which one when a European one exists too.
-        same_year = {x["honour"] for x in facts if x["year"] == year}
-        if honour == "sc" and ("usc" in same_year or (coach_id, year, "usc", "who") in LIVE_KEYS
-                               or (coach_id, year, "usc", "club") in LIVE_KEYS):
-            hde = "den nationalen Supercup"
-        if honour == "cup" and hde == "den Pokal" and same_year & {"cwc", "el", "ec1", "cl", "usc", "acl"}:
+        cc = club_country(club) if not nt else None
+        # National supercups always carry their country («spanischen Supercup»): the UEFA Super Cup is a
+        # different title in a neighbouring year (Boss QA round 4).
+        if honour == "sc":
+            hde = supercup_label(club, year)
+        if honour == "cup" and hde == "den Pokal" and {x["honour"] for x in facts if x["year"] == year} & {"cwc", "el", "ec1", "cl", "usc", "acl"}:
             hde = "den nationalen Pokal"
-        if female and nt and honour in FEMALE_NT_DE:
+        women_comp = bool(nt and honour in FEMALE_NT_DE and (female or f.get("women")))
+        if women_comp:
             hde = FEMALE_NT_DE[honour]
-        easy_honour = honour in {"cl", "wc", "euro", "league", "pl", "laliga", "seriea", "ec1"}
+        # Edition year is not the calendar year of the final (Club World Cup 2020 was played in February 2021).
+        edition = EDITION_NOTES.get((group, year, cc)) or EDITION_NOTES.get((group, year, None))
+        if group == "sc" and cc != "tur":
+            edition = None
+        ed = f" (Ausgabe {year}, gespielt im {edition})" if edition else ""
+        # «leicht» only for titles everyone knows: national teams, and the big five leagues / European Cup with a famous club.
+        famous = (cc in BIG_FIVE and not any(x in fold(club) for x in LESS_KNOWN_BIG_FIVE)) or \
+                 any(x in fold(club) for x in ("ajax", "psv", "feyenoord"))
+        easy_honour = (nt and honour in {"wc", "euro"}) or honour in {"cl", "ec1"} or \
+                      (famous and honour in {"league", "pl", "laliga", "seriea"})
         # Obscure national cups (Supercup, Ligapokal) are hard to place by coach and year alone.
         who_diff = 1 if easy_honour else 3 if honour in {"lc", "sc"} else 2
         variants = []
         if not nt:
-            variants.append((who_diff, f"{who_word} gewann {year} mit {club} {hde}?", coach_name, "Titel",
-                             f"{year} gewann {coach_name} mit {club} {hde}.", "who"))
-            variants.append((2, f"Mit welchem Verein gewann {coach_name} {year} {hde}?", club, "Stationen",
-                             f"{year} gewann {coach_name} mit {club} {hde}.", "club"))
+            if edition:
+                variants.append((who_diff, f"{who_word} gewann mit {club} {hde} der Ausgabe {year} (gespielt im {edition})?", coach_name, "Titel",
+                                 f"{year} gewann {coach_name} mit {club} {hde} (Ausgabe {year}, gespielt im {edition}).", "who"))
+                variants.append((2, f"Mit welchem Verein gewann {coach_name} {hde} der Ausgabe {year} (gespielt im {edition})?", club, "Stationen",
+                                 f"{year} gewann {coach_name} mit {club} {hde} (Ausgabe {year}, gespielt im {edition}).", "club"))
+            else:
+                variants.append((who_diff, f"{who_word} gewann {year} mit {club} {hde}?", coach_name, "Titel",
+                                 f"{year} gewann {coach_name} mit {club} {hde}.", "who"))
+                variants.append((2, f"Mit welchem Verein gewann {coach_name} {year} {hde}?", club, "Stationen",
+                                 f"{year} gewann {coach_name} mit {club} {hde}.", "club"))
         else:
             variants.append((who_diff, f"{who_word} gewann {year} als {nt_word} {hde}?", coach_name, "Nationalteams",
                              f"{year} gewann {coach_name} als {nt_word} {hde}.", "who-nt"))
-        # A year question needs one right answer: skip when the coach won it in several years with this club.
-        if len(club_years(coach_id, club, group, facts)) <= 1:
+        # A year question needs one right answer: skip when the sources list more than one year for this
+        # coach, club and kind of title (not only the years the parser could place).
+        if len(club_years(coach_id, club, group, facts, loose)) <= 1:
             year_q_club = f"als {nt_word} {hde}" if nt else f"mit {club} {hde}"
-            variants.append((3, f"In welchem Jahr gewann {coach_name} {year_q_club}?", str(year), "Jahr",
-                             f"{year} gewann {coach_name} {year_q_club}.", "year"))
+            if edition:
+                variants.append((3, f"In welchem Ausgabejahr gewann {coach_name} {year_q_club} (Zählung nach Ausgabe, nicht nach dem Datum des Finales)?",
+                                 str(year), "Jahr", f"{year} gewann {coach_name} {year_q_club} (Ausgabe {year}, gespielt im {edition}).", "year"))
+            else:
+                variants.append((3, f"In welchem Jahr gewann {coach_name} {year_q_club}?", str(year), "Jahr",
+                                 f"{year} gewann {coach_name} {year_q_club}.", "year"))
         for diff, prompt, answer, cat, fact, kind in variants:
             base_kind = "who" if kind == "who-nt" else kind
             if fold(prompt) in EXISTING_PROMPTS or fold(prompt) in MA_BAD_PROMPTS:
@@ -963,7 +1248,7 @@ def questions_from_facts(facts, coach_name, coach_id, de_title, en_title, de_tex
                 "era": year if year >= 1960 else None,
                 "sources": srcs, "two_source": bool(en_text and mentions(en_text, str(year))),
                 "honour": honour, "year": year, "club": club, "kind": kind, "verify_subject": de_title,
-                "honour_de": hde, "female": female,
+                "honour_de": hde, "female": female, "women_comp": women_comp,
             })
     return out
 
@@ -991,6 +1276,7 @@ def main():
         targets.append((slug(name), name, resolved, True))
 
     all_facts, all_qs, new_coaches, seen_ids = [], [], [], set()
+    spell_map, source_map = {}, {}
     for coach_id, name, subject, is_new in targets:
         if coach_id in seen_ids:
             continue
@@ -999,20 +1285,25 @@ def main():
         if not de:
             continue
         de_title, de_wt, de_ex = de
+        spells = parse_trainer_spells(de_wt)
+        spell_map[name] = spells
         section = trainer_honours_section(de_wt)
-        if len(section) < 40:
-            continue
-        facts = parse_honour_lines(section, name, spells=parse_trainer_spells(de_wt))
-        if not facts:
-            continue
         en = article_text("en", name) or article_text("en", de_title.split(" (")[0])
         en_title = en[0] if en else None
         en_text = ((en[2] or "") + "\n" + (en[1] or "")) if en else None
+        # Every title year the sources list, strict parser or not (year rules and distractors use it).
+        loose = loose_honour_entries(section, "de") + (loose_honour_entries(en_honours_section(en[1]), "en") if en else [])
+        source_map[name] = sorted({(g, y, c) for g, y, c in loose}, key=lambda t: (t[0], t[1], t[2] or ""))
+        if len(section) < 40:
+            continue
+        facts = parse_honour_lines(section, name, spells=spells)
+        if not facts:
+            continue
         de_text = (de_ex or "") + "\n" + de_wt + "\n" + section
         female = is_female_coach(de_ex or "")
         for f in facts:
             f["female"] = female
-        qs = questions_from_facts(facts, name, coach_id, de_title, en_title, de_text, en_text, female=female)
+        qs = questions_from_facts(facts, name, coach_id, de_title, en_title, de_text, en_text, female=female, loose=loose)
         if not qs:
             continue
         all_facts.extend(facts)
@@ -1041,6 +1332,8 @@ def main():
     OUT.joinpath("facts.json").write_text(json.dumps(all_facts, indent=2, ensure_ascii=False), "utf-8")
     OUT.joinpath("questions.json").write_text(json.dumps(numbered, indent=2, ensure_ascii=False), "utf-8")
     OUT.joinpath("new-coaches.json").write_text(json.dumps(new_coaches, indent=2, ensure_ascii=False), "utf-8")
+    OUT.joinpath("source-years.json").write_text(json.dumps(source_map, indent=1, ensure_ascii=False), "utf-8")
+    OUT.joinpath("spells.json").write_text(json.dumps(spell_map, indent=1, ensure_ascii=False), "utf-8")
     print("TOTAL questions", len(numbered), "by difficulty", dict(Counter(q["difficulty"] for q in numbered)),
           "new coaches", len(new_coaches), "facts", len(all_facts))
 
