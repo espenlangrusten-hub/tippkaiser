@@ -52,7 +52,7 @@
     {
       "name": "Guido Buchwald",
       "pos": "CB",
-      "off": 33
+      "off": 34
     },
     {
       "name": "Wolfgang Rolff",
@@ -86,6 +86,12 @@
     }
   ],
   "subs": [
+    {
+      "name": "Uli Borowka",
+      "pos": "DF",
+      "on": 34,
+      "for": "Guido Buchwald"
+    },
     {
       "name": "Frank Mill",
       "pos": "MF",

@@ -5,7 +5,7 @@
   "stage": "Gruppe 1",
   "opponent": "Australien",
   "opponentCode": "AUS",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     3,
     0

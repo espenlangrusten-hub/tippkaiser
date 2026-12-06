@@ -16,7 +16,7 @@
   "tags": [
     "import:paafyll-2026-12"
   ],
-  "status": "single_source",
+  "status": "verified",
   "sources": [
     {
       "url": "https://www.11v11.com/matches/austria-v-germany-18-august-2004-253615/",
@@ -24,9 +24,22 @@
       "kind": "web",
       "accessed": "2026-12-06",
       "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/intldetails/2004e.html",
+      "title": "RSSSF – International Matches 2004, Europe",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "18.8.2004 Wien, Ernst-Happel-Stadion: Austria 1-3 Germany (Amerhauser 10'; Kurányi 2', 61', 73')."
+    },
+    {
+      "url": "https://datencenter.dfb.de/en/data-center/friendly/2004-2005/season/austria-germany-434980",
+      "title": "DFB-Datencenter – Austria v Germany, 18 August 2004",
+      "kind": "web",
+      "accessed": "2026-12-06"
     }
   ],
-  "goalsPartial": true,
+  "goalsPartial": false,
   "lineup": [
     {
       "name": "Oliver Kahn",
@@ -50,7 +63,8 @@
     },
     {
       "name": "Michael Ballack",
-      "pos": "MF"
+      "pos": "MF",
+      "captain": true
     },
     {
       "name": "Tim Borowski",
@@ -76,7 +90,7 @@
   "subs": [
     {
       "name": "Jens Lehmann",
-      "pos": "MF",
+      "pos": "GK",
       "on": 46
     },
     {
@@ -105,5 +119,32 @@
       "on": 87
     }
   ],
-  "goals": []
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Kevin Kurányi",
+      "minute": 2,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Amerhauser",
+      "minute": 10,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Kevin Kurányi",
+      "minute": 61,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Kevin Kurányi",
+      "minute": 73,
+      "kind": "goal"
+    }
+  ],
+  "city": "Wien",
+  "venue": "Ernst-Happel-Stadion"
 }

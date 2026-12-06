@@ -5,10 +5,10 @@ import { loadDataset } from "@/data/load";
 describe("DFB tournament match data", () => {
   const ds = loadDataset();
 
-  it("shows Mario Gomez with the German spelling (answers typed as Gómez still match via normalisation)", () => {
+  it("shows Mario Gómez with the accent (answers typed as Gomez still match via normalisation)", () => {
     const p = [...ds.players.values()].find((x) => x.id === "mario-gomez");
-    expect(p?.displayName).toBe("Mario Gomez");
-    expect(p?.fullName).toBe("Mario Gomez");
+    expect(p?.displayName).toBe("Mario Gómez");
+    expect(p?.fullName).toBe("Mario Gómez");
   });
 
   it("keeps Lars Bender's full name so he is not confused with Sven Bender", () => {

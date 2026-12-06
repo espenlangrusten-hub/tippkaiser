@@ -89,7 +89,14 @@
     {
       "name": "Lothar Matthäus",
       "pos": "MF",
-      "on": 67
+      "on": 67,
+      "for": "Wolfgang Rolff"
+    },
+    {
+      "name": "Rudi Bommer",
+      "pos": "MF",
+      "on": 67,
+      "for": "Guido Buchwald"
     }
   ],
   "goals": []

@@ -5,7 +5,7 @@
   "stage": "Gruppe B",
   "opponent": "Jugoslawien",
   "opponentCode": "YUG",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     2,
     0

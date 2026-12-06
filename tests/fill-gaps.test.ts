@@ -25,10 +25,13 @@ describe("--fill-gaps i schedule-kalenderen", () => {
     expect(scheduler).toContain("addDays(iterateFrom, i)");
   });
 
-  it("står ikke permanent i data.yml eller deploy, bare som valgfri flagg", () => {
+  it("kjøres ikke automatisk på push eller i Deploy, bare som valgfri input i Oppdater data", () => {
     const data = read(".github", "workflows", "data.yml");
     const deploy = read(".github", "workflows", "deploy.yml");
-    expect(data).not.toMatch(/fill-gaps/);
     expect(deploy).not.toMatch(/fill-gaps/);
+    expect(data).toMatch(/inputs\.fill_gaps/);
+    expect(data).toMatch(/inputs\.fill_gaps.*"true".*--fill-gaps/s);
+    // Regular push/schedule runs must not pass the flag.
+    expect(data).toMatch(/github\.event_name.*"workflow_dispatch"[\s\S]*fill_gaps/);
   });
 });

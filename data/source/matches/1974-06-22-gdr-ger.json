@@ -5,7 +5,7 @@
   "stage": "Gruppe 1",
   "opponent": "DDR",
   "opponentCode": "GDR",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     0,
     1

@@ -87,6 +87,12 @@
   ],
   "subs": [
     {
+      "name": "Uli Borowka",
+      "pos": "DF",
+      "on": 76,
+      "for": "Andreas Brehme"
+    },
+    {
       "name": "Dieter Eckstein",
       "pos": "MF",
       "on": 82

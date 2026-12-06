@@ -87,6 +87,12 @@
   ],
   "subs": [
     {
+      "name": "Mirko Votava",
+      "pos": "MF",
+      "on": 46,
+      "for": "Bernd Förster"
+    },
+    {
       "name": "Karl Del’Haye",
       "pos": "MF",
       "on": 66

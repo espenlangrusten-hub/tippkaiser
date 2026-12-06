@@ -5,7 +5,7 @@
   "stage": "Gruppe A",
   "opponent": "Ecuador",
   "opponentCode": "ECU",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     3,
     0

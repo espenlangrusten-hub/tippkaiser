@@ -5,7 +5,7 @@
   "stage": "Gruppe B",
   "opponent": "Polen",
   "opponentCode": "POL",
-  "norwayHome": false,
+  "norwayHome": true,
   "score": [
     1,
     0
