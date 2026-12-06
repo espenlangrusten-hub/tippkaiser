@@ -74,6 +74,8 @@ test.describe("Weihnachts-Special visuals", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toBeVisible();
     await expect(page.getByRole("link", { name: /Weihnachts-Special|X-Mas Special/ })).toHaveCount(0);
+    await expect(page.locator("html")).not.toHaveClass(/xmas-season/);
+    await expect(page.getByText("Weihnachtszeit")).toHaveCount(0);
     await page.screenshot({ path: shot("home-outside", info.project.name), fullPage: true });
   });
 
@@ -83,7 +85,10 @@ test.describe("Weihnachts-Special visuals", () => {
     const entrance = page.getByRole("link", { name: /X-Mas Special/ });
     await expect(entrance).toBeVisible();
     await expect(page.getByRole("heading", { name: /Weihnachts/ })).toBeVisible();
+    await expect(page.locator("html")).toHaveClass(/xmas-season/);
+    await expect(page.getByText("Weihnachtszeit").first()).toBeVisible();
     await page.screenshot({ path: shot("home-xmas", info.project.name), fullPage: true });
+    await page.screenshot({ path: shot("home-season", info.project.name), fullPage: true });
 
     await page.goto("/weihnachts-special/");
     await expect(page.getByRole("heading", { name: "Wähle den Schwierigkeitsgrad" })).toBeVisible();
@@ -102,5 +107,14 @@ test.describe("Weihnachts-Special visuals", () => {
 
     await page.goto("/trener-genius/");
     await page.screenshot({ path: shot("trener-genius-ref", info.project.name), fullPage: true });
+  });
+
+  test("site-wide season chrome appears on the home page and a regular game", async ({ page }, info) => {
+    await page.clock.install({ time: new Date(FROZEN) });
+    await page.goto("/straffespark/");
+    await expect(page.locator("html")).toHaveClass(/xmas-season/);
+    await expect(page.getByText(/Weihnachtsrunde|Weihnachtszeit/).first()).toBeVisible();
+    await expect(page.getByRole("heading", { name: /Elfmeter/ })).toBeVisible();
+    await page.screenshot({ path: shot("game-season", info.project.name), fullPage: true });
   });
 });

@@ -8,6 +8,7 @@ import { BASE_PATH, SITE_URL } from "@/lib/site";
 import { addRecord } from "@/lib/storage";
 import type { GeniusResponse } from "@/lib/trener-genius";
 import s from "./TrenerGenius.module.css";
+import { SeasonHeroDecor } from "@/components/layout/WeihnachtsSeason";
 
 type Reply = GeniusResponse | { ok: false; error: string };
 export function TrenerGeniusGame() {
@@ -78,7 +79,8 @@ export function TrenerGeniusGame() {
   const offenseAvailable = !!game && !game.offensiveUsed && !game.hidden.length && !reveal && !done;
   const score = game ? game.answers.length === 4 ? game.points : game.total : 0;
 
-  return <div className={s.shell}>
+  return <div className={`${s.shell} season-surface`}>
+    <SeasonHeroDecor />
     <div className={s.stadium} aria-hidden="true"><Image src={BASE_PATH + "/design/stadium.webp"} alt="" fill priority sizes="100vw" /></div>
     <Link className={s.back} href="/">← Alle Spiele</Link>
     <div className={s.stage}>

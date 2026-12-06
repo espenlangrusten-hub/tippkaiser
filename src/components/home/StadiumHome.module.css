@@ -618,6 +618,11 @@ transition:none
   background-position: 12px 18px, 44px 36px, 22px 72px;
   opacity: .42;
   mix-blend-mode: multiply;
+  animation: xmasBannerDrift 24s linear infinite;
+}
+@keyframes xmasBannerDrift {
+  from { background-position: 12px 18px, 44px 36px, 22px 72px; }
+  to { background-position: 12px 96px, 44px 88px, 22px 182px; }
 }
 .xmasCopy {
   position: relative;
