@@ -9,7 +9,7 @@
     "start": "npx serve out -l 3000",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run",
+    "test": "vitest run && python3 -m unittest tests/generate_genius_test.py -v",
     "test:watch": "vitest",
     "e2e": "playwright test",
     "db:generate": "drizzle-kit generate",
@@ -25,7 +25,8 @@
     "functions:deploy": "supabase functions deploy kaiser-api --project-ref $SUPABASE_PROJECT_REF",
     "prebuild": "node --import tsx scripts/write-ads-txt.ts",
     "check:deno": "deno check --node-modules-dir=manual --config supabase/functions/deno.json supabase/functions/kaiser-api/index.ts",
-    "dev:stack": "bash scripts/dev-stack.sh"
+    "dev:stack": "bash scripts/dev-stack.sh",
+    "test:genius-parser": "python3 -m unittest tests/generate_genius_test.py -v"
   },
   "dependencies": {
     "@electric-sql/pglite": "0.5.8",
