@@ -48911,14 +48911,14 @@
     "id": "tq-luiz-felipe-scolari-1",
     "coachId": "luiz-felipe-scolari",
     "category": "trener",
-    "prompt": "Welcher Trainer gewann 2010 mit Bunyodkor Taschkent die Meisterschaft?",
+    "prompt": "Welcher Trainer gewann 2009 mit Bunyodkor Taschkent die Meisterschaft?",
     "answer": {
       "label": "Luiz Felipe Scolari",
       "aliases": [
         "Scolari"
       ]
     },
-    "fact": "2010 gewann Luiz Felipe Scolari mit Bunyodkor Taschkent die Meisterschaft.",
+    "fact": "2009 gewann Luiz Felipe Scolari mit Bunyodkor Taschkent die Meisterschaft.",
     "difficulty": 2,
     "status": "single_source",
     "sources": [
@@ -48940,22 +48940,22 @@
     "verify": {
       "subject": "Luiz Felipe Scolari",
       "mustMention": [
-        "2010",
+        "2009",
         "Scolari"
       ]
     },
-    "era": 2010
+    "era": 2009
   },
   {
     "id": "tq-luiz-felipe-scolari-2",
     "coachId": "luiz-felipe-scolari",
     "category": "trener",
-    "prompt": "Mit welchem Verein gewann Luiz Felipe Scolari 2010 die Meisterschaft?",
+    "prompt": "Mit welchem Verein gewann Luiz Felipe Scolari 2009 die Meisterschaft?",
     "answer": {
       "label": "Bunyodkor Taschkent",
       "aliases": []
     },
-    "fact": "2010 gewann Luiz Felipe Scolari mit Bunyodkor Taschkent die Meisterschaft.",
+    "fact": "2009 gewann Luiz Felipe Scolari mit Bunyodkor Taschkent die Meisterschaft.",
     "difficulty": 2,
     "status": "single_source",
     "sources": [
@@ -48977,11 +48977,11 @@
     "verify": {
       "subject": "Luiz Felipe Scolari",
       "mustMention": [
-        "2010",
+        "2009",
         "Bunyodkor Taschkent"
       ]
     },
-    "era": 2010
+    "era": 2009
   },
   {
     "id": "tq-luiz-felipe-scolari-3",

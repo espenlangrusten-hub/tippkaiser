@@ -1149,6 +1149,109 @@ def is_female_coach(lead: str) -> bool:
     head = fold(plain_wiki(lead or ""))[:700]
     return bool(re.search(r"fussball(spielerin|trainerin)|\btrainerin\b|nationaltrainerin|bundestrainerin", head))
 
+
+def clubs_related(a: str | None, b: str | None) -> bool:
+    """True when two club labels are the same club, including language variants."""
+    if not a or not b:
+        return False
+    return clubs_match(a, b) or fold(a) in fold(b) or fold(b) in fold(a)
+
+
+def left_for_a_new_job(spells: list[dict], club: str, year: int) -> bool:
+    """The coach was at `club` before `year` and started another job in `year` (mid-season exit)."""
+    if not spells or not club:
+        return False
+    left = any(clubs_related(s["club"], club) and s["start"] < year <= s["end"] for s in spells)
+    arrived = any(s["start"] == year and not clubs_related(s["club"], club) for s in spells)
+    return left and arrived
+
+
+def reconcile_source_years(de_loose, en_loose, spells: list[dict]):
+    """When de and en disagree on the year of the same title, prefer the completed season.
+
+    A typical error is a German honour line that uses the year the coach left
+    (Scolari / Bunyodkor «2010») while the English honours list the season they
+    finished («2009»). If the coach started another job in the later year, the
+    earlier year is the one we keep, in both the loose year list and the parsed
+    facts. Edition-year conflicts (Mancini, Euro 2020 played in 2021) have no
+    mid-season club change and are left alone. If the years are disjoint and
+    adjacent but there is no such signal, the caller should drop the fact
+    (uncertain).
+    """
+    rewrites: list[tuple[str, int, int, str]] = []  # group, from_year, to_year, club
+
+    def years_for(entries, group, club):
+        return {y for g, y, c in entries if g == group and c and clubs_related(c, club)}
+
+    seen: set[tuple] = set()
+    for g, _y, club in list(de_loose) + list(en_loose):
+        if not club:
+            continue
+        de_years = years_for(de_loose, g, club)
+        en_years = years_for(en_loose, g, club)
+        if not de_years or not en_years or de_years == en_years:
+            continue
+        only_de, only_en = de_years - en_years, en_years - de_years
+        if not (len(only_de) == 1 and len(only_en) == 1):
+            continue
+        later, earlier = max(*only_de, *only_en), min(*only_de, *only_en)
+        if later - earlier != 1:
+            continue
+        if not left_for_a_new_job(spells, club, later):
+            continue
+        key = (g, later, earlier)
+        if key in seen:
+            continue
+        seen.add(key)
+        rewrites.append((g, later, earlier, club))
+    return rewrites
+
+
+def apply_year_rewrites_loose(loose, rewrites):
+    if not rewrites:
+        return list(loose)
+    out = []
+    for g, y, c in loose:
+        ny = y
+        for group, y0, y1, club in rewrites:
+            if g == group and y == y0 and (not c or clubs_related(c, club)):
+                ny = y1
+                break
+        out.append((g, ny, c))
+    # stable unique
+    seen, uniq = set(), []
+    for e in out:
+        if e in seen:
+            continue
+        seen.add(e)
+        uniq.append(e)
+    return uniq
+
+
+def apply_year_rewrites_facts(facts: list[dict], rewrites):
+    if not rewrites:
+        return facts
+    out = []
+    seen = set()
+    for f in facts:
+        nf = dict(f)
+        g = honour_group(f["honour"])
+        for group, y0, y1, club in rewrites:
+            if g == group and f["year"] == y0 and clubs_related(f["club"], club):
+                nf["year"] = y1
+                # keep the original line visible, but the year the questions use is the corrected one
+                line = f.get("source_line") or ""
+                if str(y1) not in line:
+                    nf["source_line"] = f"{line} [kildeår {y0} rettet til {y1}]".strip()
+                break
+        key = (nf["year"], honour_group(nf["honour"]), club_key(nf["club"]))
+        if key in seen:
+            continue
+        seen.add(key)
+        out.append(nf)
+    return out
+
+
 def club_years(coach_id: str, club: str, group: str, facts: list[dict], loose=()) -> set[int]:
     """All years the coach won this kind of title with this club.
 
@@ -1292,11 +1395,14 @@ def main():
         en_title = en[0] if en else None
         en_text = ((en[2] or "") + "\n" + (en[1] or "")) if en else None
         # Every title year the sources list, strict parser or not (year rules and distractors use it).
-        loose = loose_honour_entries(section, "de") + (loose_honour_entries(en_honours_section(en[1]), "en") if en else [])
+        de_loose = loose_honour_entries(section, "de")
+        en_loose = loose_honour_entries(en_honours_section(en[1]), "en") if en else []
+        rewrites = reconcile_source_years(de_loose, en_loose, spells)
+        loose = apply_year_rewrites_loose(de_loose + en_loose, rewrites)
         source_map[name] = sorted({(g, y, c) for g, y, c in loose}, key=lambda t: (t[0], t[1], t[2] or ""))
         if len(section) < 40:
             continue
-        facts = parse_honour_lines(section, name, spells=spells)
+        facts = apply_year_rewrites_facts(parse_honour_lines(section, name, spells=spells), rewrites)
         if not facts:
             continue
         de_text = (de_ex or "") + "\n" + de_wt + "\n" + section

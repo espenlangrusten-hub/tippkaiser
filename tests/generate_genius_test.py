@@ -786,6 +786,92 @@ class RoundFourSpacing(unittest.TestCase):
                 last[key] = i
 
 
+
+
+class RoundFiveSourceYearConflicts(unittest.TestCase):
+    """Boss QA round 5: a German honour year that is the year the coach left is not the title year."""
+
+    def test_scolari_bunyodkor_is_rewritten_from_2010_to_2009(self):
+        de = [("league", 2010, "Bunyodkor Taschkent")]
+        en = [("league", 2009, "Bunyodkor")]
+        spells = [
+            {"start": 2009, "end": 2010, "club": "Bunyodkor Taschkent"},
+            {"start": 2010, "end": 2012, "club": "Palmeiras São Paulo"},
+        ]
+        rewrites = G.reconcile_source_years(de, en, spells)
+        self.assertEqual(rewrites, [("league", 2010, 2009, "Bunyodkor Taschkent")])
+        loose = G.apply_year_rewrites_loose(de + en, rewrites)
+        years = {y for g, y, _c in loose if g == "league"}
+        self.assertEqual(years, {2009})
+        facts = G.apply_year_rewrites_facts(
+            [fact(2010, "league", club="Bunyodkor Taschkent")], rewrites
+        )
+        self.assertEqual([f["year"] for f in facts], [2009])
+
+    def test_year_question_uses_2009_and_2010_is_not_a_true_year(self):
+        G.LIVE_KEYS.clear(); G.LIVE_FACTS.clear(); G.EXISTING_PROMPTS.clear()
+        rewrites = [("league", 2010, 2009, "Bunyodkor Taschkent")]
+        facts_ = G.apply_year_rewrites_facts([fact(2010, "league", club="Bunyodkor Taschkent")], rewrites)
+        loose = G.apply_year_rewrites_loose(
+            [("league", 2010, "Bunyodkor Taschkent"), ("league", 2009, "Bunyodkor")], rewrites
+        )
+        qs = G.questions_from_facts(
+            facts_, "Luiz Felipe Scolari", "luiz-felipe-scolari",
+            "Luiz Felipe Scolari", "Luiz Felipe Scolari",
+            "Im Juni 2009 wurde Scolari Trainer. Usbekischer Meister: 2010.",
+            "Uzbek League: 2009",
+            loose=loose,
+        )
+        years = {q["year"] for q in qs}
+        self.assertEqual(years, {2009})
+        self.assertTrue(any(q["kind"] == "who" and "2009" in q["prompt"] and "Bunyodkor" in q["prompt"] for q in qs))
+        self.assertFalse(any("2010" in q["prompt"] for q in qs))
+        # a unique year is askable; 2010 is not a second true year
+        self.assertTrue(any(q["kind"] == "year" and q["answer"] == "2009" for q in qs))
+
+    def test_mancini_edition_year_is_not_rewritten(self):
+        de = [("euro", 2021, None)]
+        en = [("euro", 2020, "Italy")]
+        spells = [{"start": 2018, "end": 2023, "club": "Italien"}]
+        self.assertEqual(G.reconcile_source_years(de, en, spells), [])
+
+    def test_agreed_years_and_extra_source_years_are_left_alone(self):
+        # Guangzhou 2017 is only in the English source; that is not a conflict, it is an extra year.
+        de = [("league", 2015, "Guangzhou Evergrande"), ("league", 2016, "Guangzhou Evergrande")]
+        en = [("league", 2015, "Guangzhou Evergrande"), ("league", 2016, "Guangzhou Evergrande"),
+              ("league", 2017, "Guangzhou Evergrande")]
+        spells = [{"start": 2015, "end": 2017, "club": "Guangzhou Evergrande"}]
+        self.assertEqual(G.reconcile_source_years(de, en, spells), [])
+
+    def test_title_in_a_departure_year_is_kept_when_both_sources_agree(self):
+        # Mourinho left Inter in 2010 after winning the league; de and en both say 2010.
+        de = [("league", 2009, "Inter Mailand"), ("league", 2010, "Inter Mailand")]
+        en = [("league", 2009, "Inter"), ("league", 2010, "Inter")]
+        spells = [
+            {"start": 2008, "end": 2010, "club": "Inter Mailand"},
+            {"start": 2010, "end": 2013, "club": "Real Madrid"},
+        ]
+        self.assertEqual(G.reconcile_source_years(de, en, spells), [])
+
+
+    def test_published_bank_has_scolari_bunyodkor_in_2009_not_2010(self):
+        quiz, reviews, _names, live_ids = _bank()
+        hits = [q for q in quiz if q["id"] not in live_ids and q["coachId"] == "luiz-felipe-scolari"
+                and "Bunyodkor" in q["prompt"]]
+        self.assertTrue(hits, "the 2009 title should still be asked")
+        for q in hits:
+            self.assertIn("2009", q["prompt"], q["prompt"])
+            self.assertNotIn("2010", q["prompt"], q["prompt"])
+            if q["prompt"].startswith(("In welchem Jahr", "In welchem Ausgabejahr")):
+                true = {2009}
+                for d in reviews[q["id"]]["distractors"]:
+                    self.assertNotIn(int(d), true, q["id"])
+        # the two Boss prompts from round 5 must be gone
+        gone = {G.fold("Welcher Trainer gewann 2010 mit Bunyodkor Taschkent die Meisterschaft?"),
+                G.fold("Mit welchem Verein gewann Luiz Felipe Scolari 2010 die Meisterschaft?")}
+        self.assertTrue(gone.isdisjoint({G.fold(q["prompt"]) for q in quiz}))
+
+
 def src_path():
     return ROOT / "data/source"
 
