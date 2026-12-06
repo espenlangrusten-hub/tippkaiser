@@ -99,6 +99,13 @@
       "when": 1790929200000,
       "tag": "0013_gullordet",
       "breakpoints": true
+    },
+    {
+      "idx": 14,
+      "version": "7",
+      "when": 1765020000000,
+      "tag": "0014_weihnachts_special",
+      "breakpoints": true
     }
   ]
 }

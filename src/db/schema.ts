@@ -308,7 +308,7 @@ export const playerClubSpells = tt.table(
 // Puzzles and schedule
 // ---------------------------------------------------------------------------
 
-export const GAMES = ["mangler-xi", "maalloes", "finn-spilleren", "trener-genius", "gullordet"] as const;
+export const GAMES = ["mangler-xi", "maalloes", "finn-spilleren", "trener-genius", "gullordet", "weihnachts-special"] as const;
 
 export const GULLORDET_CATEGORIES = ["spiller", "trener", "klubb", "landslag", "begrep"] as const;
 export type GullordetCategory = (typeof GULLORDET_CATEGORIES)[number];
@@ -684,3 +684,12 @@ export const gullordetAttempts = tt.table(
     index("gullordet_attempts_puzzle").on(t.puzzleId),
   ],
 );
+
+/** Server-owned Weihnachts-Special attempts. Guest UUIDs are capabilities, never public IDs. */
+export const weihnachtsAttempts = tt.table("weihnachts_attempts", {
+  id: text("id").primaryKey(),
+  puzzleId: text("puzzle_id").notNull().references(() => puzzles.id, { onDelete: "cascade" }),
+  userId: text("user_id").references(() => users.id, { onDelete: "cascade" }),
+  state: jsonb("state").$type<Record<string, unknown>>().notNull(),
+  createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
+}, t => [uniqueIndex("weihnachts_attempts_user_puzzle").on(t.userId, t.puzzleId), index("weihnachts_attempts_puzzle").on(t.puzzleId)]);

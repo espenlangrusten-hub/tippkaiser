@@ -24,14 +24,14 @@ type Stats = {
   totals: { page_views: Count; starts: Count; completes: Count; shares: Count; first_day: string | null; last_day: string | null };
 };
 
-const GAME_LABEL: Record<string, string> = { "mangler-xi": "Mangler XI", maalloes: "Målløs", "finn-spilleren": "Finn spilleren", "trener-genius": "Trener Genius", gullordet: "Gullordet" };
+const GAME_LABEL: Record<string, string> = { "mangler-xi": "Mangler XI", maalloes: "Målløs", "finn-spilleren": "Finn spilleren", "trener-genius": "Trener Genius", gullordet: "Gullordet", "weihnachts-special": "Weihnachts-Special" };
 const pct = (part: Count, whole: Count) => (Number(whole) > 0 ? `${Math.round((100 * Number(part)) / Number(whole))} %` : "–");
 
 const KEY = "tk1:adminKey";
 const REMEMBER = "tk1:adminKeyRemembered";
 type Report = { subject: string; text: string; last: { day?: string | null; sentAt?: string; failedDay?: string; error?: string } | null };
 type Message = { id: number; created_at: string; title: string; message: string; sender: string; emailed_at: string | null; email_error: string | null };
-type Game = "mangler-xi" | "maalloes" | "finn-spilleren" | "trener-genius" | "gullordet";
+type Game = "mangler-xi" | "maalloes" | "finn-spilleren" | "trener-genius" | "gullordet" | "weihnachts-special";
 
 export function AdminScreen() {
   const [key, setKey] = useState("");
@@ -132,7 +132,7 @@ export function AdminScreen() {
   const peakVisitors = Math.max(1, ...last14.map((d) => Number(d.visitors)));
 
   const peakViews = Math.max(1, ...(stats?.daily ?? []).map((d) => Number(d.page_views)));
-  const gameStats = (["mangler-xi", "maalloes", "finn-spilleren", "trener-genius", "gullordet"] as const).map(
+  const gameStats = (["mangler-xi", "maalloes", "finn-spilleren", "trener-genius", "gullordet", "weihnachts-special"] as const).map(
     (gameId) => stats?.games.find((row) => row.game === gameId) ?? { game: gameId, starts: 0, completes: 0, give_ups: 0, archive: 0, player_days: 0, today_players: 0 },
   );
 
@@ -166,6 +166,7 @@ export function AdminScreen() {
           <option value="finn-spilleren">Finn spilleren</option>
           <option value="trener-genius">Trener Genius</option>
           <option value="gullordet">Gullordet</option>
+          <option value="weihnachts-special">Weihnachts-Special</option>
         </select>
         <button className="btn btn-primary" disabled={busy || !key}>
           Hent

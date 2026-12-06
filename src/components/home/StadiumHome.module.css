@@ -581,3 +581,95 @@ transition:none
 @media (min-width: 761px) {
   .gameGrid > .gameCard .gameArt { aspect-ratio: 3; }
 }
+
+/* Seasonal entrance: same paper card, Georgia type and green button as the rest
+   of the home page. Pixel snow and a thin ribbon are the only Christmas extras. */
+.xmasBanner {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0 0 18px;
+  min-height: 148px;
+  border: 1px solid #e0dbd2;
+  border-radius: 11px;
+  background: #faf8f3;
+}
+.xmasBanner::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 6px;
+  background: repeating-linear-gradient(90deg, #145743 0 14px, #145743 14px 16px, #9d3b34 16px 30px, #9d3b34 30px 32px);
+}
+.xmasBanner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, #fff 1.1px, transparent 1.2px),
+    radial-gradient(circle, #fff 1px, transparent 1.15px),
+    radial-gradient(circle, #f3efe6 1.2px, transparent 1.3px);
+  background-size: 78px 78px, 52px 52px, 110px 110px;
+  background-position: 12px 18px, 44px 36px, 22px 72px;
+  opacity: .42;
+  mix-blend-mode: multiply;
+}
+.xmasCopy {
+  position: relative;
+  z-index: 1;
+  padding: 22px 20px 20px 24px;
+  max-width: 640px;
+}
+.xmasKicker {
+  margin: 0;
+  color: #4a606a;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+.xmasCopy h2 {
+  margin-top: 8px;
+  font: 700 clamp(28px, 3.2vw, 40px)/1 Georgia, serif;
+  letter-spacing: -.04em;
+  color: #101b20;
+}
+.xmasCopy h2 span { color: #9d3b34; }
+.xmasCopy p {
+  margin-top: 8px;
+  color: #414b54;
+  font-size: 15px;
+  line-height: 1.4;
+  max-width: 34rem;
+}
+.xmasCta {
+  position: relative;
+  z-index: 1;
+  align-self: center;
+  margin: 0 24px 0 0;
+  min-height: 47px;
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 0 24px;
+  color: #fff;
+  border-radius: 9px;
+  background: #145743;
+  font: 700 18px Georgia, serif;
+  white-space: nowrap;
+}
+.xmasCta:hover { background: #0b694e; }
+.xmasCta span { font: 24px Arial, sans-serif; }
+.xmasDone { color: #315c4b; font-size: 12px; font-weight: 700; }
+@media (max-width: 760px) {
+  .xmasBanner { flex-direction: column; min-height: 0; gap: 0; }
+  .xmasCopy { padding: 20px 16px 8px; }
+  .xmasCopy h2 { font-size: clamp(26px, 8vw, 34px); }
+  .xmasCopy p { font-size: 13px; }
+  .xmasCta { margin: 0 16px 18px; align-self: flex-start; }
+}

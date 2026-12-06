@@ -9,6 +9,7 @@ import { buildManglerXiPuzzles } from "../src/server/puzzles/manglerXi";
 import { buildMaalloesPuzzles } from "../src/server/puzzles/maalloes";
 import { buildFinnSpillerenPuzzles } from "../src/server/puzzles/finnSpilleren";
 import { buildGullordetPuzzles } from "../src/server/puzzles/gullordet";
+import { buildWeihnachtsPuzzles, scheduleWeihnachtsSpecial } from "../src/server/puzzles/weihnachtsSpecial";
 import { extendSchedule, runwayFor } from "../src/server/puzzles/scheduler";
 import { osloDateKey } from "../src/lib/dates";
 
@@ -32,11 +33,12 @@ const mal = await buildMaalloesPuzzles(db);
 const finn = await buildFinnSpillerenPuzzles(db);
 const genius = buildGeniusPuzzles();
 const gull = await buildGullordetPuzzles(db);
-step(`Built ${genius.length} reviewed Trener Genius rounds and ${gull.length} Gullordet rounds.`);
+const weih = buildWeihnachtsPuzzles();
+step(`Built ${genius.length} reviewed Trener Genius rounds, ${gull.length} Gullordet rounds and ${weih.length} Weihnachts-Special days.`);
 step(`Built ${mal.length} Målløs and ${finn.length} Finn spilleren puzzles. Writing…`);
 // Written 200 at a time: one statement per puzzle took over ten minutes once Trener
 // Genius joined the pool, and pushed the data job past its timeout.
-const rows = [...mxi, ...mal, ...finn, ...genius, ...gull]
+const rows = [...mxi, ...mal, ...finn, ...genius, ...gull, ...weih]
   .filter((p) => !published.has(p.id))
   .map((p) => ({ id: p.id, game: p.game, kind: p.kind, title: p.title, payload: p.payload as unknown as Record<string, unknown>, difficulty: p.difficulty, quality: p.quality, era: p.era, tags: p.tags, fingerprint: p.fingerprint, sourceRef: p.sourceRef }));
 let upserts = 0;
@@ -76,16 +78,18 @@ for (let i = 0; i < gullLinks.length; i += 500) {
     });
 }
 // Puzzles whose source disappeared are disabled (never deleted: schedule history references them).
-const known = new Set([...mxi, ...mal, ...finn, ...genius, ...gull].map((p) => p.id).concat([...published]));
+const known = new Set([...mxi, ...mal, ...finn, ...genius, ...gull, ...weih].map((p) => p.id).concat([...published]));
 const existing = await db.select({ id: s.puzzles.id }).from(s.puzzles);
 for (const e of existing) if (!known.has(e.id)) await db.update(s.puzzles).set({ eligible: false }).where(eq(s.puzzles.id, e.id));
 
-console.log(`Puzzles: ${mxi.length} Mangler XI, ${mal.length} Målløs, ${finn.length} Finn spilleren, ${genius.length} Trener Genius, ${gull.length} Gullordet (${upserts} upserted).`);
+console.log(`Puzzles: ${mxi.length} Mangler XI, ${mal.length} Målløs, ${finn.length} Finn spilleren, ${genius.length} Trener Genius, ${gull.length} Gullordet, ${weih.length} Weihnachts-Special (${upserts} upserted).`);
 step("Scheduling days…");
 for (const game of ["mangler-xi", "maalloes", "finn-spilleren", "trener-genius", "gullordet"] as const) {
   const r = await extendSchedule(db, game, from, days);
   const runway = await runwayFor(db, game, osloDateKey());
   console.log(`${game}: +${r.added} scheduled from ${from}${r.exhaustedAt ? ` (exhausted at ${r.exhaustedAt})` : ""}; runway ${runway.remainingDays} days (${runway.eligiblePuzzles} eligible, ${runway.belowPolicy} below policy).`);
 }
+const weihSchedule = await scheduleWeihnachtsSpecial(db);
+console.log(`weihnachts-special: ${weihSchedule.upserted} puzzles pinned to 7.–31.12.2026 (${weihSchedule.scheduled} schedule rows).`);
 void sql;
 await handle.close();

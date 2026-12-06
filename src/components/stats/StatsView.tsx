@@ -9,20 +9,23 @@ export function StatsView({ today }: { today: string }) {
   const [finn, setFinn] = useState<GameRecord[]>([]);
   const [genius, setGenius] = useState<GameRecord[]>([]);
   const [gull, setGull] = useState<GameRecord[]>([]);
+  const [weih, setWeih] = useState<GameRecord[]>([]);
   useEffect(() => {
     setMxi(loadRecords("mangler-xi"));
     setMal(loadRecords("maalloes"));
     setFinn(loadRecords("finn-spilleren"));
     setGenius(loadRecords("trener-genius"));
     setGull(loadRecords("gullordet"));
+    setWeih(loadRecords("weihnachts-special"));
   }, []);
-  const all = [...mxi, ...mal, ...finn, ...genius, ...gull];
+  const all = [...mxi, ...mal, ...finn, ...genius, ...gull, ...weih];
   const streak = computeStreak(all, today);
   const sMxi = computeStreak(mxi, today);
   const sMal = computeStreak(mal, today);
   const sFinn = computeStreak(finn, today);
   const sGenius = computeStreak(genius, today);
   const sGull = computeStreak(gull, today);
+  const sWeih = computeStreak(weih, today);
   const officialMxi = mxi.filter((r) => !r.archive);
   const officialMal = mal.filter((r) => !r.archive);
   const avg = (xs: number[]) => (xs.length ? Math.round((xs.reduce((a, b) => a + b, 0) / xs.length) * 10) / 10 : null);
@@ -89,6 +92,15 @@ export function StatsView({ today }: { today: string }) {
           <Stat label="Schnitt Punkte" value={avg(genius.map((r) => r.score))?.toString() ?? "–"} small />
         </div>
         <p className="mt-2 text-xs text-mist">Serie: {sGenius.current} · beste {sGenius.best}</p>
+      </section>
+      <section className="card p-4">
+        <h2 className="font-display text-2xl font-bold uppercase">🎄 Weihnachts-Special</h2>
+        <div className="mt-2 grid grid-cols-3 gap-3">
+          <Stat label="Gespielt" value={String(weih.length)} small />
+          <Stat label="15 von 15" value={String(weih.filter((r) => r.won).length)} small />
+          <Stat label="Schnitt Punkte" value={avg(weih.map((r) => r.score))?.toString() ?? "–"} small />
+        </div>
+        <p className="mt-2 text-xs text-mist">Serie: {sWeih.current} · beste {sWeih.best}</p>
       </section>
       <section className="card p-4">
         <h2 className="font-display text-2xl font-bold uppercase">🟩 Goldwort</h2>
