@@ -1,0 +1,536 @@
+[
+ {
+  "id": "tq-ottmar-hitzfeld-15",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 2001 mit FC Bayern München die Klub-Weltmeisterschaft?",
+  "answer": "Ottmar Hitzfeld"
+ },
+ {
+  "id": "tq-ottmar-hitzfeld-16",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Ottmar Hitzfeld 2001 die Klub-Weltmeisterschaft?",
+  "answer": "FC Bayern München"
+ },
+ {
+  "id": "tq-ottmar-hitzfeld-17",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Ottmar Hitzfeld mit FC Bayern München die Klub-Weltmeisterschaft?",
+  "answer": "2001"
+ },
+ {
+  "id": "tq-louis-van-gaal-10",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1995 mit Ajax Amsterdam die Klub-Weltmeisterschaft?",
+  "answer": "Louis van Gaal"
+ },
+ {
+  "id": "tq-louis-van-gaal-11",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Louis van Gaal 1995 die Klub-Weltmeisterschaft?",
+  "answer": "Ajax Amsterdam"
+ },
+ {
+  "id": "tq-louis-van-gaal-12",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Louis van Gaal mit Ajax Amsterdam die Klub-Weltmeisterschaft?",
+  "answer": "1995"
+ },
+ {
+  "id": "tq-giovanni-trapattoni-17",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1985 mit Juventus Turin die Klub-Weltmeisterschaft?",
+  "answer": "Giovanni Trapattoni"
+ },
+ {
+  "id": "tq-giovanni-trapattoni-18",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Giovanni Trapattoni 1985 die Klub-Weltmeisterschaft?",
+  "answer": "Juventus Turin"
+ },
+ {
+  "id": "tq-giovanni-trapattoni-19",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Giovanni Trapattoni mit Juventus Turin die Klub-Weltmeisterschaft?",
+  "answer": "1985"
+ },
+ {
+  "id": "tq-alex-ferguson-19",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1999 mit Manchester United die Klub-Weltmeisterschaft?",
+  "answer": "Alex Ferguson"
+ },
+ {
+  "id": "tq-alex-ferguson-20",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Alex Ferguson 1999 die Klub-Weltmeisterschaft?",
+  "answer": "Manchester United"
+ },
+ {
+  "id": "tq-vicente-del-bosque-19",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 2002 mit Real Madrid die Klub-Weltmeisterschaft?",
+  "answer": "Vicente del Bosque"
+ },
+ {
+  "id": "tq-vicente-del-bosque-20",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Vicente del Bosque 2002 die Klub-Weltmeisterschaft?",
+  "answer": "Real Madrid"
+ },
+ {
+  "id": "tq-vicente-del-bosque-21",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Vicente del Bosque mit Real Madrid die Klub-Weltmeisterschaft?",
+  "answer": "2002"
+ },
+ {
+  "id": "tq-arrigo-sacchi-16",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1989 mit AC Mailand die Klub-Weltmeisterschaft?",
+  "answer": "Arrigo Sacchi"
+ },
+ {
+  "id": "tq-arrigo-sacchi-17",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Arrigo Sacchi 1989 die Klub-Weltmeisterschaft?",
+  "answer": "AC Mailand"
+ },
+ {
+  "id": "tq-arrigo-sacchi-18",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Arrigo Sacchi mit AC Mailand die Klub-Weltmeisterschaft?",
+  "answer": "1989"
+ },
+ {
+  "id": "tq-arrigo-sacchi-19",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1990 mit AC Mailand die Klub-Weltmeisterschaft?",
+  "answer": "Arrigo Sacchi"
+ },
+ {
+  "id": "tq-arrigo-sacchi-20",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Arrigo Sacchi 1990 die Klub-Weltmeisterschaft?",
+  "answer": "AC Mailand"
+ },
+ {
+  "id": "tq-helenio-herrera-5",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1964 mit Inter Mailand die Klub-Weltmeisterschaft?",
+  "answer": "Helenio Herrera"
+ },
+ {
+  "id": "tq-helenio-herrera-6",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Helenio Herrera 1964 die Klub-Weltmeisterschaft?",
+  "answer": "Inter Mailand"
+ },
+ {
+  "id": "tq-helenio-herrera-7",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Helenio Herrera mit Inter Mailand die Klub-Weltmeisterschaft?",
+  "answer": "1964"
+ },
+ {
+  "id": "tq-helenio-herrera-8",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1965 mit Inter Mailand die Klub-Weltmeisterschaft?",
+  "answer": "Helenio Herrera"
+ },
+ {
+  "id": "tq-helenio-herrera-9",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Helenio Herrera 1965 die Klub-Weltmeisterschaft?",
+  "answer": "Inter Mailand"
+ },
+ {
+  "id": "tq-guus-hiddink-1",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1998 mit Real Madrid die Klub-Weltmeisterschaft?",
+  "answer": "Guus Hiddink"
+ },
+ {
+  "id": "tq-guus-hiddink-2",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Guus Hiddink 1998 die Klub-Weltmeisterschaft?",
+  "answer": "Real Madrid"
+ },
+ {
+  "id": "tq-guus-hiddink-3",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Guus Hiddink mit Real Madrid die Klub-Weltmeisterschaft?",
+  "answer": "1998"
+ },
+ {
+  "id": "tq-marcello-lippi-1",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Welcher Trainer gewann 1996 mit Juventus Turin die Klub-Weltmeisterschaft?",
+  "answer": "Marcello Lippi"
+ },
+ {
+  "id": "tq-marcello-lippi-2",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "Mit welchem Verein gewann Marcello Lippi 1996 die Klub-Weltmeisterschaft?",
+  "answer": "Juventus Turin"
+ },
+ {
+  "id": "tq-marcello-lippi-3",
+  "klasse": "TURNERINGSNAVN (Weltpokal/Klub-WM)",
+  "prompt": "In welchem Jahr gewann Marcello Lippi mit Juventus Turin die Klub-Weltmeisterschaft?",
+  "answer": "1996"
+ },
+ {
+  "id": "tq-gero-bisanz-2",
+  "klasse": "EBENE",
+  "prompt": "Welcher Trainer gewann 1975 mit TuS Lindlar die Meisterschaft?",
+  "answer": "Gero Bisanz"
+ },
+ {
+  "id": "tq-gero-bisanz-3",
+  "klasse": "EBENE",
+  "prompt": "Mit welchem Verein gewann Gero Bisanz 1975 die Meisterschaft?",
+  "answer": "TuS Lindlar"
+ },
+ {
+  "id": "tq-gero-bisanz-4",
+  "klasse": "EBENE",
+  "prompt": "In welchem Jahr gewann Gero Bisanz mit TuS Lindlar die Meisterschaft?",
+  "answer": "1975"
+ },
+ {
+  "id": "tq-didier-deschamps-2",
+  "klasse": "EBENE",
+  "prompt": "Welcher Trainer gewann 2007 mit Juventus Turin die italienische Meisterschaft?",
+  "answer": "Didier Deschamps"
+ },
+ {
+  "id": "tq-didier-deschamps-3",
+  "klasse": "EBENE",
+  "prompt": "Mit welchem Verein gewann Didier Deschamps 2007 die italienische Meisterschaft?",
+  "answer": "Juventus Turin"
+ },
+ {
+  "id": "tq-didier-deschamps-4",
+  "klasse": "EBENE",
+  "prompt": "In welchem Jahr gewann Didier Deschamps mit Juventus Turin die italienische Meisterschaft?",
+  "answer": "2007"
+ },
+ {
+  "id": "tq-bill-shankly-1",
+  "klasse": "EBENE",
+  "prompt": "Welcher Trainer gewann 1962 mit FC Liverpool die Meisterschaft?",
+  "answer": "Bill Shankly"
+ },
+ {
+  "id": "tq-bill-shankly-2",
+  "klasse": "EBENE",
+  "prompt": "Mit welchem Verein gewann Bill Shankly 1962 die Meisterschaft?",
+  "answer": "FC Liverpool"
+ },
+ {
+  "id": "tq-bill-shankly-3",
+  "klasse": "EBENE",
+  "prompt": "In welchem Jahr gewann Bill Shankly mit FC Liverpool die Meisterschaft?",
+  "answer": "1962"
+ },
+ {
+  "id": "tq-kuno-kloetzer-6",
+  "klasse": "AUSZEICHNUNG/FINALIST",
+  "prompt": "Welcher Trainer gewann 1979 mit Hertha BSC den DFB-Pokal?",
+  "answer": "Kuno Klötzer"
+ },
+ {
+  "id": "tq-kuno-kloetzer-7",
+  "klasse": "AUSZEICHNUNG/FINALIST",
+  "prompt": "Mit welchem Verein gewann Kuno Klötzer 1979 den DFB-Pokal?",
+  "answer": "Hertha BSC"
+ },
+ {
+  "id": "tq-kuno-kloetzer-8",
+  "klasse": "AUSZEICHNUNG/FINALIST",
+  "prompt": "In welchem Jahr gewann Kuno Klötzer mit Hertha BSC den DFB-Pokal?",
+  "answer": "1979"
+ },
+ {
+  "id": "tq-winfried-schaefer-2",
+  "klasse": "AUSZEICHNUNG/FINALIST",
+  "prompt": "Welcher Trainer gewann 1996 mit Karlsruher SC den DFB-Pokal?",
+  "answer": "Winfried Schäfer"
+ },
+ {
+  "id": "tq-winfried-schaefer-3",
+  "klasse": "AUSZEICHNUNG/FINALIST",
+  "prompt": "Mit welchem Verein gewann Winfried Schäfer 1996 den DFB-Pokal?",
+  "answer": "Karlsruher SC"
+ },
+ {
+  "id": "tq-winfried-schaefer-4",
+  "klasse": "AUSZEICHNUNG/FINALIST",
+  "prompt": "In welchem Jahr gewann Winfried Schäfer mit Karlsruher SC den DFB-Pokal?",
+  "answer": "1996"
+ },
+ {
+  "id": "tq-winfried-schaefer-8",
+  "klasse": "EBENE/TURNERING",
+  "prompt": "Welcher Trainer gewann 2014 mit Jamaika die Meisterschaft?",
+  "answer": "Winfried Schäfer"
+ },
+ {
+  "id": "tq-winfried-schaefer-9",
+  "klasse": "EBENE/TURNERING",
+  "prompt": "Mit welchem Verein gewann Winfried Schäfer 2014 die Meisterschaft?",
+  "answer": "Jamaika"
+ },
+ {
+  "id": "tq-winfried-schaefer-10",
+  "klasse": "EBENE/TURNERING",
+  "prompt": "In welchem Jahr gewann Winfried Schäfer mit Jamaika die Meisterschaft?",
+  "answer": "2014"
+ },
+ {
+  "id": "tq-holger-osieck-2",
+  "klasse": "TURNERINGSNAVN",
+  "prompt": "Welcher Trainer gewann 2007 mit Urawa Red Diamonds die Champions League?",
+  "answer": "Holger Osieck"
+ },
+ {
+  "id": "tq-holger-osieck-3",
+  "klasse": "TURNERINGSNAVN",
+  "prompt": "Mit welchem Verein gewann Holger Osieck 2007 die Champions League?",
+  "answer": "Urawa Red Diamonds"
+ },
+ {
+  "id": "tq-holger-osieck-4",
+  "klasse": "TURNERINGSNAVN",
+  "prompt": "In welchem Jahr gewann Holger Osieck mit Urawa Red Diamonds die Champions League?",
+  "answer": "2007"
+ },
+ {
+  "id": "tq-fabio-capello-34",
+  "klasse": "AUSZEICHNUNG/ANNULLERT",
+  "prompt": "Welcher Trainer gewann 2005 mit Juventus Turin die italienische Meisterschaft?",
+  "answer": "Fabio Capello"
+ },
+ {
+  "id": "tq-fabio-capello-35",
+  "klasse": "AUSZEICHNUNG/ANNULLERT",
+  "prompt": "Mit welchem Verein gewann Fabio Capello 2005 die italienische Meisterschaft?",
+  "answer": "Juventus Turin"
+ },
+ {
+  "id": "tq-fabio-capello-36",
+  "klasse": "AUSZEICHNUNG/ANNULLERT",
+  "prompt": "In welchem Jahr gewann Fabio Capello mit Juventus Turin die italienische Meisterschaft?",
+  "answer": "2005"
+ },
+ {
+  "id": "tq-jupp-derwall-6",
+  "klasse": "TURNERING MERKET FEIL",
+  "prompt": "Welcher Trainer gewann 1987 mit Galatasaray Istanbul den Pokal?",
+  "answer": "Jupp Derwall"
+ },
+ {
+  "id": "tq-jupp-derwall-7",
+  "klasse": "TURNERING MERKET FEIL",
+  "prompt": "Mit welchem Verein gewann Jupp Derwall 1987 den Pokal?",
+  "answer": "Galatasaray Istanbul"
+ },
+ {
+  "id": "tq-dino-toppmoller-13",
+  "klasse": "GEISTERJAHR (årstall feil)",
+  "prompt": "Welcher Trainer gewann 2017 mit F91 Düdelingen den Supercup?",
+  "answer": "Dino Toppmöller"
+ },
+ {
+  "id": "tq-dino-toppmoller-14",
+  "klasse": "GEISTERJAHR (årstall feil)",
+  "prompt": "Mit welchem Verein gewann Dino Toppmöller 2017 den Supercup?",
+  "answer": "F91 Düdelingen"
+ },
+ {
+  "id": "tq-dino-toppmoller-15",
+  "klasse": "GEISTERJAHR (årstall feil)",
+  "prompt": "In welchem Jahr gewann Dino Toppmöller mit F91 Düdelingen den Supercup?",
+  "answer": "2017"
+ },
+ {
+  "id": "tq-dino-toppmoller-16",
+  "klasse": "GEISTERJAHR (årstall feil)",
+  "prompt": "Welcher Trainer gewann 2019 mit F91 Düdelingen den Supercup?",
+  "answer": "Dino Toppmöller"
+ },
+ {
+  "id": "tq-dino-toppmoller-17",
+  "klasse": "GEISTERJAHR (årstall feil)",
+  "prompt": "Mit welchem Verein gewann Dino Toppmöller 2019 den Supercup?",
+  "answer": "F91 Düdelingen"
+ },
+ {
+  "id": "tq-antonio-conte-25",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "Welcher Trainer gewann 2025 mit SSC Neapel die italienische Meisterschaft?",
+  "answer": "Antonio Conte"
+ },
+ {
+  "id": "tq-antonio-conte-26",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "Mit welchem Verein gewann Antonio Conte 2025 die italienische Meisterschaft?",
+  "answer": "SSC Neapel"
+ },
+ {
+  "id": "tq-zinedine-zidane-31",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "Welcher Trainer gewann 2017 mit Real Madrid die spanische Meisterschaft?",
+  "answer": "Zinédine Zidane"
+ },
+ {
+  "id": "tq-zinedine-zidane-32",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "Mit welchem Verein gewann Zinédine Zidane 2017 die spanische Meisterschaft?",
+  "answer": "Real Madrid"
+ },
+ {
+  "id": "tq-zinedine-zidane-33",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "In welchem Jahr gewann Zinédine Zidane mit Real Madrid die spanische Meisterschaft?",
+  "answer": "2017"
+ },
+ {
+  "id": "tq-zinedine-zidane-34",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "Welcher Trainer gewann 2020 mit Real Madrid die spanische Meisterschaft?",
+  "answer": "Zinédine Zidane"
+ },
+ {
+  "id": "tq-zinedine-zidane-35",
+  "klasse": "DUPLIKAT (intern)",
+  "prompt": "Mit welchem Verein gewann Zinédine Zidane 2020 die spanische Meisterschaft?",
+  "answer": "Real Madrid"
+ },
+ {
+  "id": "tq-thomas-tuchel-17",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Thomas Tuchel 2023 die Meisterschaft?",
+  "answer": "FC Bayern München"
+ },
+ {
+  "id": "tq-thomas-tuchel-20",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Thomas Tuchel 2017 den Pokal?",
+  "answer": "Borussia Dortmund"
+ },
+ {
+  "id": "tq-dieter-hecking-3",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Dieter Hecking 2015 den Pokal?",
+  "answer": "VfL Wolfsburg"
+ },
+ {
+  "id": "tq-marco-rose-12",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Marco Rose 2023 den Pokal?",
+  "answer": "RB Leipzig"
+ },
+ {
+  "id": "tq-kuno-kloetzer-4",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Kuno Klötzer 1976 den Pokal?",
+  "answer": "Hamburger SV"
+ },
+ {
+  "id": "tq-franz-beckenbauer-10",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Franz Beckenbauer 1996 den UEFA-Pokal?",
+  "answer": "FC Bayern München"
+ },
+ {
+  "id": "tq-johan-cruyff-23",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Johan Cruyff 1992 den Europapokal der Landesmeister?",
+  "answer": "FC Barcelona"
+ },
+ {
+  "id": "tq-alex-ferguson-11",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Alex Ferguson 1983 den Europapokal der Pokalsieger?",
+  "answer": "FC Aberdeen"
+ },
+ {
+  "id": "tq-jose-mourinho-8",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann José Mourinho 2004 die Champions League?",
+  "answer": "FC Porto"
+ },
+ {
+  "id": "tq-bernd-schuster-3",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Bernd Schuster 2008 die spanische Meisterschaft?",
+  "answer": "Real Madrid"
+ },
+ {
+  "id": "tq-christoph-daum-8",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Christoph Daum 1992 die Meisterschaft?",
+  "answer": "VfB Stuttgart"
+ },
+ {
+  "id": "tq-christoph-daum-31",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Christoph Daum 2003 die Meisterschaft?",
+  "answer": "FK Austria Wien"
+ },
+ {
+  "id": "tq-armin-veh-5",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Armin Veh 2007 die Meisterschaft?",
+  "answer": "VfB Stuttgart"
+ },
+ {
+  "id": "tq-domenico-tedesco-5",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Welcher Trainer gewann 2022 mit RB Leipzig den Pokal?",
+  "answer": "Domenico Tedesco"
+ },
+ {
+  "id": "tq-felix-magath-13",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Welcher Trainer gewann 2009 mit VfL Wolfsburg die Meisterschaft?",
+  "answer": "Felix Magath"
+ },
+ {
+  "id": "tq-matthias-sammer-4",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Welcher Trainer gewann 2002 mit Borussia Dortmund die Meisterschaft?",
+  "answer": "Matthias Sammer"
+ },
+ {
+  "id": "tq-xabi-alonso-7",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Welcher Trainer gewann 2024 mit Bayer 04 Leverkusen die Meisterschaft?",
+  "answer": "Xabi Alonso"
+ },
+ {
+  "id": "tq-vincent-kompany-6",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Welcher Trainer gewann 2025 mit FC Bayern München die Meisterschaft?",
+  "answer": "Vincent Kompany"
+ },
+ {
+  "id": "tq-pep-guardiola-12",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "In welchem Jahr gewann Pep Guardiola mit Manchester City die Champions League?",
+  "answer": "2023"
+ },
+ {
+  "id": "tq-juergen-klopp-30",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "In welchem Jahr gewann Jürgen Klopp mit FC Liverpool die Meisterschaft?",
+  "answer": "2020"
+ },
+ {
+  "id": "tq-ottmar-hitzfeld-24",
+  "klasse": "DUPLIKAT (mot live)",
+  "prompt": "Mit welchem Verein gewann Ottmar Hitzfeld 1985 den Pokal?",
+  "answer": "FC Aarau"
+ }
+]
