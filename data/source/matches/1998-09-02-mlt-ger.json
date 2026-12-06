@@ -1,0 +1,130 @@
+{
+  "id": "1998-09-02-mlt-ger",
+  "date": "1998-09-02",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Malta",
+  "opponentCode": "MLT",
+  "norwayHome": false,
+  "score": [
+    2,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/malta-v-germany-02-september-1998-265763/",
+      "title": "1998-09-02 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "DF"
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "DF"
+    },
+    {
+      "name": "Marko Rehmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Mario Basler",
+      "pos": "MF"
+    },
+    {
+      "name": "Stefan Beinlich",
+      "pos": "MF"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "MF"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Olaf Marschall",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Stephan Paßlack",
+      "pos": "DF",
+      "on": 46
+    },
+    {
+      "name": "Michael Tarnat",
+      "pos": "DF",
+      "on": 46
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "FW",
+      "on": 46
+    },
+    {
+      "name": "Paulo Rink",
+      "pos": "FW",
+      "on": 63
+    },
+    {
+      "name": "Oliver Neuville",
+      "pos": "FW",
+      "on": 74
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Darren Debono",
+      "minute": 6,
+      "kind": "og"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Brincat",
+      "minute": 26,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Stephan Paßlack",
+      "minute": 72,
+      "kind": "goal"
+    }
+  ]
+}

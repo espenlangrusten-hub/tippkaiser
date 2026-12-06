@@ -1,0 +1,141 @@
+{
+  "id": "2002-08-21-bul-ger",
+  "date": "2002-08-21",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Bulgarien",
+  "opponentCode": "BUL",
+  "norwayHome": false,
+  "score": [
+    2,
+    2
+  ],
+  "manager": "Rudi Völler",
+  "formation": "3-5-2",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/bulgaria-v-germany-21-august-2002-249344/",
+      "title": "2002-08-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Jens Lehmann",
+      "pos": "GK"
+    },
+    {
+      "name": "Ingo Hertzsch",
+      "pos": "DF"
+    },
+    {
+      "name": "Carsten Ramelow",
+      "pos": "DF"
+    },
+    {
+      "name": "Christoph Metzelder",
+      "pos": "DF"
+    },
+    {
+      "name": "Paul Freier",
+      "pos": "MF"
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "MF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF"
+    },
+    {
+      "name": "Daniel Bierofka",
+      "pos": "MF"
+    },
+    {
+      "name": "Bernd Schneider",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Carsten Jancker",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Arne Friedrich",
+      "pos": "DF",
+      "on": 46
+    },
+    {
+      "name": "Gerald Asamoah",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Sebastian Kehl",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Alexander Zickler",
+      "pos": "FW",
+      "on": 46
+    },
+    {
+      "name": "Tim Borowski",
+      "pos": "MF",
+      "on": 78
+    },
+    {
+      "name": "Fabian Ernst",
+      "pos": "MF",
+      "on": 78
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Berbatov",
+      "minute": 21,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Michael Ballack",
+      "minute": 23,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Balakov",
+      "minute": 50,
+      "kind": "pen"
+    },
+    {
+      "team": "norway",
+      "name": "Carsten Jancker",
+      "minute": 57,
+      "kind": "goal"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "id": "1954-07-04-ger-hun",
+  "date": "1954-07-04",
+  "competition": "world-cup",
+  "stage": "Finale",
+  "opponent": "Ungarn",
+  "opponentCode": "HUN",
+  "norwayHome": true,
+  "score": [
+    3,
+    2
+  ],
+  "venue": "Wankdorfstadion",
+  "city": "Bern",
+  "manager": "Sepp Herberger",
+  "formation": "3-2-5",
+  "importance": 5,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_final",
+      "title": "1954 FIFA World Cup final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-hungary-04-july-1954-226401/",
+      "title": "1954-07-04 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Toni Turek",
+      "pos": "GK"
+    },
+    {
+      "name": "Josef Posipal",
+      "pos": "RB"
+    },
+    {
+      "name": "Werner Liebrich",
+      "pos": "CB"
+    },
+    {
+      "name": "Werner Kohlmeyer",
+      "pos": "LB"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl Mai",
+      "pos": "CM"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "RW"
+    },
+    {
+      "name": "Max Morlock",
+      "pos": "SS"
+    },
+    {
+      "name": "Ottmar Walter",
+      "pos": "CF"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "SS",
+      "captain": true
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Max Morlock",
+      "minute": 10,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 18,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Puskás",
+      "minute": 6,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Czibor",
+      "minute": 8,
+      "kind": "goal"
+    }
+  ]
+}

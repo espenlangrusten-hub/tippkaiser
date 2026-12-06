@@ -1,0 +1,138 @@
+{
+  "id": "2022-11-23-ger-jpn",
+  "date": "2022-11-23",
+  "competition": "world-cup",
+  "stage": "Gruppe E",
+  "opponent": "Japan",
+  "opponentCode": "JPN",
+  "norwayHome": true,
+  "score": [
+    1,
+    2
+  ],
+  "venue": "Khalifa International Stadium",
+  "city": "Al Rayyan",
+  "manager": "Hansi Flick",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup_Group_E",
+      "title": "2022 FIFA World Cup Group E – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-japan-23-november-2022-376119/",
+      "title": "2022-11-23 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Niklas Süle",
+      "pos": "RB"
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "CB"
+    },
+    {
+      "name": "Nico Schlotterbeck",
+      "pos": "CB"
+    },
+    {
+      "name": "David Raum",
+      "pos": "LB"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "CM"
+    },
+    {
+      "name": "İlkay Gündoğan",
+      "pos": "CM",
+      "off": 67
+    },
+    {
+      "name": "Serge Gnabry",
+      "pos": "RW",
+      "off": 90
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "AM",
+      "off": 67
+    },
+    {
+      "name": "Jamal Musiala",
+      "pos": "LW",
+      "off": 79
+    },
+    {
+      "name": "Kai Havertz",
+      "pos": "CF",
+      "off": 79
+    }
+  ],
+  "subs": [
+    {
+      "name": "Leon Goretzka",
+      "pos": "MF",
+      "on": 67
+    },
+    {
+      "name": "Jonas Hofmann",
+      "pos": "MF",
+      "on": 67
+    },
+    {
+      "name": "Niclas Füllkrug",
+      "pos": "MF",
+      "on": 79
+    },
+    {
+      "name": "Mario Götze",
+      "pos": "MF",
+      "on": 79
+    },
+    {
+      "name": "Youssoufa Moukoko",
+      "pos": "MF",
+      "on": 90
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "İlkay Gündoğan",
+      "minute": 33,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Dōan",
+      "minute": 75,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Asano",
+      "minute": 83,
+      "kind": "goal"
+    }
+  ]
+}

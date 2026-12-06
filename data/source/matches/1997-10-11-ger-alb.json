@@ -1,0 +1,89 @@
+{
+  "id": "1997-10-11-ger-alb",
+  "date": "1997-10-11",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Albanien",
+  "opponentCode": "ALB",
+  "norwayHome": true,
+  "score": [
+    4,
+    3
+  ],
+  "manager": "Berti Vogts",
+  "formation": "3-4-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-albania-11-october-1997-247553/",
+      "title": "1997-10-11 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "DF"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Fredi Bobic",
+      "pos": "FW"
+    },
+    {
+      "name": "Stefan Kuntz",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Michael Tarnat",
+      "pos": "MF",
+      "on": 60
+    },
+    {
+      "name": "Olaf Marschall",
+      "pos": "MF",
+      "on": 72
+    }
+  ],
+  "goals": []
+}

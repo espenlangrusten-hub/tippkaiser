@@ -1,0 +1,95 @@
+{
+  "id": "2017-03-26-aze-ger",
+  "date": "2017-03-26",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Aserbaidschan",
+  "opponentCode": "AZE",
+  "norwayHome": false,
+  "score": [
+    4,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-4-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/azerbaijan-v-germany-26-march-2017-352677/",
+      "title": "2017-03-26 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Bernd Leno",
+      "pos": "GK"
+    },
+    {
+      "name": "Jonas Hector",
+      "pos": "DF"
+    },
+    {
+      "name": "Benedikt Höwedes",
+      "pos": "DF"
+    },
+    {
+      "name": "Mats Hummels",
+      "pos": "DF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Julian Draxler",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Gomez",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Mesut Özil",
+      "pos": "MF",
+      "on": 61
+    },
+    {
+      "name": "Leroy Sané",
+      "pos": "MF",
+      "on": 84
+    },
+    {
+      "name": "Sebastian Rudy",
+      "pos": "MF",
+      "on": 89
+    }
+  ],
+  "goals": []
+}

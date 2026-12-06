@@ -1,0 +1,90 @@
+{
+  "id": "1983-10-26-ger-tur",
+  "date": "1983-10-26",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Türkei",
+  "opponentCode": "TUR",
+  "norwayHome": true,
+  "score": [
+    5,
+    1
+  ],
+  "manager": "Jupp Derwall",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-turkey-26-october-1983-238094/",
+      "title": "1983-10-26 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Klaus Augenthaler",
+      "pos": "DF"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF"
+    },
+    {
+      "name": "Jonny Otten",
+      "pos": "DF"
+    },
+    {
+      "name": "Uli Stielike",
+      "pos": "DF"
+    },
+    {
+      "name": "Gerd Strack",
+      "pos": "DF"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF"
+    },
+    {
+      "name": "Norbert Meier",
+      "pos": "MF"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Matthias Herget",
+      "pos": "MF",
+      "on": 81
+    },
+    {
+      "name": "Michael Rummenigge",
+      "pos": "MF",
+      "on": 81
+    }
+  ],
+  "goals": []
+}

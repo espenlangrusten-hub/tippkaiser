@@ -1,0 +1,113 @@
+{
+  "id": "1958-06-08-arg-ger",
+  "date": "1958-06-08",
+  "competition": "world-cup",
+  "stage": "Gruppe 1",
+  "opponent": "Argentinien",
+  "opponentCode": "ARG",
+  "norwayHome": false,
+  "score": [
+    3,
+    1
+  ],
+  "venue": "Malmö Stadion",
+  "city": "Malmö",
+  "manager": "Sepp Herberger",
+  "formation": "2-3-5",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup_Group_1",
+      "title": "1958 FIFA World Cup Group 1 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-argentina-08-june-1958-227112/",
+      "title": "1958-06-08 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Fritz Herkenrath",
+      "pos": "GK"
+    },
+    {
+      "name": "Herbert Erhardt",
+      "pos": "DF"
+    },
+    {
+      "name": "Erich Juskowiak",
+      "pos": "DF"
+    },
+    {
+      "name": "Georg Stollenwerk",
+      "pos": "MF"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "MF"
+    },
+    {
+      "name": "Horst Szymaniak",
+      "pos": "MF"
+    },
+    {
+      "name": "Aki Schmidt",
+      "pos": "FW"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "FW"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "FW"
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 32,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Helmut Rahn",
+      "minute": 79,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 42,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Corbatta",
+      "minute": 3,
+      "kind": "goal"
+    }
+  ]
+}

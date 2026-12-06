@@ -1,0 +1,95 @@
+{
+  "id": "2013-09-06-ger-aut",
+  "date": "2013-09-06",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Österreich",
+  "opponentCode": "AUT",
+  "norwayHome": true,
+  "score": [
+    3,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-austria-06-september-2013-304215/",
+      "title": "2013-09-06 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Manuel Neuer",
+      "pos": "GK"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF",
+      "captain": true
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Marcel Schmelzer",
+      "pos": "DF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF"
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Marco Reus",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Benedikt Höwedes",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Sven Bender",
+      "pos": "MF",
+      "on": 82
+    },
+    {
+      "name": "Julian Draxler",
+      "pos": "MF",
+      "on": 90
+    }
+  ],
+  "goals": []
+}

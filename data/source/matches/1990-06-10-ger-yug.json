@@ -1,0 +1,132 @@
+{
+  "id": "1990-06-10-ger-yug",
+  "date": "1990-06-10",
+  "competition": "world-cup",
+  "stage": "Gruppe D",
+  "opponent": "Jugoslawien",
+  "opponentCode": "YUG",
+  "norwayHome": true,
+  "score": [
+    4,
+    1
+  ],
+  "venue": "San Siro",
+  "city": "Milan",
+  "manager": "Franz Beckenbauer",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup_Group_D",
+      "title": "1990 FIFA World Cup Group D – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-yugoslavia-10-june-1990-242416/",
+      "title": "1990-06-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Klaus Augenthaler",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "DF"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF",
+      "off": 74
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Uwe Bein",
+      "pos": "MF",
+      "off": 74
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "MF"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF",
+      "on": 74
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF",
+      "on": 74
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Lothar Matthäus",
+      "minute": 28,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Lothar Matthäus",
+      "minute": 64,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 39,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 70,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Jozić",
+      "minute": 55,
+      "kind": "goal"
+    }
+  ]
+}

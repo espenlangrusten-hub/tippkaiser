@@ -1,0 +1,88 @@
+{
+  "id": "1954-06-27-ger-yug",
+  "date": "1954-06-27",
+  "competition": "world-cup",
+  "stage": "Viertelfinale",
+  "opponent": "Jugoslawien",
+  "opponentCode": "YUG",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Stade des Charmilles",
+  "city": "Geneva",
+  "manager": "Sepp Herberger",
+  "formation": "2-3-5",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup_knockout_stage",
+      "title": "1954 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-yugoslavia-27-june-1954-226396/",
+      "title": "1954-06-27 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Turek",
+      "pos": "GK"
+    },
+    {
+      "name": "Fritz Laband",
+      "pos": "RB"
+    },
+    {
+      "name": "Werner Liebrich",
+      "pos": "CM"
+    },
+    {
+      "name": "Werner Kohlmeyer",
+      "pos": "LB"
+    },
+    {
+      "name": "Horst Eckel",
+      "pos": "CM"
+    },
+    {
+      "name": "Karl Mai",
+      "pos": "CM"
+    },
+    {
+      "name": "Helmut Rahn",
+      "pos": "RW"
+    },
+    {
+      "name": "Max Morlock",
+      "pos": "SS"
+    },
+    {
+      "name": "Ottmar Walter",
+      "pos": "CF"
+    },
+    {
+      "name": "Fritz Walter",
+      "pos": "SS",
+      "captain": true
+    },
+    {
+      "name": "Hans Schäfer",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": []
+}

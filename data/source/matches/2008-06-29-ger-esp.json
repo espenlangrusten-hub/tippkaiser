@@ -1,0 +1,114 @@
+{
+  "id": "2008-06-29-ger-esp",
+  "date": "2008-06-29",
+  "competition": "euro",
+  "stage": "Finale",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": true,
+  "score": [
+    0,
+    1
+  ],
+  "venue": "Ernst-Happel-Stadion",
+  "city": "Vienna",
+  "manager": "Joachim Löw",
+  "formation": "4-3-3",
+  "importance": 5,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2008_Final",
+      "title": "UEFA Euro 2008 Final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-spain-29-june-2008-281416/",
+      "title": "2008-06-29 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Jens Lehmann",
+      "pos": "GK"
+    },
+    {
+      "name": "Arne Friedrich",
+      "pos": "RB"
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "CB"
+    },
+    {
+      "name": "Christoph Metzelder",
+      "pos": "CB"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "LB",
+      "off": 46
+    },
+    {
+      "name": "Torsten Frings",
+      "pos": "CM"
+    },
+    {
+      "name": "Thomas Hitzlsperger",
+      "pos": "CM",
+      "off": 58
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "RW"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "AM",
+      "captain": true
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "LW"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "CF",
+      "off": 79
+    }
+  ],
+  "subs": [
+    {
+      "name": "Marcell Jansen",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Kevin Kurányi",
+      "pos": "MF",
+      "on": 58
+    },
+    {
+      "name": "Mario Gomez",
+      "pos": "MF",
+      "on": 79
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Torres",
+      "minute": 33,
+      "kind": "goal"
+    }
+  ]
+}

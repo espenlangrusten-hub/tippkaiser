@@ -1,0 +1,105 @@
+{
+  "id": "1978-06-14-ita-ger",
+  "date": "1978-06-14",
+  "competition": "world-cup",
+  "stage": "Gruppe A",
+  "opponent": "Italien",
+  "opponentCode": "ITA",
+  "norwayHome": false,
+  "score": [
+    0,
+    0
+  ],
+  "venue": "Estadio Monumental",
+  "city": "Buenos Aires",
+  "manager": "Helmut Schön",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup_Group_A",
+      "title": "1978 FIFA World Cup Group A – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-italy-14-june-1978-234767/",
+      "title": "1978-06-14 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Bernard Dietz",
+      "pos": "DF"
+    },
+    {
+      "name": "Manfred Kaltz",
+      "pos": "DF"
+    },
+    {
+      "name": "Rolf Rüssmann",
+      "pos": "DF"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "DF",
+      "captain": true
+    },
+    {
+      "name": "Herbert Zimmermann",
+      "pos": "DF"
+    },
+    {
+      "name": "Rainer Bonhof",
+      "pos": "MF"
+    },
+    {
+      "name": "Heinz Flohe",
+      "pos": "MF"
+    },
+    {
+      "name": "Bernd Hölzenbein",
+      "pos": "MF"
+    },
+    {
+      "name": "Klaus Fischer",
+      "pos": "FW"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Harald Konopka",
+      "pos": "MF",
+      "on": 53
+    },
+    {
+      "name": "Erich Beer",
+      "pos": "MF",
+      "on": 68
+    }
+  ],
+  "goals": []
+}

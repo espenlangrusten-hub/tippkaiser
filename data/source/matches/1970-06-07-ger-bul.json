@@ -1,0 +1,144 @@
+{
+  "id": "1970-06-07-ger-bul",
+  "date": "1970-06-07",
+  "competition": "world-cup",
+  "stage": "Gruppe 4",
+  "opponent": "Bulgarien",
+  "opponentCode": "BUL",
+  "norwayHome": true,
+  "score": [
+    5,
+    2
+  ],
+  "venue": "Estadio Nou Camp",
+  "city": "León",
+  "manager": "Helmut Schön",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_Group_4",
+      "title": "1970 FIFA World Cup Group 4 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/bulgaria-v-germany-07-june-1970-231025/",
+      "title": "1970-06-07 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "DF"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "DF"
+    },
+    {
+      "name": "Klaus Fichtel",
+      "pos": "DF"
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "DF"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "MF",
+      "off": 72
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "MF"
+    },
+    {
+      "name": "Reinhard Libuda",
+      "pos": "RW"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "Hannes Löhr",
+      "pos": "LW",
+      "off": 58
+    }
+  ],
+  "subs": [
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "MF",
+      "on": 59
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "MF",
+      "on": 72
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Reinhard Libuda",
+      "minute": 20,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 27,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 52,
+      "kind": "pen"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 88,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 70,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Nikodimov",
+      "minute": 12,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Kolev",
+      "minute": 89,
+      "kind": "goal"
+    }
+  ]
+}

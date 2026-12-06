@@ -1,0 +1,109 @@
+{
+  "id": "2009-10-10-rus-ger",
+  "date": "2009-10-10",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Russland",
+  "opponentCode": "RUS",
+  "norwayHome": false,
+  "score": [
+    1,
+    0
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/russia-v-germany-10-october-2009-288939/",
+      "title": "2009-10-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "René Adler",
+      "pos": "GK"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Heiko Westermann",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Simon Rolfes",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Arne Friedrich",
+      "pos": "MF",
+      "on": 72
+    },
+    {
+      "name": "Piotr Trochowski",
+      "pos": "MF",
+      "on": 85
+    },
+    {
+      "name": "Mario Gomez",
+      "pos": "MF",
+      "on": 89
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Miroslav Klose",
+      "minute": 34,
+      "kind": "goal"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "2004-08-18-aut-ger",
+  "date": "2004-08-18",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Österreich",
+  "opponentCode": "AUT",
+  "norwayHome": false,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Jürgen Klinsmann",
+  "formation": "4-4-2",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/austria-v-germany-18-august-2004-253615/",
+      "title": "2004-08-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Frank Fahrenhorst",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Hinkel",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF"
+    },
+    {
+      "name": "Tim Borowski",
+      "pos": "MF"
+    },
+    {
+      "name": "Torsten Frings",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Gerald Asamoah",
+      "pos": "FW"
+    },
+    {
+      "name": "Kevin Kurányi",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Jens Lehmann",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Fabian Ernst",
+      "pos": "MF",
+      "on": 63
+    },
+    {
+      "name": "Thomas Brdaric",
+      "pos": "MF",
+      "on": 79
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "MF",
+      "on": 79
+    },
+    {
+      "name": "Frank Baumann",
+      "pos": "MF",
+      "on": 87
+    },
+    {
+      "name": "Robert Huth",
+      "pos": "MF",
+      "on": 87
+    }
+  ],
+  "goals": []
+}

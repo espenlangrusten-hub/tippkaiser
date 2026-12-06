@@ -1,0 +1,126 @@
+{
+  "id": "1992-06-18-ned-ger",
+  "date": "1992-06-18",
+  "competition": "euro",
+  "stage": "Gruppe 2",
+  "opponent": "Niederlande",
+  "opponentCode": "NED",
+  "norwayHome": false,
+  "score": [
+    1,
+    3
+  ],
+  "venue": "Ullevi",
+  "city": "Gothenburg",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1992_Group_2",
+      "title": "UEFA Euro 1992 Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/netherlands-v-germany-18-june-1992-243600/",
+      "title": "1992-06-18 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Manfred Binz",
+      "pos": "CB",
+      "off": 46
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "RWB",
+      "captain": true
+    },
+    {
+      "name": "Michael Frontzeck",
+      "pos": "LWB"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "CM"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    },
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "CF",
+      "off": 76
+    }
+  ],
+  "subs": [
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Thomas Doll",
+      "pos": "MF",
+      "on": 76
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 53,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Rijkaard",
+      "minute": 4,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Witschge",
+      "minute": 15,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Bergkamp",
+      "minute": 72,
+      "kind": "goal"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "id": "1985-10-16-ger-por",
+  "date": "1985-10-16",
+  "competition": "wc-qual",
+  "stage": "Qualifikation",
+  "opponent": "Portugal",
+  "opponentCode": "POR",
+  "norwayHome": true,
+  "score": [
+    0,
+    1
+  ],
+  "manager": "Franz Beckenbauer",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/west-germany-v-portugal-16-october-1985-239509/",
+      "title": "1985-10-16 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Toni Schumacher",
+      "pos": "GK"
+    },
+    {
+      "name": "Karl Allgöwer",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "DF"
+    },
+    {
+      "name": "Hans-Peter Briegel",
+      "pos": "DF"
+    },
+    {
+      "name": "Karlheinz Förster",
+      "pos": "DF"
+    },
+    {
+      "name": "Matthias Herget",
+      "pos": "DF"
+    },
+    {
+      "name": "Ditmar Jakobs",
+      "pos": "DF"
+    },
+    {
+      "name": "Pierre Littbarski",
+      "pos": "MF"
+    },
+    {
+      "name": "Norbert Meier",
+      "pos": "MF"
+    },
+    {
+      "name": "Karl-Heinz Rummenigge",
+      "pos": "FW",
+      "captain": true
+    }
+  ],
+  "subs": [
+    {
+      "name": "Heinz Gründel",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Thomas Allofs",
+      "pos": "MF",
+      "on": 63
+    }
+  ],
+  "goals": []
+}

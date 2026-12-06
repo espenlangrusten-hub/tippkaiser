@@ -1,0 +1,94 @@
+{
+  "id": "1998-03-25-ger-bra",
+  "date": "1998-03-25",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Brasilien",
+  "opponentCode": "BRA",
+  "norwayHome": true,
+  "score": [
+    1,
+    2
+  ],
+  "manager": "Berti Vogts",
+  "formation": "4-4-2",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-brazil-25-march-1998-265254/",
+      "title": "1998-03-25 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "DF"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "DF"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "MF"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "MF"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF"
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "FW"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Ulf Kirsten",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Michael Tarnat",
+      "pos": "MF",
+      "on": 66
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "MF",
+      "on": 81
+    }
+  ],
+  "goals": []
+}

@@ -1,0 +1,126 @@
+{
+  "id": "1998-06-29-ger-mex",
+  "date": "1998-06-29",
+  "competition": "world-cup",
+  "stage": "Achtelfinale",
+  "opponent": "Mexiko",
+  "opponentCode": "MEX",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Stade de la Mosson",
+  "city": "Montpellier",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_knockout_stage",
+      "title": "1998 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-mexico-29-june-1998-265636/",
+      "title": "1998-06-29 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "CB"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "CB"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "RWB",
+      "off": 57
+    },
+    {
+      "name": "Michael Tarnat",
+      "pos": "LWB"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "CM"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DM",
+      "off": 37
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM",
+      "off": 73
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true
+    }
+  ],
+  "subs": [
+    {
+      "name": "Christian Ziege",
+      "pos": "MF",
+      "on": 37
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF",
+      "on": 58
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "MF",
+      "on": 74
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 74,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Oliver Bierhoff",
+      "minute": 86,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Hernández",
+      "minute": 47,
+      "kind": "goal"
+    }
+  ]
+}

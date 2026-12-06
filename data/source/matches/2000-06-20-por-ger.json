@@ -1,0 +1,126 @@
+{
+  "id": "2000-06-20-por-ger",
+  "date": "2000-06-20",
+  "competition": "euro",
+  "stage": "Gruppe A",
+  "opponent": "Portugal",
+  "opponentCode": "POR",
+  "norwayHome": false,
+  "score": [
+    0,
+    3
+  ],
+  "venue": "Feijenoord Stadion",
+  "city": "Rotterdam",
+  "manager": "Erich Ribbeck",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2000_Group_A",
+      "title": "UEFA Euro 2000 Group A – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/portugal-v-germany-20-june-2000-268900/",
+      "title": "2000-06-20 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB"
+    },
+    {
+      "name": "Marko Rehmer",
+      "pos": "RB"
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "CB"
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "LB"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "CM",
+      "off": 46
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "CM"
+    },
+    {
+      "name": "Sebastian Deisler",
+      "pos": "RW"
+    },
+    {
+      "name": "Mehmet Scholl",
+      "pos": "AM",
+      "off": 60
+    },
+    {
+      "name": "Marco Bode",
+      "pos": "LW"
+    },
+    {
+      "name": "Carsten Jancker",
+      "pos": "CF",
+      "off": 69
+    }
+  ],
+  "subs": [
+    {
+      "name": "Paulo Rink",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF",
+      "on": 60
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "MF",
+      "on": 69
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Conceição",
+      "minute": 35,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Conceição",
+      "minute": 54,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Conceição",
+      "minute": 71,
+      "kind": "goal"
+    }
+  ]
+}

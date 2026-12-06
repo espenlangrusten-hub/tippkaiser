@@ -1,0 +1,126 @@
+{
+  "id": "1996-06-16-rus-ger",
+  "date": "1996-06-16",
+  "competition": "euro",
+  "stage": "Gruppe C",
+  "opponent": "Russland",
+  "opponentCode": "RUS",
+  "norwayHome": false,
+  "score": [
+    3,
+    0
+  ],
+  "venue": "Old Trafford",
+  "city": "Manchester",
+  "manager": "Berti Vogts",
+  "formation": "3-5-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1996_Group_C",
+      "title": "UEFA Euro 1996 Group C – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/russia-v-germany-16-june-1996-246606/",
+      "title": "1996-06-16 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CB"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Dieter Eilts",
+      "pos": "DM"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "RM"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM",
+      "off": 87
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM",
+      "off": 67
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "LM"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF",
+      "off": 85
+    }
+  ],
+  "subs": [
+    {
+      "name": "Steffen Freund",
+      "pos": "MF",
+      "on": 66
+    },
+    {
+      "name": "Stefan Kuntz",
+      "pos": "MF",
+      "on": 84
+    },
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF",
+      "on": 87
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Matthias Sammer",
+      "minute": 56,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 77,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 90,
+      "kind": "goal"
+    }
+  ]
+}

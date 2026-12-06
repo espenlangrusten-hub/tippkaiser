@@ -1,0 +1,108 @@
+{
+  "id": "1994-06-21-ger-esp",
+  "date": "1994-06-21",
+  "competition": "world-cup",
+  "stage": "Gruppe C",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": true,
+  "score": [
+    1,
+    1
+  ],
+  "venue": "Soldier Field",
+  "city": "Chicago",
+  "manager": "Berti Vogts",
+  "formation": "4-5-1",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_Group_C",
+      "title": "1994 FIFA World Cup Group C – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-spain-21-june-1994-245129/",
+      "title": "1994-06-21 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "DF"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF",
+      "off": 62
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB",
+      "captain": true
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "MF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "MF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Rudi Völler",
+      "pos": "MF",
+      "on": 61
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 48,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Goikoetxea",
+      "minute": 14,
+      "kind": "goal"
+    }
+  ]
+}

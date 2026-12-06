@@ -1,0 +1,120 @@
+{
+  "id": "1994-07-10-bul-ger",
+  "date": "1994-07-10",
+  "competition": "world-cup",
+  "stage": "Viertelfinale",
+  "opponent": "Bulgarien",
+  "opponentCode": "BUL",
+  "norwayHome": false,
+  "score": [
+    1,
+    2
+  ],
+  "venue": "Giants Stadium",
+  "city": "East Rutherford",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup_knockout_stage",
+      "title": "1994 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/bulgaria-v-germany-10-july-1994-245166/",
+      "title": "1994-07-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "RWB"
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "CM"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CM",
+      "captain": true
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM",
+      "off": 83
+    },
+    {
+      "name": "Martin Wagner",
+      "pos": "LWB",
+      "off": 59
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "CF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF",
+      "on": 59
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "MF",
+      "on": 83
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Lothar Matthäus",
+      "minute": 47,
+      "kind": "pen"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Stoichkov",
+      "minute": 75,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Letchkov",
+      "minute": 78,
+      "kind": "goal"
+    }
+  ]
+}

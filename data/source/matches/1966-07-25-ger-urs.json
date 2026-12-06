@@ -1,0 +1,107 @@
+{
+  "id": "1966-07-25-ger-urs",
+  "date": "1966-07-25",
+  "competition": "world-cup",
+  "stage": "Halbfinale",
+  "opponent": "Sowjetunion",
+  "opponentCode": "URS",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Goodison Park",
+  "city": "Liverpool",
+  "manager": "Helmut Schön",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_knockout_stage",
+      "title": "1966 FIFA World Cup knockout stage – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-ussr-25-july-1966-229467/",
+      "title": "1966-07-25 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Hans Tilkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Friedel Lutz",
+      "pos": "RB"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "CB"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "LB"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "MF"
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "MF"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "RW",
+      "captain": true
+    },
+    {
+      "name": "Sigfried Held",
+      "pos": "CF"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "CF"
+    },
+    {
+      "name": "Lothar Emmerich",
+      "pos": "LW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Helmut Haller",
+      "minute": 43,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Franz Beckenbauer",
+      "minute": 67,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Porkuyan",
+      "minute": 88,
+      "kind": "goal"
+    }
+  ]
+}

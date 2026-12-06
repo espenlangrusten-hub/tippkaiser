@@ -1,0 +1,120 @@
+{
+  "id": "2000-06-12-ger-rou",
+  "date": "2000-06-12",
+  "competition": "euro",
+  "stage": "Gruppe A",
+  "opponent": "Rumänien",
+  "opponentCode": "ROU",
+  "norwayHome": true,
+  "score": [
+    1,
+    1
+  ],
+  "venue": "Stade Maurice Dufrasne",
+  "city": "Liège",
+  "manager": "Erich Ribbeck",
+  "formation": "5-3-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_2000_Group_A",
+      "title": "UEFA Euro 2000 Group A – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-romania-12-june-2000-268892/",
+      "title": "2000-06-12 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB",
+      "off": 78
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "CB",
+      "off": 46
+    },
+    {
+      "name": "Jens Nowotny",
+      "pos": "CB"
+    },
+    {
+      "name": "Markus Babbel",
+      "pos": "RWB"
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "LWB"
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "DM"
+    },
+    {
+      "name": "Mehmet Scholl",
+      "pos": "AM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "AM",
+      "off": 73
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Paulo Rink",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Marko Rehmer",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "MF",
+      "on": 72
+    },
+    {
+      "name": "Sebastian Deisler",
+      "pos": "MF",
+      "on": 76
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Mehmet Scholl",
+      "minute": 28,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Moldovan",
+      "minute": 5,
+      "kind": "goal"
+    }
+  ]
+}

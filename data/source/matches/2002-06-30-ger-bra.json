@@ -1,0 +1,120 @@
+{
+  "id": "2002-06-30-ger-bra",
+  "date": "2002-06-30",
+  "competition": "world-cup",
+  "stage": "Finale",
+  "opponent": "Brasilien",
+  "opponentCode": "BRA",
+  "norwayHome": true,
+  "score": [
+    0,
+    2
+  ],
+  "venue": "International Stadium",
+  "city": "Yokohama",
+  "manager": "Rudi Völler",
+  "formation": "3-5-2",
+  "importance": 5,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup_final",
+      "title": "2002 FIFA World Cup final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/brazil-v-germany-30-june-2002-220514/",
+      "title": "2002-06-30 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Oliver Kahn",
+      "pos": "GK",
+      "captain": true
+    },
+    {
+      "name": "Thomas Linke",
+      "pos": "CB"
+    },
+    {
+      "name": "Carsten Ramelow",
+      "pos": "CB"
+    },
+    {
+      "name": "Christoph Metzelder",
+      "pos": "CB"
+    },
+    {
+      "name": "Torsten Frings",
+      "pos": "RM"
+    },
+    {
+      "name": "Dietmar Hamann",
+      "pos": "CM"
+    },
+    {
+      "name": "Jens Jeremies",
+      "pos": "CM",
+      "off": 77
+    },
+    {
+      "name": "Marco Bode",
+      "pos": "LM",
+      "off": 84
+    },
+    {
+      "name": "Bernd Schneider",
+      "pos": "AM"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "CF",
+      "off": 74
+    },
+    {
+      "name": "Oliver Neuville",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "MF",
+      "on": 74
+    },
+    {
+      "name": "Gerald Asamoah",
+      "pos": "MF",
+      "on": 77
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF",
+      "on": 84
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Ronaldo",
+      "minute": 67,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Ronaldo",
+      "minute": 79,
+      "kind": "goal"
+    }
+  ]
+}

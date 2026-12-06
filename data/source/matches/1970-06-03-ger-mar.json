@@ -1,0 +1,120 @@
+{
+  "id": "1970-06-03-ger-mar",
+  "date": "1970-06-03",
+  "competition": "world-cup",
+  "stage": "Gruppe 4",
+  "opponent": "Marokko",
+  "opponentCode": "MAR",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Estadio Nou Camp",
+  "city": "León",
+  "manager": "Helmut Schön",
+  "formation": "4-3-3",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup_Group_4",
+      "title": "1970 FIFA World Cup Group 4 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/morocco-v-germany-03-june-1970-231016/",
+      "title": "1970-06-03 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Sepp Maier",
+      "pos": "GK"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "CB"
+    },
+    {
+      "name": "Berti Vogts",
+      "pos": "RB"
+    },
+    {
+      "name": "Klaus Fichtel",
+      "pos": "CB"
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "LB",
+      "off": 77
+    },
+    {
+      "name": "Helmut Haller",
+      "pos": "RM",
+      "off": 46
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "CM"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "LM"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Gerd Müller",
+      "pos": "CF"
+    },
+    {
+      "name": "Sigfried Held",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Jürgen Grabowski",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Hannes Löhr",
+      "pos": "MF",
+      "on": 76
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 56,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Gerd Müller",
+      "minute": 80,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Jarir",
+      "minute": 21,
+      "kind": "goal"
+    }
+  ]
+}

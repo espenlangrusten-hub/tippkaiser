@@ -1,0 +1,114 @@
+{
+  "id": "1992-06-26-den-ger",
+  "date": "1992-06-26",
+  "competition": "euro",
+  "stage": "Finale",
+  "opponent": "Dänemark",
+  "opponentCode": "DEN",
+  "norwayHome": false,
+  "score": [
+    0,
+    2
+  ],
+  "venue": "Ullevi",
+  "city": "Gothenburg",
+  "manager": "Berti Vogts",
+  "formation": "5-3-2",
+  "importance": 5,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/UEFA_Euro_1992_Final",
+      "title": "UEFA Euro 1992 Final – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/denmark-v-germany-26-june-1992-243617/",
+      "title": "1992-06-26 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Bodo Illgner",
+      "pos": "GK"
+    },
+    {
+      "name": "Guido Buchwald",
+      "pos": "CB"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CB"
+    },
+    {
+      "name": "Stefan Reuter",
+      "pos": "RWB"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "LWB",
+      "captain": true
+    },
+    {
+      "name": "Matthias Sammer",
+      "pos": "CM",
+      "off": 46
+    },
+    {
+      "name": "Stefan Effenberg",
+      "pos": "CM",
+      "off": 80
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "AM"
+    },
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "CF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Thomas Doll",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Andreas Thom",
+      "pos": "MF",
+      "on": 80
+    }
+  ],
+  "goals": [
+    {
+      "team": "opponent",
+      "scorer": "Jensen",
+      "minute": 18,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Vilfort",
+      "minute": 78,
+      "kind": "goal"
+    }
+  ]
+}

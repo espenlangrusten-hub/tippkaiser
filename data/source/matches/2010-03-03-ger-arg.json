@@ -1,0 +1,99 @@
+{
+  "id": "2010-03-03-ger-arg",
+  "date": "2010-03-03",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Argentinien",
+  "opponentCode": "ARG",
+  "norwayHome": true,
+  "score": [
+    0,
+    1
+  ],
+  "manager": "Joachim Löw",
+  "formation": "4-3-3",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-argentina-03-march-2010-289238/",
+      "title": "2010-03-03 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "René Adler",
+      "pos": "GK"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Philipp Lahm",
+      "pos": "DF"
+    },
+    {
+      "name": "Per Mertesacker",
+      "pos": "DF"
+    },
+    {
+      "name": "Serdar Taşçı",
+      "pos": "DF"
+    },
+    {
+      "name": "Michael Ballack",
+      "pos": "MF"
+    },
+    {
+      "name": "Mesut Özil",
+      "pos": "MF"
+    },
+    {
+      "name": "Bastian Schweinsteiger",
+      "pos": "MF"
+    },
+    {
+      "name": "Miroslav Klose",
+      "pos": "FW"
+    },
+    {
+      "name": "Thomas Müller",
+      "pos": "FW"
+    },
+    {
+      "name": "Lukas Podolski",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Mario Gomez",
+      "pos": "MF",
+      "on": 45
+    },
+    {
+      "name": "Cacau",
+      "pos": "MF",
+      "on": 67
+    },
+    {
+      "name": "Toni Kroos",
+      "pos": "MF",
+      "on": 67
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF",
+      "on": 76
+    }
+  ],
+  "goals": []
+}

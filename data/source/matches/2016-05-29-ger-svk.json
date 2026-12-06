@@ -1,0 +1,105 @@
+{
+  "id": "2016-05-29-ger-svk",
+  "date": "2016-05-29",
+  "competition": "friendly",
+  "stage": "Freundschaftsspiel",
+  "opponent": "Slowakei",
+  "opponentCode": "SVK",
+  "norwayHome": true,
+  "score": [
+    1,
+    3
+  ],
+  "manager": "Joachim Löw",
+  "formation": "3-6-1",
+  "importance": 2,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "single_source",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/germany-v-slovakia-29-may-2016-319120/",
+      "title": "2016-05-29 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": true,
+  "lineup": [
+    {
+      "name": "Bernd Leno",
+      "pos": "GK"
+    },
+    {
+      "name": "Jérôme Boateng",
+      "pos": "DF"
+    },
+    {
+      "name": "Jonas Hector",
+      "pos": "DF"
+    },
+    {
+      "name": "Antonio Rüdiger",
+      "pos": "DF"
+    },
+    {
+      "name": "Joshua Kimmich",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Götze",
+      "pos": "MF"
+    },
+    {
+      "name": "Sami Khedira",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Sebastian Rudy",
+      "pos": "MF"
+    },
+    {
+      "name": "Julian Draxler",
+      "pos": "MF"
+    },
+    {
+      "name": "Leroy Sané",
+      "pos": "MF"
+    },
+    {
+      "name": "Mario Gomez",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Marc-André ter Stegen",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Julian Brandt",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Julian Weigl",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Benedikt Höwedes",
+      "pos": "MF",
+      "on": 64
+    },
+    {
+      "name": "André Schürrle",
+      "pos": "MF",
+      "on": 75
+    }
+  ],
+  "goals": []
+}

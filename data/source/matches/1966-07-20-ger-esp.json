@@ -1,0 +1,107 @@
+{
+  "id": "1966-07-20-ger-esp",
+  "date": "1966-07-20",
+  "competition": "world-cup",
+  "stage": "Gruppe 2",
+  "opponent": "Spanien",
+  "opponentCode": "ESP",
+  "norwayHome": true,
+  "score": [
+    2,
+    1
+  ],
+  "venue": "Villa Park",
+  "city": "Birmingham",
+  "manager": "Helmut Schön",
+  "formation": "4-2-4",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup_Group_2",
+      "title": "1966 FIFA World Cup Group 2 – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-spain-20-july-1966-229462/",
+      "title": "1966-07-20 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Hans Tilkowski",
+      "pos": "GK"
+    },
+    {
+      "name": "Horst-Dieter Höttges",
+      "pos": "DF"
+    },
+    {
+      "name": "Karl-Heinz Schnellinger",
+      "pos": "DF"
+    },
+    {
+      "name": "Willi Schulz",
+      "pos": "DF"
+    },
+    {
+      "name": "Wolfgang Weber",
+      "pos": "DF"
+    },
+    {
+      "name": "Franz Beckenbauer",
+      "pos": "MF"
+    },
+    {
+      "name": "Wolfgang Overath",
+      "pos": "MF"
+    },
+    {
+      "name": "Uwe Seeler",
+      "pos": "FW",
+      "captain": true
+    },
+    {
+      "name": "Sigfried Held",
+      "pos": "FW"
+    },
+    {
+      "name": "Lothar Emmerich",
+      "pos": "FW"
+    },
+    {
+      "name": "Werner Krämer",
+      "pos": "FW"
+    }
+  ],
+  "subs": [],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Lothar Emmerich",
+      "minute": 39,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Uwe Seeler",
+      "minute": 84,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Fusté",
+      "minute": 23,
+      "kind": "goal"
+    }
+  ]
+}

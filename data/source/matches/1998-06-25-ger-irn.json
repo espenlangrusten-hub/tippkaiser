@@ -1,0 +1,120 @@
+{
+  "id": "1998-06-25-ger-irn",
+  "date": "1998-06-25",
+  "competition": "world-cup",
+  "stage": "Gruppe F",
+  "opponent": "Iran",
+  "opponentCode": "IRN",
+  "norwayHome": true,
+  "score": [
+    2,
+    0
+  ],
+  "venue": "Stade de la Mosson",
+  "city": "Montpellier",
+  "manager": "Berti Vogts",
+  "formation": "6-2-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup_Group_F",
+      "title": "1998 FIFA World Cup Group F – Wikipedia",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Startellever, resultat, arena og målscorere er overført fra kampboksen og oppstillingstabellen i artikkelen. Draktnumre er utelatt. Automatisk overført, ikke lest av et menneske."
+    },
+    {
+      "url": "https://www.11v11.com/matches/germany-v-iran-25-june-1998-265607/",
+      "title": "1998-06-25 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Andreas Köpke",
+      "pos": "GK"
+    },
+    {
+      "name": "Jürgen Kohler",
+      "pos": "CB"
+    },
+    {
+      "name": "Christian Wörns",
+      "pos": "CB"
+    },
+    {
+      "name": "Olaf Thon",
+      "pos": "CB",
+      "off": 46
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "CB"
+    },
+    {
+      "name": "Jörg Heinrich",
+      "pos": "RWB"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "CM"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "CM",
+      "off": 69
+    },
+    {
+      "name": "Michael Tarnat",
+      "pos": "LWB",
+      "off": 76
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "CF",
+      "captain": true
+    },
+    {
+      "name": "Oliver Bierhoff",
+      "pos": "CF"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Dietmar Hamann",
+      "pos": "MF",
+      "on": 46
+    },
+    {
+      "name": "Ulf Kirsten",
+      "pos": "MF",
+      "on": 70
+    },
+    {
+      "name": "Christian Ziege",
+      "pos": "MF",
+      "on": 78
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Oliver Bierhoff",
+      "minute": 50,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 57,
+      "kind": "goal"
+    }
+  ]
+}

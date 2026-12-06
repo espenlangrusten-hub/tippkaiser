@@ -1,0 +1,122 @@
+{
+  "id": "1990-10-10-swe-ger",
+  "date": "1990-10-10",
+  "competition": "euro-qual",
+  "stage": "Qualifikation",
+  "opponent": "Schweden",
+  "opponentCode": "SWE",
+  "norwayHome": false,
+  "score": [
+    3,
+    1
+  ],
+  "manager": "Berti Vogts",
+  "formation": "4-4-2",
+  "importance": 3,
+  "tags": [
+    "import:paafyll-2026-12"
+  ],
+  "status": "verified",
+  "sources": [
+    {
+      "url": "https://www.11v11.com/matches/sweden-v-germany-10-october-1990-242592/",
+      "title": "1990-10-10 – 11v11",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Tysk startellever og innbyttere hentet fra 11v11-siden for Tysklands lag (kamp-URL home/away), ikke motstanderens."
+    },
+    {
+      "url": "https://www.rsssf.org/tablesd/duit-intres.html",
+      "title": "RSSSF – Germany International Results",
+      "kind": "web",
+      "accessed": "2026-12-06",
+      "note": "Kontrollert mot RSSSF-dekadesidene og Boss' QA 6.12.2026 (startellever/innbyttere/mål/trener/stage)."
+    }
+  ],
+  "goalsPartial": false,
+  "lineup": [
+    {
+      "name": "Raimond Aumann",
+      "pos": "GK"
+    },
+    {
+      "name": "Thomas Berthold",
+      "pos": "DF"
+    },
+    {
+      "name": "Manfred Binz",
+      "pos": "DF"
+    },
+    {
+      "name": "Andreas Brehme",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Helmer",
+      "pos": "DF"
+    },
+    {
+      "name": "Thomas Häßler",
+      "pos": "MF"
+    },
+    {
+      "name": "Lothar Matthäus",
+      "pos": "MF",
+      "captain": true
+    },
+    {
+      "name": "Andreas Möller",
+      "pos": "MF"
+    },
+    {
+      "name": "Thomas Strunz",
+      "pos": "MF"
+    },
+    {
+      "name": "Jürgen Klinsmann",
+      "pos": "FW"
+    },
+    {
+      "name": "Rudi Völler",
+      "pos": "FW"
+    }
+  ],
+  "subs": [
+    {
+      "name": "Karl-Heinz Riedle",
+      "pos": "MF",
+      "on": 60
+    },
+    {
+      "name": "Knut Reinhardt",
+      "pos": "MF",
+      "on": 60
+    }
+  ],
+  "goals": [
+    {
+      "team": "norway",
+      "name": "Jürgen Klinsmann",
+      "minute": 29,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Rudi Völler",
+      "minute": 38,
+      "kind": "goal"
+    },
+    {
+      "team": "norway",
+      "name": "Andreas Brehme",
+      "minute": 45,
+      "kind": "goal"
+    },
+    {
+      "team": "opponent",
+      "scorer": "Rehn",
+      "minute": 73,
+      "kind": "pen"
+    }
+  ]
+}
