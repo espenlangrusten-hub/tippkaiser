@@ -21,6 +21,11 @@ on:
     - cron: "50 16 * * *"
     - cron: "50 20 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Gå forbi tidssperren i workflowen (hopp over «mer enn 20 minutter for tidlig» og ventingen til 18:00). Edge Function-en sender likevel aldri før 18:00 Oslo og maks én gang per dag."
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -38,11 +43,20 @@ jobs:
     steps:
       - name: Vent til kl. 18:00 i Oslo
         id: wait
+        env:
+          FORCE: ${{ github.event_name == 'workflow_dispatch' && inputs.force || false }}
         run: |
           set -euo pipefail
           now=$(( 10#$(TZ=Europe/Berlin date +%H) * 60 + 10#$(TZ=Europe/Berlin date +%M) ))
           due=$(( 18 * 60 ))
           echo "Klokka i Oslo: $(TZ=Europe/Berlin date +%H:%M)"
+          # Bare manuell kjøring (workflow_dispatch) med force=true går forbi tidssperren.
+          # Schedule-kjøringer har alltid FORCE=false og oppfører seg som før.
+          if [ "${FORCE:-false}" = "true" ]; then
+            echo "force=true: går forbi tidssperren i workflowen. Funksjonen avgjør selv om det er etter 18:00 og om dagens rapport allerede er sendt."
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
           if [ "$now" -lt $(( due - 20 )) ]; then
             echo "Mer enn 20 minutter for tidlig – dette er kjøringen for den andre årstiden."
             echo "skip=true" >> "$GITHUB_OUTPUT"
