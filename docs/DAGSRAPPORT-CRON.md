@@ -21,6 +21,19 @@ uteblitt). GitHub-workflowen «Dagsrapport kl. 18» står uendret som **reserve*
   nøyaktig som GitHub-workflowen. Ruten krever ingen ADMIN_KEY. Svaret er
   `{"ok":true,"sent":true}` eller `{"ok":true,"sent":false,"reason":"already-sent"|"too-early"}`.
 
+## Manuell kjøring med force (workflow_dispatch)
+
+Workflowen «Dagsrapport kl. 18» har fått et valg `force` (boolean, standard `false`) ved manuell kjøring.
+
+- `force=true` går bare forbi **tidssperren i workflowen** («mer enn 20 minutter for tidlig», og ventingen til
+  18:00). Schedule-kjøringer har alltid `force=false` og oppfører seg som før.
+- **Det virker bare samme dag etter kl. 18:00 Oslo.** Edge Function-en (`POST /report/daily`) har sin egen
+  sperre og svarer `too-early` før kl. 18:00. Kjøres force før 18:00, prøver workflowen tre ganger, blir
+  **rød**, og **ingenting sendes**.
+- **Maks én rapport per dag gjelder fortsatt.** Funksjonen har en claim per Oslo-dag og svarer `already-sent`
+  hvis dagens rapport alt er sendt. Workflowen godtar det som OK, også med force.
+- Force er nyttig etter kl. 18:00 Oslo når GitHub-cronen ikke har kjørt eller kom for sent.
+
 ## Vault-hemmeligheter Espen må opprette (ikke i repoet)
 
 Opprettes én gang i Supabase Dashboard → SQL Editor (prosjekt `dommer`). Verdiene limes inn der og skal
