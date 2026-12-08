@@ -9,14 +9,14 @@ uteblitt). GitHub-workflowen «Dagsrapport kl. 18» står uendret som **reserve*
 - Samme Supabase-prosjekt (`dommer`) har to apper med hvert sitt skjema og hver sin funksjon:
   Quizkaiser (`tippkaiser`, funksjon `kaiser-api`) og Tippetuppen (`tippetuppen`, funksjon `api`).
   `cron` er global i databasen, så denne ene migrasjonen planlegger begge.
-- To jobber: `dagsrapport-1600-utc` (`0,15 16 * * *`) og `dagsrapport-1700-utc` (`0,15 17 * * *`).
+- To jobber: `dagsrapport-1600-utc` (`0 16 * * *`) og `dagsrapport-1700-utc` (`0 17 * * *`).
   pg_cron kjører i UTC. 18:00 Oslo er 17:00 UTC om vinteren og 16:00 UTC om sommeren.
 - Begge jobbene kjører `select tippkaiser.call_daily_report()`. Funksjonen gjør bare noe når klokka i
   `Europe/Oslo` er 18. Den andre årstidens jobb returnerer 0 og gjør ingenting. Sommertid er dermed håndtert
   uten å røre jobbene.
-- Hver jobb kjører også :15, som ett nytt forsøk hvis første kall feilet. Funksjonene har en
-  claim-rad per Oslo-dag (`<skjema>.settings`, key `dailyReport`) og svarer `already-sent` ved gjentatte
-  kall, så det blir aldri mer enn én rapport per app per dag.
+- Jobbene kjører bare én gang per UTC-time (:00). Det er bevisst ingen ekstra kjøring kl. :15: en claim uten
+  `sentAt` kan overtas etter 10 minutter, så et nytt forsøk 15 minutter senere kunne gitt dobbel e-post.
+  Feiler sendingen, er GitHub-reserven og manuell kjøring veien videre.
 - Kallet er `POST {base_url}/{kaiser-api|api}/report/daily` med `apikey` og `Authorization: Bearer <anon-nøkkel>`,
   nøyaktig som GitHub-workflowen. Ruten krever ingen ADMIN_KEY. Svaret er
   `{"ok":true,"sent":true}` eller `{"ok":true,"sent":false,"reason":"already-sent"|"too-early"}`.
@@ -24,7 +24,7 @@ uteblitt). GitHub-workflowen «Dagsrapport kl. 18» står uendret som **reserve*
 ## Vault-hemmeligheter Espen må opprette (ikke i repoet)
 
 Opprettes én gang i Supabase Dashboard → SQL Editor (prosjekt `dommer`). Verdiene limes inn der og skal
-aldri committes:
+aldri committes. **De skal være opprettet FØR merge, og senest før kl. 18:00 Oslo.**
 
 ```sql
 select vault.create_secret('https://<prosjekt-ref>.supabase.co/functions/v1', 'daily_report_base_url',
@@ -35,26 +35,47 @@ select vault.create_secret('<anon/publishable-nøkkel>', 'daily_report_anon_key'
 
 - `daily_report_base_url` = det samme som `NEXT_PUBLIC_API_URL` i GitHub, men uten siste segment
   (`/kaiser-api` eller `/api`).
-- `daily_report_anon_key` = samme verdi som `NEXT_PUBLIC_SUPABASE_ANON_KEY`. Bruk ikke service_role-nøkkelen;
-  ruten trenger den ikke.
+- `daily_report_anon_key` = samme verdi som `NEXT_PUBLIC_SUPABASE_ANON_KEY`, altså **anon-nøkkelen**.
+  Bruk **ikke** service_role-nøkkelen; ruten trenger den ikke.
 - Mangler en av dem, feiler jobben høyt kl. 18 (`cron.job_run_details.status = 'failed'`, meldingen
   nevner navnene), og GitHub-reserven tar over.
 
 Bytte verdi senere: `select vault.update_secret(id, '<ny verdi>') from vault.secrets where name = '...';`
 
-## Rekkefølge ved utrulling
+## Rekkefølge ved utrulling (Boss' rekkefølge)
 
-1. Opprett de to Vault-hemmelighetene (kan gjøres før eller etter merge).
-2. Merge PR-en. Deploy-workflowen kjører `npm run db:migrate`, som oppretter funksjonen og planlegger jobbene.
-   I CI-Postgres og PGlite finnes ikke pg_cron/pg_net, og migrasjonen hopper da over planleggingen (NOTICE).
-3. Verifiser (under). Funksjonen tar tidspunktet som parameter (`call_daily_report(p_now)`), og gjør ingenting
-   utenfor kl. 18 Oslo; et manuelt kall med et tidspunkt i 18-timen sender ekte kall til funksjonene (som uansett
-   svarer `already-sent`/`too-early` hvis det ikke er på tide), så bruk det ikke som tørrkjøring.
+1. **Slå på pg_cron og pg_net i Supabase Dashboard** (Database → Extensions) først. `postgres` er ikke
+   superuser, så `CREATE EXTENSION` i migrasjonen kan feile og rulle tilbake hele migrasjonen. Migrasjonen
+   oppretter derfor ingen utvidelser selv.
+2. **Opprett `daily_report_base_url` og `daily_report_anon_key` i Vault**, med anon-nøkkelen, ikke
+   service_role (se over). Før merge, og senest før kl. 18:00 Oslo.
+3. **Merge.** Deploy-workflowen kjører `npm run db:migrate`, som oppretter funksjonen og planlegger jobbene.
+4. **Sjekk straks at `cron.job` har 2 rader som heter `dagsrapport-%`:**
+   ```sql
+   select jobid, jobname, schedule, active from cron.job where jobname like 'dagsrapport-%';
+   ```
+   Er det færre enn 2, er jobbene ikke planlagt. Migrasjonen feiler nå høyt (EXCEPTION) hvis pg_cron/pg_net
+   mangler i et miljø som har Vault, men sjekken er likevel obligatorisk.
+5. **Rundt kl. 18:20 Oslo:** sjekk `cron.job_run_details`, `net._http_response` og claim-radene (under), og
+   at **begge e-postene** (Quizkaiser og Tippetuppen) kom.
+
+## Hva migrasjonen gjør når pg_cron eller pg_net mangler
+
+| Miljø | pg_cron + pg_net | Vault | Resultat |
+|---|---|---|---|
+| Supabase, utvidelser slått på | finnes | finnes | Planlegger de to jobbene |
+| Supabase, utvidelser ikke slått på | mangler | finnes | **EXCEPTION** – migrasjonen rulles tilbake og registreres ikke som kjørt |
+| CI-Postgres 16 / PGlite | mangler | mangler | WARNING og hopp over – testene går gjennom |
+
+Valget: et stille NOTICE-skip i Supabase kunne registrert migrasjonen som kjørt uten at jobbene fantes, og
+ingen ville merket det før rapporten uteble. Derfor feiler migrasjonen høyt når Vault finnes (Supabase), mens
+CI og PGlite, som verken har Vault eller pg_cron/pg_net, bare får en WARNING og hopper over planleggingen.
+Migrasjonen kan kjøres på nytt etter at utvidelsene er slått på.
 
 ## Verifisering
 
 ```sql
--- Er jobbene der?
+-- Er jobbene der? (forventet: 2 rader, '0 16 * * *' og '0 17 * * *')
 select jobid, jobname, schedule, active from cron.job where jobname like 'dagsrapport-%';
 
 -- Siste kjøringer (kjøretid er UTC)
@@ -75,9 +96,12 @@ union all
 select 'tippetuppen', value from tippetuppen.settings where key = 'dailyReport';
 ```
 
-Forventet kl. 18 Oslo: `status = 'succeeded'` på riktig jobb, to rader i `net._http_response` med 200 og
-`"sent":true` (andre kall :15 gir `already-sent`), og `value` med `day` = dagens dato og `sentAt` satt.
-På den andre årstidens jobb er `status = 'succeeded'` uten nye rader i `net._http_response`.
+Forventet rundt kl. 18:20 Oslo: `status = 'succeeded'` på jobben som traff 18 Oslo, to rader i
+`net._http_response` med 200 og `"sent":true`, og `value` med `day` = dagens dato og `sentAt` satt i begge
+skjemaene. På den andre årstidens jobb er `status = 'succeeded'` uten nye rader i `net._http_response`.
+
+Merk: funksjonen tar tidspunktet som parameter (`call_daily_report(p_now)`). Et manuelt kall med et tidspunkt i
+18-timen sender ekte kall til funksjonene, så bruk det ikke som tørrkjøring.
 
 ## Slå av / rydde opp
 
@@ -89,9 +113,13 @@ select cron.unschedule('dagsrapport-1700-utc');
 
 ## Testplan (før og etter merge)
 
-1. CI: `npm run db:migrate` på vanlig Postgres 16 og PGlite går gjennom (planleggingen hoppes over).
-2. Engangstest med stubber for `vault`, `net`: kall med 16:00 UTC vinter → 0 kall, 17:00 UTC vinter → 2 kall,
-   16:00 UTC sommer → 2 kall, 17:00 UTC sommer → 0 kall, uten Vault-hemmeligheter → feil med tydelig melding.
-   (Kjørt i PGlite da PR-en ble laget.)
-3. Etter merge og Vault-oppsett: kontroller `cron.job` (to aktive jobber).
-4. Første kveld kl. 18:00 Oslo: kjør verifiseringsspørringene over og sjekk at e-postene kom.
+1. CI: `npm run db:migrate` på vanlig Postgres 16 og PGlite går gjennom (WARNING, planleggingen hoppes over).
+2. Engangstest med stubber for `vault`, `net` og `cron` i PGlite:
+   - CI/PGlite uten Vault og uten pg_cron/pg_net → WARNING, ingen jobber;
+   - Vault installert, men pg_cron/pg_net mangler → EXCEPTION;
+   - alle tre installert → to jobber med `0 16 * * *` og `0 17 * * *`; kjørt to ganger gir fortsatt to jobber;
+   - timeguard: 16:00 UTC vinter → 0 kall, 17:00 UTC vinter → 2 kall, 16:00 UTC sommer → 2 kall,
+     17:00 UTC sommer → 0 kall, 29.3 og 25.10 (sommertidsskiftene) → riktig jobb;
+   - uten Vault-hemmeligheter → feil med tydelig melding.
+3. Etter merge: kontroller `cron.job` (to aktive jobber) – trinn 4 over.
+4. Første kveld rundt kl. 18:20 Oslo: kjør verifiseringsspørringene over og sjekk at begge e-postene kom.
