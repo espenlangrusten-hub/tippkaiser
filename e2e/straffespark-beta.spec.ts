@@ -2,7 +2,8 @@ import { test, expect } from "@playwright/test";
 
 test("daily Elfmeter plays exactly five questions and restarts the same daily round", async ({ page }) => {
   await page.goto("/straffespark/");
-  await expect(page.getByText("Runde des Tages", { exact: true })).toBeVisible();
+  // The badge reads "Runde des Tages", but "Weihnachtsrunde" from 7 to 31 December (useWeihnachtsSeason).
+  await expect(page.getByText(/^(Runde des Tages|Weihnachtsrunde)$/)).toBeVisible();
   await expect(page.getByText(/Dieselbe Frage kommt frühestens nach 100 Tagen wieder/)).toBeVisible();
 
   const prompts: string[] = [];
@@ -28,10 +29,14 @@ test("daily Elfmeter plays exactly five questions and restarts the same daily ro
 
 test("home presents Elfmeter as a daily game after Finde den Spieler", async ({ page }) => {
   await page.goto("/");
-  const cards = await page.getByRole("region", { name: "Spiele des Tages" }).getByRole("heading", { level: 2 }).allTextContents();
+  // From 7 to 31 December the Christmas banner (an h2 "Weihnachts-Special" in its own link) sits in the
+  // same region, above the grid. It is not one of the six daily game cards, so it is left out here and the
+  // test holds on every date.
+  const region = page.getByRole("region", { name: "Spiele des Tages" });
+  const cards = (await region.getByRole("heading", { level: 2 }).allTextContents()).filter((s) => !s.startsWith("Weihnachts-Special"));
   expect(cards).toHaveLength(6);
   // Six cards of one size: no card is stretched across the row.
-  const widths = await page.getByRole("region", { name: "Spiele des Tages" }).getByRole("link").filter({ has: page.getByRole("heading", { level: 2 }) }).evaluateAll((links) => links.map((l) => Math.round(l.getBoundingClientRect().width)));
+  const widths = await region.getByRole("link").filter({ has: page.getByRole("heading", { level: 2 }) }).filter({ hasNotText: "Weihnachts-Special" }).evaluateAll((links) => links.map((l) => Math.round(l.getBoundingClientRect().width)));
   expect(widths).toHaveLength(6);
   expect(Math.max(...widths) - Math.min(...widths)).toBeLessThanOrEqual(1);
   expect(cards.findIndex((s) => s.includes("Finde den Spieler"))).toBeGreaterThanOrEqual(0);
