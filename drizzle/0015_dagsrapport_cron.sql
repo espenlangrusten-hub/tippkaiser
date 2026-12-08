@@ -2,13 +2,14 @@
 --
 -- Hvorfor: GitHub-cronene (15:50 / 16:50 / 20:50 UTC) har ikke kjørt til riktig tid. Her
 -- kaller Postgres selv Edge Function-ene. Funksjonene tar maks én rapport per Oslo-dag
--- (claim i <schema>.settings, key 'dailyReport') og sender aldri før kl. 18:00, så ekstra
--- kall er ufarlige. GitHub-workflowen «Dagsrapport kl. 18» står uendret som reserve.
+-- (claim i <schema>.settings, key 'dailyReport') og sender aldri før kl. 18:00. Jobbene kjører
+-- bare én gang per UTC-time (:00), uten ekstra forsøk: en claim uten sentAt kan overtas etter
+-- 10 minutter, så et nytt forsøk 15 minutter senere kunne gitt dobbel e-post.
+-- GitHub-workflowen «Dagsrapport kl. 18» står uendret som reserve.
 --
 -- Sommertid: pg_cron kjører i UTC. 18:00 Oslo er 17:00 UTC om vinteren og 16:00 UTC om
 -- sommeren, så to jobber (16:00 og 17:00 UTC) kaller tippkaiser.call_daily_report(), som
 -- bare gjør noe når klokka i Europe/Oslo er 18. Den andre jobben gjør ingenting den dagen.
--- Hver jobb kjører også :15 som ett nytt forsøk hvis første kall feilet (Resend nede e.l.).
 --
 -- Hemmeligheter ligger i Supabase Vault, aldri her (se docs/DAGSRAPPORT-CRON.md):
 --   daily_report_base_url   f.eks. https://<ref>.supabase.co/functions/v1
@@ -71,22 +72,33 @@ BEGIN
 END
 $$;
 --> statement-breakpoint
--- Planlegging. Hoppes over der pg_cron/pg_net/Vault ikke finnes (CI-Postgres, PGlite i tester).
+-- Planlegging.
+-- pg_cron og pg_net slås på i Supabase Dashboard FØR merge (postgres er ikke superuser, så
+-- CREATE EXTENSION her kan feile og rulle tilbake hele migrasjonen). Derfor opprettes ingen
+-- utvidelser her; migrasjonen planlegger bare jobbene når cron.job og net.http_post finnes.
+--
+-- Mangler pg_cron/pg_net:
+--   * i et Supabase-miljø (Vault installert)          -> EXCEPTION, migrasjonen rulles tilbake
+--                                                       og blir ikke registrert som kjørt;
+--   * i CI-Postgres og PGlite (ingen Vault, ingen
+--     pg_cron/pg_net)                                 -> WARNING og hopp over (testene går gjennom).
+-- Et stille NOTICE-skip i Supabase kunne registrert migrasjonen uten jobber; det unngås her.
 DO $$
+DECLARE
+  v_cron boolean := to_regclass('cron.job') IS NOT NULL;
+  v_net  boolean := to_regnamespace('net') IS NOT NULL;
+  v_vault boolean := to_regclass('vault.decrypted_secrets') IS NOT NULL;
 BEGIN
-  IF NOT EXISTS (SELECT 1 FROM pg_available_extensions WHERE name = 'pg_cron')
-     OR NOT EXISTS (SELECT 1 FROM pg_available_extensions WHERE name = 'pg_net')
-     OR NOT EXISTS (SELECT 1 FROM pg_available_extensions WHERE name = 'supabase_vault') THEN
-    RAISE NOTICE 'pg_cron, pg_net eller supabase_vault finnes ikke her; dagsrapport-jobbene er ikke planlagt';
-    RETURN;
+  IF v_cron AND v_net THEN
+    -- cron.schedule(jobbnavn, ...) oppdaterer en eksisterende jobb med samme navn, så dette kan kjøres på nytt.
+    PERFORM cron.schedule('dagsrapport-1600-utc', '0 16 * * *', 'select "tippkaiser"."call_daily_report"()');
+    PERFORM cron.schedule('dagsrapport-1700-utc', '0 17 * * *', 'select "tippkaiser"."call_daily_report"()');
+  ELSIF v_vault THEN
+    RAISE EXCEPTION 'Dagsrapport: pg_cron (%) eller pg_net (%) mangler. Slå dem på i Supabase Dashboard (Database -> Extensions) før denne migrasjonen kjøres.',
+      CASE WHEN v_cron THEN 'ok' ELSE 'mangler' END,
+      CASE WHEN v_net THEN 'ok' ELSE 'mangler' END;
+  ELSE
+    RAISE WARNING 'pg_cron/pg_net/Vault finnes ikke her (CI/PGlite); dagsrapport-jobbene er ikke planlagt';
   END IF;
-
-  CREATE EXTENSION IF NOT EXISTS supabase_vault;
-  CREATE EXTENSION IF NOT EXISTS pg_net WITH SCHEMA extensions;
-  CREATE EXTENSION IF NOT EXISTS pg_cron WITH SCHEMA pg_catalog;
-
-  -- cron.schedule(jobbnavn, ...) oppdaterer en eksisterende jobb med samme navn, så dette kan kjøres på nytt.
-  PERFORM cron.schedule('dagsrapport-1600-utc', '0,15 16 * * *', 'select "tippkaiser"."call_daily_report"()');
-  PERFORM cron.schedule('dagsrapport-1700-utc', '0,15 17 * * *', 'select "tippkaiser"."call_daily_report"()');
 END
 $$;
