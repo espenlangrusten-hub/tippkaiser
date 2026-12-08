@@ -75,7 +75,7 @@ $$;
 -- Planlegging.
 -- pg_cron og pg_net slås på i Supabase Dashboard FØR merge (postgres er ikke superuser, så
 -- CREATE EXTENSION her kan feile og rulle tilbake hele migrasjonen). Derfor opprettes ingen
--- utvidelser her; migrasjonen planlegger bare jobbene når cron.job og net.http_post finnes.
+-- utvidelser her; migrasjonen planlegger bare jobbene når tabellen cron.job og skjemaet net finnes.
 --
 -- Mangler pg_cron/pg_net:
 --   * i et Supabase-miljø (Vault installert)          -> EXCEPTION, migrasjonen rulles tilbake
